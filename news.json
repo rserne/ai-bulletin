@@ -1,6 +1,150 @@
 {
-  "updatedAt": "2026-11-29T06:06:07Z",
+  "updatedAt": "2026-11-30T06:04:36Z",
   "items": [
+    {
+      "id": "huang-verhoren-congres-megaspeed",
+      "date": "2026-11-30",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "Nvidia",
+      "title": "Jensen Huang staat deze week het Congres te woord over Megaspeed",
+      "summary": "Nvidia-topman Jensen Huang verschijnt dinsdag achter gesloten deuren voor drie commissies van het Amerikaanse Huis van Afgevaardigden. Donderdag volgt een openbare hoorzitting in de Senaat over de vraag of Nvidia-chips via het Singaporese Megaspeed in China belandden.",
+      "body": [
+        "Het gaat om de commissies voor buitenlandse zaken en inlichtingen en de speciale commissie voor de Chinese Communistische Partij. Woensdag moet ook hoofdjurist Tim Teter vragen beantwoorden, en de openbare zitting van donderdag is bij de bankencommissie van de Senaat. Minister van Handel Howard Lutnick is daar op 10 december aan de beurt.",
+        "Washington zette Megaspeed op 23 november op de zwarte handelslijst, en het ministerie van Justitie doet volgens Radio-Canada strafrechtelijk onderzoek. Huang gaf eerder een buitenechtelijke relatie toe met Alice Huang, oud-bestuurder van Megaspeed, maar ontkent iets onwettigs te hebben gedaan. Volgens de Wall Street Journal had zij contact met de Chinese inlichtingendienst, maar vonden onderzoekers geen bewijs dat ze Huang moest bespioneren. Senator Tom Cotton werkt aan een wet die chipmakers verplicht export en toegang op afstand bij te houden."
+      ],
+      "why": "De verhoren bepalen mede hoe streng Washington de export van AI-chips gaat controleren, en daarmee wie toegang krijgt tot de rekenkracht achter AI.",
+      "source": "World Today Journal",
+      "url": "https://world-today-journal.com/nvidia-ceo-jensen-huang-testifies-before-house-committees-tuesday-on-megaspeed/"
+    },
+    {
+      "id": "openai-agent-builder-stopt",
+      "date": "2026-11-30",
+      "order": 90,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "OpenAI sluit Agent Builder vandaag",
+      "summary": "OpenAI stopt op 30 november met Agent Builder, het visuele hulpmiddel waarmee gebruikers AI-workflows bouwden door blokken aan elkaar te koppelen. Wie er nog werk in heeft staan, moet dat zo snel mogelijk overzetten.",
+      "body": [
+        "Agent Builder hoorde bij AgentKit, de bouwdoos voor agents van OpenAI. Volgens de migratiehandleiding exporteer je een workflow via Code naar de Agents SDK, in Python of TypeScript, als vertrekpunt voor een eigen applicatie. Teams die in ChatGPT werken, verwijst OpenAI naar Workspace Agents, waarvoor een zakelijk of onderwijsabonnement nodig is. Een ChatKit-chatvenster op een website kan blijven bestaan terwijl de stappen erachter op een andere server draaien.",
+        "Hoe laat de dienst precies sluit en wat er gebeurt met workflows die niet zijn overgezet, heeft OpenAI niet gezegd. AI Wereld raadt aan na de overstap te testen met vragen waarvan het juiste antwoord bekend is."
+      ],
+      "why": "Bedrijven die op een kant-en-klaar hulpmiddel bouwden, merken hoe snel zo'n dienst kan verdwijnen en hoe afhankelijk ze zijn van één leverancier.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/openai-agent-builder-stopt-workflow-migratie"
+    },
+    {
+      "id": "deepmind-zelfverbetering-gemini",
+      "date": "2026-11-29",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "Google",
+      "title": "DeepMind-baas: AI die zichzelf verbetert zit achter sprong van Gemini",
+      "summary": "Koray Kavukcuoglu, de nieuwe topman van Google DeepMind, schrijft de recente vooruitgang van Gemini deels toe aan AI-systemen die helpen zichzelf te verbeteren. Volgens hem geeft Google het toezicht op dat proces nooit helemaal uit handen.",
+      "body": [
+        "Kavukcuoglu zei dat in een interview met de Financial Times. DeepMind bracht in ruim vijf weken vier modellen uit: Argon op 13 oktober, Carbon en Hydrogen half november en Neon op 18 november. Vooral Neon, een middenklassemodel van 3 dollar per miljoen ingevoerde tokens, vestigt volgens hem steeds nieuwe dagrecords in de codeertool Antigravity en de Gemini-app. Gebruikerscijfers gaf hij niet.",
+        "Kavukcuoglu leidt DeepMind sinds augustus, toen Demis Hassabis voorzitter werd. Sindsdien vertrokken onder anderen Jeff Dean, Noam Shazeer en Oriol Vinyals. In een podcast van 19 november zei hij nog dat agents experimenten draaien op een deel van de rekenkracht, maar dat volledig zelfverbeterende AI ver weg is. Hoeveel van de winst echt aan zelfverbetering te danken is, maakte hij niet concreet."
+      ],
+      "why": "Als AI-labs hun modellen steeds meer door AI laten verbeteren, kan het tempo van nieuwe releases verder oplopen en wordt menselijk toezicht lastiger.",
+      "source": "DigitalToday",
+      "url": "https://www.digitaltoday.co.kr/en/view/132141/tech-insight-geminis-recent-performance-leap-driven-by-ai-self-improvement"
+    },
+    {
+      "id": "cryptografen-verklaring-ai-doorbraak",
+      "date": "2026-11-29",
+      "order": 95,
+      "cat": "wereld",
+      "tag": "Cryptografie",
+      "title": "Groep van 21 cryptografen bereidt verklaring voor over AI-doorbraak",
+      "summary": "Een onafhankelijke groep van 21 cryptografen, onder meer van Stanford, MIT en Johns Hopkins, kondigt op haar website een verklaring aan. Dat gebeurt nu de geruchten aanzwellen dat AI-labs een theoretische doorbraak hebben bereikt in het kraken van versleuteling.",
+      "body": [
+        "De Cryptography Incident Review Group adviseert over het bekendmaken van een kraak en over het weerbaar maken van versleuteling. Anthropic-engineer Steve Weis deelde een link naar de groep, wat online veel speculatie opleverde. Zondag benadrukte hij dat de groep los staat van Anthropic en dat zijn bericht geen aankondiging van een doorbraak was.",
+        "Informaticus Scott Aaronson verwacht een theoretische vooruitgang, maar geen direct gevaar voor systemen die nu in gebruik zijn; geruchten over verdergaande kraken noemt hij niet bruikbaar. Charles Guillemet, technisch directeur van Ledger, zei tegen de New York Post dat de versleuteling van banken op korte termijn standhoudt, maar dat het afstemmen van de bekendmaking van een echte doorbraak heel moeilijk zou zijn. Wat de verklaring gaat zeggen, is nog onbekend."
+      ],
+      "why": "Dat topcryptografen zich organiseren, laat zien hoe serieus de sector rekening houdt met een AI-doorbraak die de basis van internetbeveiliging raakt.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+    },
+    {
+      "id": "stripe-black-friday-ai-agents",
+      "date": "2026-11-29",
+      "order": 90,
+      "cat": "wereld",
+      "tag": "Stripe",
+      "title": "AI-agents winkelden op Black Friday meer dan ooit",
+      "summary": "Black Friday was de drukste dag tot nu toe voor AI-agents die namens klanten inkopen doen via Stripe. Het transactievolume lag 36 procent boven het vorige record.",
+      "body": [
+        "Stripe-medewerker Ernie Tedeschi deelde de cijfers van Link, de betaaldienst van Stripe, op X. Vergeleken met de vrijdag ervoor gaven agents 95 procent meer uit en deden ze 71 procent meer aankopen. Een derde van de klanten liet voor het eerst een agent iets kopen, en detailhandel is nu de grootste categorie, voor reizen. Losse aankopen liepen uiteen van 1 dollar tot meer dan 10.000 dollar.",
+        "Absolute bedragen noemt Stripe niet, en de cijfers gaan alleen over Link. Volgens Bain zijn agents goed voor ongeveer 0,4 procent van de online transacties wereldwijd. De groei valt samen met een strijd tussen winkelplatforms: Amazon blokkeerde de winkelagent Muse van Meta en klaagde Perplexity aan."
+      ],
+      "why": "Winkelen via AI-agents verschuift van experiment naar gewoonte, met gevolgen voor webwinkels, betaalbedrijven en de vraag wie de klant in handen heeft.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+    },
+    {
+      "id": "samsung-humanoide-robot-ces",
+      "date": "2026-11-29",
+      "order": 85,
+      "cat": "wereld",
+      "tag": "Samsung",
+      "title": "Samsung wil op CES zijn eerste humanoïde robot tonen",
+      "summary": "Samsung heeft zijn bestuur een prototype van zijn eerste mensachtige robot laten zien en wil die in januari op de CES in Las Vegas onthullen. Dat meldt Reuters op basis van een ingewijde; Samsung wil niet reageren.",
+      "body": [
+        "Bij een besloten demonstratie in Seoul, met co-topman TM Roh in de zaal, liet de robot zien hoe hij zijn hele lichaam aanstuurt en voorwerpen met arm en hand vastpakt. Samsung mikt op fabriekswerk en gebruikt volgens Korea JoongAng Daily technieken uit zijn vouwbare telefoons voor de handen. De robotafdeling RX bestaat sinds juli en moet bijdragen aan AI-gestuurde fabrieken in 2030.",
+        "De concurrentie is groot, met onder meer Tesla, Unitree en Boston Dynamics. Specificaties, prijzen en een verkoopdatum zijn niet bekend. Eerder legde Samsung zijn huisrobot Ballie, getoond op de CES van 2024, op de plank."
+      ],
+      "why": "Met Samsung stapt nog een elektronicareus in de race om humanoïde robots voor fabrieken.",
+      "source": "Engadget",
+      "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/"
+    },
+    {
+      "id": "gpt62-astra-schetsboek-1808",
+      "date": "2026-11-29",
+      "order": 80,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "GPT-6.2 Astra ontrafelt in 22 minuten raadsel rond anoniem schetsboek uit 1808",
+      "summary": "De Canadese historicus Mark Humphries liet het nieuwe OpenAI-model GPT-6.2 Astra zoeken naar de maker van een anoniem schetsboek uit 1808 dat Yale bezit. Binnen 22 minuten wees het model een Franse edelman in Britse legerdienst aan.",
+      "body": [
+        "Volgens het model gaat het om Louis-Guy-Charles-Guillaume de Rohan-Chabot, een gevluchte Fransman die als Brits officier in Canada diende. Het legde verband tussen een dagboek dat hem in juni 1808 naar Fort William laat vertrekken, een tekening van vijf dagen later en een voetnoot in een proefschrift uit 2014. Die voetnoot verwijst naar zijn reisdagboek op microfilm, waarin hij op 18 juni beschrijft hoe hij Fort St. Joseph tekent. Claude Fable 5.2 kwam in 35 minuten ook bij Chabot uit, maar vond het dagboek niet.",
+        "Yale vermeldt de maker nog altijd als onbekend, en vakgenoten hebben de toeschrijving niet getoetst. Het reisdagboek is niet ondertekend, en historici als Timothy Burke van Swarthmore College zijn sceptisch. Humphries beschreef zijn proef op 24 november in een blog."
+      ],
+      "why": "Na de wiskunde lijkt AI ook in de geschiedwetenschap archiefwerk van jaren terug te brengen tot minuten, wat vragen oproept over controle en vakmanschap.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+    },
+    {
+      "id": "ecb-ai-gebruik-werkenden-eurozone",
+      "date": "2026-11-29",
+      "order": 65,
+      "cat": "wereld",
+      "tag": "ECB",
+      "title": "ECB: bijna de helft van de werkenden in de eurozone gebruikt wekelijks AI",
+      "summary": "Van de werkenden in elf eurolanden gebruikt 44 procent minstens één keer per week AI op het werk, blijkt uit onderzoek van de Europese Centrale Bank. Ongeveer 18 procent doet dat dagelijks.",
+      "body": [
+        "De cijfers komen uit de consumentenenquête van de ECB, die in augustus werkenden tussen 18 en 64 jaar ondervroeg. Ze tellen mensen die zelf AI gebruiken, ook als hun werkgever geen AI-hulpmiddel aanbiedt. In een eerdere peiling in juni zei ongeveer 56 procent met AI meer werk af te krijgen en 47 procent dat hun werk beter werd. Wie geen winst zag, wees op de tijd die het controleren en verbeteren van AI-uitvoer kost.",
+        "Meer werkenden verwachten het komende jaar een groter risico op baanverlies dan een kans op meer inkomen of betere vooruitzichten. Dat is een verwachting, geen gemeten verandering in banen."
+      ],
+      "why": "De cijfers laten zien hoe snel AI op de Europese werkvloer gewoon gereedschap wordt, terwijl werkenden zich tegelijk zorgen maken over hun baan.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/ecb-onderzoek-ai-gebruik-werkenden-eurozone"
+    },
+    {
+      "id": "avans-ai-chat-energie-kosten",
+      "date": "2026-11-29",
+      "order": 50,
+      "cat": "nederland",
+      "tag": "Onderwijs",
+      "title": "Avans test eigen AI-chat die laat zien wat een vraag kost",
+      "summary": "Hogeschool Avans laat ongeveer 250 medewerkers een eigen AI-chat uitproberen die per vraag schat hoeveel stroom en geld die kost. Zo kunnen gebruikers afwegen wanneer een kort antwoord volstaat.",
+      "body": [
+        "De basis van de chat komt van de Universiteit van Amsterdam, waar studenten en medewerkers hem al gebruiken; Avans bouwt erop voort. Medewerkers loggen in met hun Avans-account, kiezen een model en zien hun eigen verbruik en hoe modellen zich tot elkaar verhouden. Volgens Michele Fumarola, die bij Avans aan data en AI werkt, houdt de hogeschool zelf de controle over de gegevens en wordt de invoer niet gebruikt om externe modellen te trainen.",
+        "De proef loopt tot begin februari. Daarna beslist Avans of meer mensen toegang krijgen; studenten moeten de chat in 2027 gratis kunnen gebruiken, maar een datum is er nog niet. Hoe Avans het energieverbruik precies berekent, is niet bekend."
+      ],
+      "why": "Onderwijsinstellingen zoeken naar AI die ze zelf in de hand hebben, en maken daarbij de verborgen kosten van elke vraag zichtbaar.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/avans-ai-chat-energieverbruik-kosten-proef"
+    },
     {
       "id": "anthropic-ontkent-sabotage-claude",
       "date": "2026-11-28",
@@ -97,6 +241,22 @@
       "url": "https://aiwereld.nl/nieuws/ai-aandelen-week-nvidia-micron-sandisk-asml-anthropic-27-november-2026"
     },
     {
+      "id": "musk-google-meer-rekenkracht-spacex",
+      "date": "2026-11-28",
+      "order": 70,
+      "cat": "wereld",
+      "tag": "SpaceX",
+      "title": "Musk: Google wil nog meer rekenkracht huren bij SpaceX",
+      "summary": "Elon Musk schreef zaterdag op X dat Google interesse heeft om meer rekenkracht van SpaceX te huren. Details gaf hij niet, en een nieuwe overeenkomst is niet aangekondigd.",
+      "body": [
+        "Google huurt sinds oktober al ongeveer 110.000 Nvidia-chips bij SpaceX, voor 920 miljoen dollar per maand tot juni 2029. Anthropic sloot in mei een deal van 1,25 miljard dollar per maand voor ongeveer 325.000 chips. Beide contracten zijn met negentig dagen opzegtermijn te beëindigen, dat van Google vanaf 31 december.",
+        "In een tweede bericht zei Musk dat de huurprijzen voor grote, samenhangende trainingsclusters stijgen, soms flink, terwijl blokken van minder dan 5.000 GPU's goedkoper worden. SpaceX steekt meer dan 74 miljard dollar in twee nieuwe datacentercampussen in Texas en Arizona."
+      ],
+      "why": "De vraag naar rekenkracht voor het trainen van topmodellen is zo groot dat zelfs Google voor extra capaciteit bij een concurrent aanklopt.",
+      "source": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/google-wants-more-spacex-compute/"
+    },
+    {
       "id": "deepmind-humanitys-first-exam",
       "date": "2026-11-28",
       "order": 65,
@@ -141,6 +301,22 @@
       "why": "Met steun van Frankrijk groeit de kans op een gezamenlijk Europees antwoord dat ASML beschermt.",
       "source": "AI Wereld",
       "url": "https://aiwereld.nl/nieuws/asml-match-act-frankrijk-steunt-nederland-jetten-trump"
+    },
+    {
+      "id": "caveman-julius-brussee-github",
+      "date": "2026-11-28",
+      "order": 45,
+      "cat": "nederland",
+      "tag": "Open source",
+      "title": "Nederlandse AI-tool Caveman streeft Rust voorbij op GitHub",
+      "summary": "Caveman, het project van de Nederlandse ontwikkelaar Julius Brussee, heeft op GitHub ongeveer 123.000 sterren en staat daarmee voor de programmeertaal Rust. Het begon als een instructie die Claude bondiger liet antwoorden.",
+      "body": [
+        "Inmiddels zorgt Caveman er ook voor dat codeerassistenten minder tekst hoeven te lezen. Slagen alle tests, dan meldt de assistent dat in één zin; bij lange uitvoer krijgt hij een korte weergave en kan hij de volledige tekst opvragen. Er is ook een app voor Mac en browser, Caveman Code, die Codex, Claude Agent en de eigen agent in tabbladen naast elkaar toont.",
+        "Volgens de eigen meting van de maker loste Caveman met GPT-6.1 Sol evenveel terminaltaken op als Codex, tegen ongeveer 21 procent lagere kosten per geslaagde taak. In drie langere sessies was Caveman juist 10 procent duurder. Sterren zeggen vooral iets over waardering, niet over hoeveel mensen het hulpmiddel echt gebruiken."
+      ],
+      "why": "Een Nederlandse ontwikkelaar laat zien dat een eenvoudig idee om AI-assistenten zuiniger te laten werken wereldwijd aanslaat.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/caveman-julius-brussee-github-rust-sterren"
     },
     {
       "id": "catharina-ziekenhuis-ai-ic-opname",
@@ -333,6 +509,22 @@
       "why": "Dat ook Chinese labs zulke risico's laten onderzoeken, maakt internationale afspraken over AI-veiligheid realistischer.",
       "source": "Crypto Briefing",
       "url": "https://www.tradingview.com/news/cryptobriefing:cee49f183094b:0-china-s-deepseek-raises-concerns-over-ai-control-assessment-finds/"
+    },
+    {
+      "id": "ncsc-ai-aanvalsframeworks",
+      "date": "2026-11-27",
+      "order": 52,
+      "cat": "nederland",
+      "tag": "NCSC",
+      "title": "NCSC: AI-aanvalssoftware kraakt systemen in minuten voor een paar euro",
+      "summary": "Het Nationaal Cyber Security Centrum waarschuwt dat AI-gestuurde aanvalsframeworks zoals ARTEX aanvallen die vroeger dagen duurden terugbrengen tot minuten. Volgens het NCSC is een verdere toename van dit soort misbruik zeer waarschijnlijk.",
+      "body": [
+        "In labtests van het NCSC kostte het bekladden van een eenvoudige website ongeveer een minuut en minder dan 20 cent. Een kwetsbare versie van GitLab overnemen en de inlogpagina aanpassen duurde zo'n 35 minuten en kostte ongeveer 2 euro. De frameworks gebruiken bekende hulpmiddelen, maar zetten die tegelijk en zonder pauze in. Ze worden vaak te goeder trouw gebouwd voor beveiligingsonderzoek en staan openlijk op GitHub.",
+        "Het NCSC zag zulke software al bij aanvallen op het DIVD, Europese instellingen, de Zuid-Koreaanse financiële sector, webwinkels en telecombedrijven. Het raadt organisaties aan minder systemen en beheerpagina's bereikbaar te maken vanaf internet, snel te patchen, logboeken centraal te verzamelen en alarm te slaan bij ongewoon snelle of gelijktijdige acties. Het Duitse BSI waarschuwde op 26 november voor dezelfde ontwikkeling."
+      ],
+      "why": "Als een aanval nog maar een paar euro kost, kunnen veel meer kwaadwillenden toeslaan en hebben verdedigers minder tijd om in te grijpen.",
+      "source": "NCSC",
+      "url": "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
     },
     {
       "id": "sjoerdsma-tegenmaatregelen-match-act",
@@ -2729,245 +2921,6 @@
       "why": "Nu de bouw van AI-datacenters versnelt, worden hun stroomverbruik en uitstoot een steeds groter politiek vraagstuk.",
       "source": "AI Weekly (Harvard)",
       "url": "https://aiweekly.co/alerts/harvard-403-us-hyperscale-data-centers-burn-68-99-twh"
-    },
-    {
-      "id": "bessent-nvidia-topman-buiten",
-      "date": "2026-11-15",
-      "order": 110,
-      "cat": "wereld",
-      "tag": "Nvidia",
-      "title": "Bessent: Nvidia moet nieuwe topman buiten het bedrijf zoeken",
-      "summary": "De Amerikaanse minister van Financiën Scott Bessent wil een grondige schoonmaak bij Nvidia, met een opvolger van Jensen Huang van buiten het bedrijf. Het bestuur moet binnen tien dagen vragen beantwoorden over de naleving van exportregels.",
-      "body": [
-        "Bessent zei dat zondag in het Fox News-programma Sunday Morning Futures. Volgens hem gaat het verhaal tot nu toe te veel over Huangs privéleven, terwijl de echte vraag is of Nvidia via Singaporese tussenbedrijven chips aan Chinese klanten heeft verkocht. Ook de externe advocaten die het bestuur heeft ingeschakeld, moeten antwoord geven.",
-        "De minister richtte zijn kritiek ook op collega Howard Lutnick van Handel. Financiën, Defensie, Buitenlandse Zaken en de handelsvertegenwoordiger wilden het Singaporese Megaspeed al maanden op de Amerikaanse zwarte lijst zetten, maar Handel hield dat volgens Bessent tegen. Lutnick reist deze week toch met president Trump mee naar China.",
-        "Huang stapte donderdag onverwacht op. Financieel directeur Colette Kress leidt Nvidia voorlopig; volgens de Financial Times polste het bestuur Arm-topman Rene Haas als opvolger."
-      ],
-      "why": "Als de regering zich zo openlijk met de opvolging bemoeit, wordt de leiding van de belangrijkste AI-chipmaker een politieke kwestie.",
-      "source": "The Star (Reuters)",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/16/bessent-says-nvidia-must-039go-outside-the-company039-to-find-new-ceo"
-    },
-    {
-      "id": "huang-terugkeer-campagne",
-      "date": "2026-11-15",
-      "order": 104,
-      "cat": "wereld",
-      "tag": "Nvidia",
-      "title": "Huang en bondgenoten voeren campagne voor zijn terugkeer bij Nvidia",
-      "summary": "Jensen Huang praat met vertrouwelingen over een mogelijke terugkeer als topman van Nvidia, meldt de Financial Times. Een bondgenoot zegt dat ze een team van techbestuurders samenstellen om het bestuur en het Witte Huis te bewerken.",
-      "body": [
-        "De gesprekken vinden plaats vier dagen na Huangs plotselinge vertrek. Een open brief met de oproep hem terug te halen is ondertekend door onder anderen Elon Musk, Tim Sweeney van Epic en duizenden Nvidia-medewerkers. Volgens een andere nieuwsbrief zette ook een petitie van werknemers meer dan 150.000 handtekeningen neer, al is dat aantal niet onafhankelijk bevestigd.",
-        "De campagne botst met de lijn van minister Bessent, die juist een buitenstaander aan het roer wil. Nvidia publiceert op 17 november zijn kwartaalcijfers; het bedrijf rekent op een omzet van ongeveer 108 miljard dollar."
-      ],
-      "why": "Een strijd om de top kan Nvidia maandenlang verlammen, juist nu klanten steeds vaker eigen chips ontwikkelen.",
-      "source": "AI Weekly (Financial Times)",
-      "url": "https://aiweekly.co/alerts/ft-jensen-huang-builds-war-room-of-silicon-valley-allies-to-lobby-for-return-as"
-    },
-    {
-      "id": "claude-godel-notitieboeken",
-      "date": "2026-11-15",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "Anthropic",
-      "title": "Claude ontcijfert honderden stellingen in notitieboeken van Gödel",
-      "summary": "Claude heeft in een paar dagen 663 mogelijke stellingen gevonden in de notitieboeken van wiskundige Kurt Gödel. Een logicus uit Helsinki had het model zijn uitwerkingen gegeven van ruim duizend pagina's in een verouderd steno.",
-      "body": [
-        "Het gaat om 1009 pagina's. Met de hand vorderde het werk ongeveer een pagina per week; het model leverde de kandidaat-stellingen binnen enkele dagen aan.",
-        "Daarna ging een automatische bewijscontrole over de resultaten. Die bevestigde er ongeveer 400, wist er zo'n 200 te herstellen en wees er ongeveer 50 aan als onjuist. The Guardian bracht het verhaal op 13 november naar buiten."
-      ],
-      "why": "Het laat zien hoe AI historisch archiefwerk dat decennia zou kosten kan versnellen, met een automatische controle als vangnet voor fouten.",
-      "source": "Daily AI Caffeine",
-      "url": "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-15-nov-26"
-    },
-    {
-      "id": "apple-openevidence-gezondheidsstudie",
-      "date": "2026-11-15",
-      "order": 98,
-      "cat": "wereld",
-      "tag": "Apple",
-      "title": "Apple onderzoekt hoe mensen AI gebruiken voor gezondheidsvragen",
-      "summary": "Apple zoekt tot 200.000 Amerikaanse iPhone-gebruikers voor een studie naar het gebruik van AI bij gezondheidsvragen. Het bedrijf werkt daarvoor samen met OpenEvidence, een AI-dienst voor artsen.",
-      "body": [
-        "Deelnemers moeten ouder zijn dan 21 en minstens een iPhone 15 met iOS 26 en Apple Intelligence hebben. Ruim een jaar lang stellen ze vragen in een aparte app, beoordelen ze de antwoorden op juistheid en volledigheid en vullen ze maandelijks een vragenlijst in. De antwoorden steunen op vakbladen als NEJM, JAMA en Nature.",
-        "Wie wil, kan ook gegevens uit de Gezondheid-app delen, zoals hartslag in rust, beweging, slaap en labuitslagen. Apple anonimiseert de data voordat ze naar een externe cloud gaan en gebruikt ze niet om modellen te trainen; OpenEvidence wist vragen en antwoorden binnen 24 uur. Ter vergelijking: OpenAI zegt wekelijks 300 miljoen gezondheidsvragen via ChatGPT te krijgen."
-      ],
-      "why": "Apple legt hiermee wetenschappelijke grond onder medische AI-antwoorden, voordat het die mogelijk in Siri of de Gezondheid-app inbouwt.",
-      "source": "AI Weekly (TechCrunch)",
-      "url": "https://aiweekly.co/alerts/apple-and-openevidence-launch-health-ai-usage-study-targeting-200000-us-iphone"
-    },
-    {
-      "id": "faa-vliegstop-smart",
-      "date": "2026-11-15",
-      "order": 95,
-      "cat": "wereld",
-      "tag": "Luchtvaart",
-      "title": "Landelijke vliegstop in de VS zet AI-systeem van de FAA in de schijnwerpers",
-      "summary": "Vrijdag mocht in de Verenigde Staten ruim vier uur lang geen enkel vliegtuig vertrekken. Volgens de regering lag het aan verouderde telecomapparatuur, niet aan het nieuwe AI-systeem voor de luchtverkeersleiding.",
-      "body": [
-        "Het was de eerste landelijke vliegstop sinds januari 2023; minstens 827 vluchten moesten uitwijken. Volgens de autoriteiten raakten switches en routers in oude telecomsystemen overbelast. Minister van Transport Sean Duffy noemde het uitgesloten dat SMART, het AI-systeem van luchtvaartautoriteit FAA, er iets mee te maken had: het doet verkeersleiders alleen voorstellen.",
-        "Toch lopen er onderzoeken van de FAA en het ministerie van Binnenlandse Veiligheid. SMART is gebouwd door Air Space Intelligence onder een contract van 875 miljoen dollar; dat bedrijf ontkent dat zijn software de storing veroorzaakte. Het systeem draait sinds 21 september bij drie vliegvelden rond Washington, en in oktober vroegen ruim twintig Congresleden de FAA al om het gebruik te pauzeren tot er meer bekend is over veiligheidstests en de training van verkeersleiders."
-      ],
-      "why": "Hoe dan ook de oorzaak blijkt: de discussie over AI in de luchtverkeersleiding laait door deze storing verder op.",
-      "source": "Daily AI Caffeine",
-      "url": "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-15-nov-26"
-    },
-    {
-      "id": "azie-oplichting-ai",
-      "date": "2026-11-15",
-      "order": 90,
-      "cat": "wereld",
-      "tag": "Oplichting",
-      "title": "Oplichters in Azië maken 136,5 miljard dollar buit, steeds vaker met AI",
-      "summary": "Slachtoffers in dertien Aziatische landen verloren het afgelopen jaar naar schatting 136,5 miljard dollar aan oplichters. Volgens de Global Anti-Scam Alliance zetten criminelen AI in bij elke stap van hun werk.",
-      "body": [
-        "De cijfers komen uit een onderzoek van de alliantie met de Taiwanese maker van de app Whoscall, gepresenteerd op een top in Bangkok. Van de ondervraagde volwassenen kwam 71 procent een poging tot oplichting tegen; een kwart van wie erop inging, raakte geld kwijt. Telefoontjes, sms'jes en chatapps zijn de belangrijkste kanalen.",
-        "Berichten die door AI zijn geschreven, misleiden volgens de alliantie vijf keer zo vaak als handgeschreven teksten. Bendes klonen ook de stemmen van directeuren en familieleden. Na invallen in onder meer Cambodja zijn de groepen uiteengevallen in kleinere cellen in het Midden-Oosten, Mexico en Oost-Europa."
-      ],
-      "why": "AI maakt oplichting goedkoper en overtuigender, waardoor de schade sneller groeit dan politie en platforms kunnen bijhouden.",
-      "source": "The Thaiger",
-      "url": "https://thethaiger.com/news/national/asia-scam-losses-hit-us136-5-billion-as-gangs-turn-to-ai"
-    },
-    {
-      "id": "nvidia-taiwan-smokkelzaak",
-      "date": "2026-11-15",
-      "order": 88,
-      "cat": "wereld",
-      "tag": "Nvidia",
-      "title": "Nvidia drong in Taiwan aan op sparen van verdachte manager",
-      "summary": "Vertegenwoordigers van Nvidia benaderden Taiwanese politici om te pleiten tegen de vervolging van een manager in een zaak over chipsmokkel naar China, meldt Bloomberg. De politici antwoordden dat ze in die zaak geen rol hebben.",
-      "body": [
-        "De manager, met de achternaam Chang, werd in juli aangehouden en in augustus aangeklaagd voor valsheid in geschrifte en trouwbreuk. Het Openbaar Ministerie in Keelung eist vijf jaar cel en noemt hem de spil van een netwerk dat 74 servers met Nvidia-chips naar China verscheepte. De kustwacht onderschepte in mei nog eens 56 servers; ook twee medewerkers van Super Micro zijn aangeklaagd.",
-        "Nvidia zegt geen aanwijzing te hebben dat zijn werknemer van de omleiding wist. Het bedrijf vroeg ook TSMC om advies, maar de chipfabrikant wilde zich er niet mee bemoeien. Het parket zegt niets te weten van contacten tussen Nvidia en de overheid."
-      ],
-      "why": "Het verhaal komt op het moment dat Washington Nvidia's omgang met exportregels al onder een vergrootglas legt.",
-      "source": "AI Weekly (Bloomberg)",
-      "url": "https://aiweekly.co/alerts/nvidia-lobbied-taipei-over-indicted-chip-smuggling-manager"
-    },
-    {
-      "id": "artex-aanvallen-webwinkels",
-      "date": "2026-11-15",
-      "order": 85,
-      "cat": "wereld",
-      "tag": "Cybercrime",
-      "title": "Zelfstandige AI-aanvallers bestoken grote Europese webwinkelorganisatie",
-      "summary": "Een grote Europese e-commerceorganisatie wordt al dagen aangevallen met ARTEX, een systeem waarin meerdere AI-agents tegelijk en zelfstandig werken. Er zijn sterke aanwijzingen dat ook andere webwinkels wereldwijd doelwit zijn.",
-      "body": [
-        "De agents zouden hun aanpak aanpassen aan de verdediging die ze tegenkomen. Welke organisatie getroffen is en wie erachter zit, is niet bekend.",
-        "ARTEX is een Chinees open-sourceprogramma, oorspronkelijk bedoeld om met toestemming de beveiliging van systemen te testen. Beveiligingsbedrijf Check Point meldde begin november al dat criminelen het grootschalig gebruiken; het vond ruim 1600 bereikbare installaties. Nadat het programma was ingezet tegen Zuid-Koreaanse banken, sloot de maker de code af, maar kopieën blijven in omloop."
-      ],
-      "why": "Als aanvallen grotendeels zonder menselijke sturing verlopen, kunnen kleine criminele groepen op grote schaal toeslaan.",
-      "source": "Cloud Expo",
-      "url": "https://cloudexpo.nl/nieuws/al-dagen-cyberaanvallen-met-autonoom-ai-framework-op-grote-europese-webwinkelorganisatie"
-    },
-    {
-      "id": "megaspeed-alice-huang",
-      "date": "2026-11-15",
-      "order": 84,
-      "cat": "wereld",
-      "tag": "Megaspeed",
-      "title": "Megaspeed: Alice Huang vertrok al in 2025",
-      "summary": "Het Singaporese cloudbedrijf Megaspeed zegt dat Alice Huang er sinds eind augustus 2025 niet meer werkt. Het bedrijf laat externe advocaten de berichten over zijn toeleveringsketen onderzoeken.",
-      "body": [
-        "Megaspeed is sinds 2023 officiële cloudpartner van Nvidia en kocht volgens CNBC in ongeveer twee jaar voor ruim 4,8 miljard dollar aan Nvidia-chips. Het bedrijf wordt ervan verdacht Chinese klanten te helpen chips voor Zuidoost-Aziatische datacenters door te sluizen naar China. Megaspeed zegt zich aan de Amerikaanse exportregels te houden en wil daar intern opnieuw naar kijken.",
-        "Over het privéleven van Huang doet het bedrijf geen uitspraken. Het Singaporese ministerie van Binnenlandse Zaken zei tegen The Wall Street Journal dat er geen onderzoek naar haar loopt, in tegenspraak met eerdere berichten over banden met de Chinese inlichtingendienst."
-      ],
-      "why": "Megaspeed staat in het middelpunt van het schandaal dat Nvidia zijn topman kostte en de vraag oproept hoe lek de Amerikaanse exportregels zijn.",
-      "source": "AI Weekly (CNBC)",
-      "url": "https://aiweekly.co/alerts/megaspeed-says-alice-huang-exited-aug-2025-opens-outside-probe"
-    },
-    {
-      "id": "tesla-cybercab-particulieren",
-      "date": "2026-11-15",
-      "order": 80,
-      "cat": "wereld",
-      "tag": "Tesla",
-      "title": "Particulieren kunnen de zelfrijdende Cybercab van Tesla reserveren",
-      "summary": "Tesla neemt voorbestellingen aan voor de Cybercab, een robotauto zonder stuur en pedalen. Particulieren betalen 299 dollar per maand voor een abonnement.",
-      "body": [
-        "Leveringen beginnen pas als lokale toezichthouders definitief toestemming geven voor zulke voertuigen. Waar de eerste auto's rijden en wanneer Europa aan de beurt is, maakte Tesla niet bekend."
-      ],
-      "why": "Tesla verschuift de robotauto van een taxidienst naar iets wat consumenten zelf in huis halen, al bepalen toezichthouders het tempo.",
-      "source": "The State of Tech",
-      "url": "https://thestateoftech.substack.com/p/the-state-of-tech-van-zondag-15-november"
-    },
-    {
-      "id": "noord-korea-deepfakegesprekken",
-      "date": "2026-11-15",
-      "order": 78,
-      "cat": "wereld",
-      "tag": "Cybercrime",
-      "title": "VS leggen Noord-Koreaanse oplichting met nepvideogesprekken stil",
-      "summary": "Amerikaanse autoriteiten hebben de servers in beslag genomen achter FaceStealer, een Noord-Koreaanse campagne met nagespeelde videogesprekken. De daders buitten in anderhalf jaar ruim 400 miljoen dollar aan cryptomunten.",
-      "body": [
-        "Slachtoffers werden in nepvergaderingen op Zoom of Teams gelokt, waar vooraf opgenomen camerabeelden van bekenden werden afgespeeld. De FBI vond meer dan 900 heimelijk opgenomen fragmenten. Beveiliger Arctic Wolf telde 677 doelwitten in 58 landen; ruim 80 procent was oprichter of bestuurder.",
-        "De campagne wordt toegeschreven aan BlueNoroff, een hackersgroep die al langer met nepvideogesprekken werkt. Justitie bevroor daarnaast 2,7 miljard dollar die te maken heeft met een roof van 6,4 miljard bij Binance, en wil nog eens 1,2 miljard in beslag nemen."
-      ],
-      "why": "Een vertrouwd gezicht in beeld bewijst niets meer, en juist bestuurders met toegang tot geld zijn het doelwit.",
-      "source": "AI Weekly (BleepingComputer)",
-      "url": "https://aiweekly.co/alerts/doj-disrupts-north-koreas-facestealer-deepfake-call-scheme-after-400m-crypto"
-    },
-    {
-      "id": "stanford-lasersimulatie",
-      "date": "2026-11-15",
-      "order": 75,
-      "cat": "wereld",
-      "tag": "Wetenschap",
-      "title": "AI rekent lasersimulaties 250 keer sneller door",
-      "summary": "Onderzoekers van Stanford en een Amerikaans versnellerlaboratorium bouwden een AI-model dat in milliseconden voorspelt hoe krachtig laserlicht zich in bepaalde kristallen gedraagt, vrijwel zonder verlies aan nauwkeurigheid.",
-      "body": [
-        "Het model is bedoeld voor röntgenlaserfaciliteiten, waar onderzoekers experimenten dan tijdens de meting kunnen voorspellen en bijsturen. Het blijft wel een benadering: of het even goed werkt voor andere kristallen en proeven, is nog niet getest."
-      ],
-      "why": "Snellere simulaties maken dure meettijd bij grote onderzoeksinstallaties efficiënter.",
-      "source": "The State of Tech",
-      "url": "https://thestateoftech.substack.com/p/the-state-of-tech-van-zondag-15-november"
-    },
-    {
-      "id": "samsung-sds-anthropic-openai",
-      "date": "2026-11-15",
-      "order": 72,
-      "cat": "wereld",
-      "tag": "Samsung",
-      "title": "Samsung SDS wil Anthropic en OpenAI als huurder in Koreaanse datacenters",
-      "summary": "Samsung SDS voert verkennende gesprekken met Anthropic en OpenAI over ruimte in nieuwe AI-datacenters in Zuid-Korea, meldt de Financial Times. Voorwaarden en capaciteit zijn nog niet bekend, en geen van de drie bedrijven bevestigt de gesprekken.",
-      "body": [
-        "Samsung wil alles uit één hand leveren: zusterbedrijf Samsung C&T bouwt de gebouwen en energiecentrales, Samsung SDS ontwerpt en beheert de datacenters. Begin november ging in Gumi de eerste schop in de grond voor een datacenter dat alleen voor AI bedoeld is, met eerst 60 en later 120 megawatt.",
-        "Analisten verwachten dat de datacenteromzet van Samsung SDS in 2031 rond 6,6 biljoen won (4,9 miljard dollar) ligt, ongeveer zes keer zoveel als nu."
-      ],
-      "why": "AI-labs zoeken wereldwijd naar rekenkracht, en Zuid-Korea wil daar met zijn chip- en bouwbedrijven van profiteren.",
-      "source": "AI Weekly (Financial Times)",
-      "url": "https://aiweekly.co/alerts/samsung-sds-courts-anthropic-openai-for-korea-data-centres"
-    },
-    {
-      "id": "bland-tofu-1-spraakmodel",
-      "date": "2026-11-15",
-      "order": 62,
-      "cat": "wereld",
-      "tag": "Bland",
-      "title": "Bland toont spraakmodel voor telefoongesprekken met veel lawaai",
-      "summary": "Het bedrijf Bland heeft Tofu-1 voorgesteld, een model dat tegelijk luistert, nadenkt en praat. Het verwerkt geluid rechtstreeks, zonder eerst een uitgeschreven tekst te maken.",
-      "body": [
-        "Bland zegt dat Tofu-1 de stem van de beller kan scheiden van een televisie, een huilend kind, verkeer of toetstonen, en om herhaling vraagt als de beller onverstaanbaar is. Het model is bedoeld voor gesprekken vanuit auto's en ziekenhuiskamers. Onafhankelijke metingen, de omvang van het model en prijzen zijn nog niet gepubliceerd.",
-        "Voorlopig krijgt alleen een beperkt aantal bedrijven in bankwezen, zorg, verzekeringen en overheid toegang. Bredere beschikbaarheid staat gepland voor januari; Tofu-1 is het eerste model uit een geplande reeks."
-      ],
-      "why": "Spraakassistenten struikelen vaak over achtergrondgeluid; lukt dat beter, dan kunnen ze meer klantgesprekken overnemen.",
-      "source": "AI Weekly (MarkTechPost)",
-      "url": "https://aiweekly.co/alerts/bland-ai-unveils-tofu-1-a-full-duplex-speech-to-speech-model-built-for-noisy"
-    },
-    {
-      "id": "san-francisco-verklaring-nederland",
-      "date": "2026-11-15",
-      "order": 30,
-      "cat": "nederland",
-      "tag": "Buitenlandse Zaken",
-      "title": "Nederland tekent naar verwachting volgende week Amerikaanse AI-verklaring",
-      "summary": "De VS en een groep bondgenoten hebben zondag de Verklaring van San Francisco getekend, die AI-toeleveringsketens moet beschermen tegen Chinese invloed. Nederland, Duitsland, Zweden en de Europese Commissie zetten er volgens de Amerikaanse onderminister Jacob Helberg volgende week hun handtekening onder.",
-      "body": [
-        "Volgens het Amerikaanse ministerie van Buitenlandse Zaken tekenden Australië, India, Israël, Japan, Zuid-Korea, Qatar, Singapore, de Verenigde Arabische Emiraten en het Verenigd Koninkrijk. De landen stellen samen een lijst op van kwetsbare technologieën en schakels, van chips en kritieke grondstoffen tot energie, transport en logistiek. Werkgroepen gaan aan de slag met innovatie, AI-gebruik en veiligheid.",
-        "De verklaring valt onder Pax Silica, het Amerikaanse bondgenootschap voor chips en AI waar Nederland zich in juni bij aansloot. Minister Sjoerdsma van Buitenlandse Handel tekende toen in Washington. De nieuwe stap komt vlak voor de ontmoeting van president Trump met Xi Jinping op de APEC-top in Shenzhen."
-      ],
-      "why": "Met ASML zit Nederland midden in de chipketen, en elke Amerikaanse afspraak over die keten raakt de Nederlandse economie direct.",
-      "source": "The Tribune (ANI)",
-      "url": "https://www.tribuneindia.com/news/usa-news/india-signs-us-led-declaration-to-safeguard-ai-supply-chains-report"
     },
     {
       "id": "aireport-2026-11-12",
