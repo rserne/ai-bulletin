@@ -1,6 +1,245 @@
 {
-  "updatedAt": "2026-12-02T06:00:47Z",
+  "updatedAt": "2026-12-03T05:59:59Z",
   "items": [
+    {
+      "id": "huang-erkent-chips-china-onder-ede",
+      "date": "2026-12-02",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "Nvidia",
+      "title": "Huang erkent onder ede dat Nvidia-chips in China belandden",
+      "summary": "Jensen Huang heeft volgens Congreslid Gregory Meeks tijdens een verhoor van ongeveer twaalf uur toegegeven dat een deel van de Nvidia-chips toch naar China is doorgesluisd. Eerder had de Nvidia-topman dat steeds ontkend.",
+      "body": [
+        "De Republikeinse commissievoorzitter Brian Mast verweet Huang bewuste blindheid: op veel vragen antwoordde hij dat hij het zich niet herinnerde of niet wist. Volgens Meeks schoof Huang veel verantwoordelijkheid door naar Nvidia's hoofdjurist Tim Teter, die woensdag zelf achter gesloten deuren werd gehoord. Huang zou ook hebben erkend dat hij geregeld berichten wist, ook met president Trump, en heeft beloofd die voortaan te bewaren.",
+        "Trump nam het voor hem op en noemde zijn verklaring waarheidsgetrouw. Het aandeel Nvidia zakte woensdag ongeveer 3,6 procent. Donderdag volgt Huangs eerste openbare verhoor, bij de bankencommissie van de Senaat; handelsminister Howard Lutnick moet daar op 17 december verschijnen, nadat voorzitter Tim Scott met een dagvaarding had gedreigd."
+      ],
+      "why": "De bekentenis vergroot de druk in Washington om de export van AI-chips strenger te controleren.",
+      "source": "Yahoo News (AFP)",
+      "url": "https://www.yahoo.com/news/politics/articles/nvidias-top-lawyer-faces-congress-151717698.html"
+    },
+    {
+      "id": "sanders-ai-nationale-noodtoestand",
+      "date": "2026-12-02",
+      "order": 95,
+      "cat": "wereld",
+      "tag": "VS",
+      "title": "Bernie Sanders noemt AI een nationale noodsituatie",
+      "summary": "Senator Bernie Sanders heeft in de Amerikaanse Senaat AI tot nationale noodsituatie uitgeroepen. Hij wil dat het Congres binnen enkele weken een pauze op geavanceerde AI en een verbod op superintelligentie aanneemt.",
+      "body": [
+        "Sanders haalde in zijn toespraak waarschuwingen aan van Yoshua Bengio en Geoffrey Hinton, maar ook van Dario Amodei van Anthropic en Elon Musk. Hij benadrukte dat hij niet tegen vooruitgang is, maar liever het zekere voor het onzekere neemt. Formeel kan alleen de president een nationale noodtoestand afkondigen; de woorden van Sanders zijn vooral een politiek signaal.",
+        "Hij wees ook op verzet in het land: van de 47 lokale referenda over AI-datacenters dit jaar ging er volgens hem maar één uit in het voordeel van de bouw. Hoe een pauze in de praktijk zou werken, terwijl AI wereldwijd wordt ontwikkeld, is onduidelijk. Sanders diende in september al een wet in voor een verbod op superintelligentie en een apart ministerie voor AI."
+      ],
+      "why": "Met Sanders neemt een prominente politicus de roep om een AI-pauze mee naar de Amerikaanse Senaat.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+    },
+    {
+      "id": "openai-dots-plus-europa",
+      "date": "2026-12-02",
+      "order": 90,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "Persoonlijke agents van ChatGPT nu ook voor Plus en in Europa",
+      "summary": "OpenAI stelt Dots, zijn altijd actieve persoonlijke agents, open voor abonnees van ChatGPT Plus. Ook gebruikers in de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland krijgen voor het eerst toegang.",
+      "body": [
+        "Elke Dot draait op een eigen virtuele computer en kan meer dan tienduizend koppelingen gebruiken, zoals Gmail, Slack en Google Drive, om bijvoorbeeld een tafel te reserveren, boodschappen te bestellen of prijzen in de gaten te houden. Nieuw is een overzicht waarin je lopende taken kunt volgen en stopzetten, en Dots kunnen met toestemming inloggen via een wachtwoordbeheerder als 1Password.",
+        "Een aantal functies blijft voorlopig Amerikaans: betalen via ChatGPT Wallet en sms'en met een Dot. Eigen e-mailadressen voor Dots en live meedoen aan vergaderingen zijn aangekondigd maar nog niet beschikbaar. Dots verschenen in september, eerst alleen voor het duurdere Pro-abonnement."
+      ],
+      "why": "Voor Nederlandse gebruikers wordt een AI-agent die zelfstandig taken uitvoert hiermee voor het eerst bereikbaar voor de prijs van een gewoon abonnement.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    },
+    {
+      "id": "gemini-4-live-translate",
+      "date": "2026-12-02",
+      "order": 88,
+      "cat": "wereld",
+      "tag": "Google",
+      "title": "Google maakt gesproken Gemini drie keer sneller",
+      "summary": "Google heeft Gemini 4 Live en Gemini 4 Live Translate uitgebracht, nieuwe spraakmodellen voor gesprekken en tolkwerk. Gemini 4 Live begint volgens Google na 0,39 seconde te antwoorden, ruim drie keer sneller dan zijn voorganger.",
+      "body": [
+        "De vertaalversie begint in minder dan twee seconden te tolken, tegen ruim drie seconden eerder, en ondersteunt meer dan zeventig talen. Die zit in de Translate-app voor Android en iOS, werkt met elke koptelefoon en komt ook naar Google Meet voor betalende abonnees. Gemini 4 Live verschijnt in de Gemini-app, Search Live en de slimme bril die Google op 10 december in de winkel brengt.",
+        "Ontwikkelaars krijgen een voorproef met ruim tweeduizend stemmen en een modus waarin het model meekijkt via camera of scherm en uit zichzelf iets zegt als er iets verandert. Alle snelheids- en kwaliteitscijfers komen uit Googles eigen tests. Elke audiostroom krijgt een onhoorbaar watermerk."
+      ],
+      "why": "Snellere spraak en vertaling maken AI bruikbaarder als gesprekspartner en tolk in het dagelijks leven.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "id": "nsa-cisa-cryptografie-ai-ontdekkingen",
+      "date": "2026-12-02",
+      "order": 85,
+      "cat": "wereld",
+      "tag": "Cyberveiligheid",
+      "title": "Amerikaanse diensten: AI-bedrijven meldden ontdekkingen over versleuteling",
+      "summary": "De NSA, CISA en het Amerikaanse bureau voor cyberbeleid zeggen dat AI-bedrijven hun recente ontdekkingen hebben gemeld die gevolgen hebben voor de veiligheid van sommige versleuteling. Een directe, wijdverbreide dreiging is er volgens hen niet.",
+      "body": [
+        "De NSA roept beheerders van geheime en militaire netwerken wel op hun overstap naar versleuteling die bestand is tegen quantumcomputers meteen te versnellen. Een bijbehorende handleiding vraagt hen een aantal methoden op te sporen en te verwijderen, maar zegt nergens dat die gekraakt zijn. Als noodoplossing raadt de dienst langere sleutels aan, zoals RSA van 3072 bits.",
+        "Of de verklaring over Anthropic gaat, dat vorige week onderzoek publiceerde naar een aanval op roosterversleuteling, is niet duidelijk: de NSA spreekt over meerdere bedrijven en laat de roosterstandaarden ongemoeid. Bestaande deadlines blijven staan: 2030 voor sleuteluitwisseling en 2031 voor digitale handtekeningen."
+      ],
+      "why": "Dat inlichtingendiensten nu publiek reageren, laat zien hoe serieus overheden de rol van AI in het kraken van versleuteling nemen.",
+      "source": "The Record",
+      "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    },
+    {
+      "id": "clay-instituut-riemann-prijs-ai",
+      "date": "2026-12-02",
+      "order": 82,
+      "cat": "wereld",
+      "tag": "Wiskunde",
+      "title": "Clay-instituut twijfelt over miljoenenprijs voor bewijs met Claude",
+      "summary": "Het Clay Mathematics Institute weet nog niet of Levent Alpöge de prijs van een miljoen dollar krijgt voor zijn bewijs van de Riemann-hypothese. Hij werkt bij Anthropic en leunde zwaar op Claude.",
+      "body": [
+        "Directeur Martin Bridson zei tegen de BBC dat de regels uit een tijd zonder AI stammen en dat de situatie zonder precedent is; de gesprekken lopen nog. De regels vragen bovendien om publicatie, twee jaar wachttijd en brede aanvaarding, dus een besluit kan lang duren.",
+        "Alpöge meldde in november dat een nog niet uitgebrachte versie van Claude hem vaak voor was. Fields-medaillewinnaar James Maynard noemde het resultaat opwindend, maar ook wat onbevredigend, omdat nog geen mens het bewijs volledig begrijpt. Ook bij een met AI gevonden bewijs rond de Navier-Stokes-vergelijkingen speelt de vraag wie de eer verdient."
+      ],
+      "why": "De vraag wie de eer krijgt voor ontdekkingen met AI wordt nu ook in de wetenschap heel concreet.",
+      "source": "Resultsense",
+      "url": "https://www.resultsense.com/news/2026-12-02-clay-institute-riemann-prize-ai-proof/"
+    },
+    {
+      "id": "instagram-label-realistische-ai",
+      "date": "2026-12-02",
+      "order": 80,
+      "cat": "wereld",
+      "tag": "Meta",
+      "title": "Instagram beveelt realistische AI-beelden zonder label niet meer aan",
+      "summary": "Instagram toont realistische AI-beelden, -video's en -audio zonder label niet langer in de aanbevelingen. Makers moeten voortaan ook fotorealistische AI-afbeeldingen als zodanig markeren.",
+      "body": [
+        "De maatstaf is of iemand het materiaal redelijkerwijs voor een echte foto of opname kan houden. Kleine bewerkingen en duidelijk gestileerd werk, zoals tekenfilms, zijn uitgezonderd. Wie herhaaldelijk zonder label post, kan voor zijn hele profiel uit de aanbevelingen verdwijnen; een label toevoegen of een herbeoordeling vragen herstelt dat.",
+        "Instagram herkent AI-materiaal aan de metadata die makers van AI-programma's meegeven en waarschuwt voortaan al vóór het plaatsen. Het bedrijf geeft toe dat het systeem fouten kan maken en content kan missen. Op Facebook heet het label voor pagina's met AI-personages voortaan 'AI-generated Page'."
+      ],
+      "why": "Door bereik aan eerlijkheid te koppelen, geeft Meta makers een sterke prikkel om AI-materiaal te melden.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/instagram-ai-label-realistic-images-recommendations"
+    },
+    {
+      "id": "aws-claude-eigen-datacenter",
+      "date": "2026-12-02",
+      "order": 78,
+      "cat": "wereld",
+      "tag": "Anthropic",
+      "title": "Bedrijven kunnen Claude voortaan in hun eigen datacenter draaien",
+      "summary": "Amazon Web Services en Anthropic maken het voor het eerst mogelijk om Claude in het eigen datacenter van een klant te laten draaien. Dat gebeurt via AWS AI Factories, waarbij de klant ruimte en stroom levert en Amazon de rest beheert.",
+      "body": [
+        "Volgens Anthropic blijven prompts en antwoorden standaard binnen het gebouw van de klant, en Amazon zegt dat AWS en Anthropic er zelf niet bij kunnen. De modelgewichten blijven geheim. Anthropic noemt als voorbeeld een bank in een land met strenge regels over waar gegevens mogen staan, die Claude inzet tegen fraude en witwassen.",
+        "Prijzen, landen en een startdatum zijn niet bekendgemaakt. Tegelijk verscheen een testversie van Claude Managed Agents in Amazon Bedrock, voor agents die lang zelfstandig doorwerken."
+      ],
+      "why": "Banken, ziekenhuizen en overheden die hun gegevens niet naar de cloud mogen sturen, kunnen zo toch een topmodel gebruiken.",
+      "source": "tbreak",
+      "url": "https://tbreak.com/aws-ai-factories-claude-on-premises-anthropic/"
+    },
+    {
+      "id": "frontiercs2-claude-onderzoek",
+      "date": "2026-12-02",
+      "order": 74,
+      "cat": "wereld",
+      "tag": "Onderzoek",
+      "title": "Claude verbetert vaker dan concurrenten gepubliceerd informaticaonderzoek",
+      "summary": "Onderzoekers van Berkeley lieten AI-agents proberen de kern van 48 gepubliceerde informatica-artikelen beter te maken. Claude Opus 5.5 in Claude Code slaagde daar 28 keer in.",
+      "body": [
+        "Voor de test FrontierCS 2 haalden de onderzoekers uit elk artikel, verdeeld over dertien vakgebieden, de code van de belangrijkste vinding weg. De agents kregen vijf uur om iets beters te bouwen, en dat telde alleen als het op elke gevraagde maatstaf én op onbekende testgevallen beter scoorde. Gemini 4 Carbon en Gemini 4 Argon kwamen elk tot 26 geslaagde opdrachten.",
+        "Zestien opdrachten werden door geen enkele van de twaalf geteste agents gehaald. De test moet laten zien of AI echt onderzoek vooruit kan helpen, in plaats van alleen puzzels op te lossen."
+      ],
+      "why": "De test meet of AI-agents bestaand wetenschappelijk werk kunnen overtreffen, een belangrijke stap richting AI die zelf onderzoek doet.",
+      "source": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+    },
+    {
+      "id": "nhs-cariheart-hartaanval",
+      "date": "2026-12-02",
+      "order": 72,
+      "cat": "wereld",
+      "tag": "Zorg",
+      "title": "Engelse zorg gaat AI inzetten die hartaanvallen jaren vooruit voorspelt",
+      "summary": "De Engelse NHS gaat CaRi-Heart gebruiken, een AI-programma dat het risico op een hartaanval tot tien jaar vooruit inschat. Het is ontwikkeld door Caristo Diagnostics, een spin-off van de universiteit van Oxford.",
+      "body": [
+        "Het programma zoekt op CT-scans van het hart naar ontsteking in het vet rond de kransslagaders. Volgens nieuwe richtlijnen van het Engelse instituut NICE komt het beschikbaar voor patiënten met pijn op de borst die zo'n scan krijgen. Voor patiënten met vernauwde kransslagaders wordt drie jaar lang extra bewijs verzameld.",
+        "Modellering van Oxford schat dat analyse van 5000 scans 129 sterfgevallen door hartproblemen en 96 hartaanvallen kan voorkomen. In een NHS-studie met 1600 patiënten begon of verhoogde ongeveer de helft na de test zijn gebruik van cholesterolverlagers."
+      ],
+      "why": "Het laat zien hoe AI bestaande scans meer kan laten opleveren zonder extra onderzoek voor de patiënt.",
+      "source": "Kill The AI",
+      "url": "https://killtheai.com/news/top-10-ai-news-today-december-3-2026/"
+    },
+    {
+      "id": "canada-nexcol-125000-documenten",
+      "date": "2026-12-02",
+      "order": 68,
+      "cat": "wereld",
+      "tag": "Cyberveiligheid",
+      "title": "AI-aanval op Canadees exportsysteem trof 125.000 documenten",
+      "summary": "De inbraak in NEXCOL, het Canadese systeem voor vergunningen voor de export van militaire en strategische goederen, raakte zo'n 125.000 documenten en 4600 personen of organisaties. Canada houdt de aanvallers verantwoordelijk die AI-hulpmiddelen gebruikten.",
+      "body": [
+        "Het ministerie van Buitenlandse Zaken ontdekte de inbraak op 25 november, haalde het systeem offline en zette het op 28 november weer aan. Minister Anita Anand zegt dat alle getroffen gebruikers zijn benaderd. Premier Mark Carney waarschuwde dat aanvallen met AI vaker zullen voorkomen.",
+        "Wie erachter zit en wat er in de documenten staat, heeft Canada niet gezegd. De zaak volgt op een reeks aanvallen met AI-hulpmiddelen op overheden, waaronder die op de Britse uitkeringsinstantie DWP."
+      ],
+      "why": "Het is een van de eerste keren dat een westerse regering een grote datadiefstal zo openlijk aan AI-aanvalssoftware koppelt.",
+      "source": "Kill The AI",
+      "url": "https://killtheai.com/news/top-10-ai-news-today-december-3-2026/"
+    },
+    {
+      "id": "icecat-daagt-openai-155-miljoen",
+      "date": "2026-12-02",
+      "order": 60,
+      "cat": "nederland",
+      "tag": "OpenAI",
+      "title": "Icecat sleept OpenAI voor de rechter en eist 155 miljoen euro",
+      "summary": "Het Amsterdamse Icecat, dat productgegevens verzamelt en verkoopt aan webwinkels als Bol en Amazon, daagt OpenAI voor de rechtbank in Amsterdam. Het bedrijf eist zo'n 155 miljoen euro aan gemiste licentie-inkomsten over ongeveer vier jaar.",
+      "body": [
+        "Volgens Icecat heeft OpenAI zijn productdatabank en de indeling daarvan zonder licentie gebruikt om ChatGPT te trainen, deels zelfs achter een digitale beveiliging, aldus topman Martijn Hoogeveen. Omdat ChatGPT productspecificaties nu zelf kan geven, ziet Icecat zijn verdienmodel aangetast. Het bedrijf zegt eerst tevergeefs een regeling te hebben gezocht en beroept zich op het databankenrecht en het auteursrecht.",
+        "Het is de eerste rechtszaak van een Nederlands bedrijf tegen OpenAI. Hoogleraar Martin Senftleben van de UvA zegt tegen de NOS dat de zaak kans maakt als Icecat kan aantonen dat het flink in zijn databank heeft geïnvesteerd. OpenAI had nog niet gereageerd; een zittingsdatum is niet bekend."
+      ],
+      "why": "De uitkomst kan bepalen of Europese databankenrechten AI-bedrijven kunnen dwingen te betalen voor de gegevens waarmee ze trainen.",
+      "source": "DutchNews",
+      "url": "https://www.dutchnews.nl/2026/12/amsterdam-company-sues-openai-over-data-sharing/"
+    },
+    {
+      "id": "ai-act-markering-bestaande-systemen",
+      "date": "2026-12-02",
+      "order": 55,
+      "cat": "nederland",
+      "tag": "AI-verordening",
+      "title": "Ook oudere AI-systemen moeten hun uitvoer nu markeren",
+      "summary": "Sinds 2 december moeten aanbieders van generatieve AI die al vóór 2 augustus op de Europese markt waren, alles wat hun systemen maken of bewerken machineleesbaar markeren. Hun overgangstermijn van vier maanden onder de AI-verordening is voorbij.",
+      "body": [
+        "Dat kan met metadata of een onzichtbaar watermerk; de wet schrijft geen vorm voor, maar de techniek moet zo betrouwbaar mogelijk zijn en met andere systemen samenwerken. Materiaal dat vóór 2 augustus is gemaakt, hoeft niet alsnog gemarkeerd te worden. Een AI-samenvatting telt als wezenlijke bewerking en valt er dus wel onder.",
+        "Los daarvan gelden sinds dezelfde datum twee nieuwe verboden: op AI die zonder toestemming realistisch seksueel materiaal van herkenbare mensen maakt, en op AI-materiaal van seksueel misbruik van kinderen. Wie deepfakes publiceert, moet daarnaast zichtbaar vermelden dat ze met AI zijn gemaakt."
+      ],
+      "why": "Voor iedereen die in Nederland AI-diensten aanbiedt, is markering van AI-materiaal nu een harde wettelijke plicht.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/ai-act-2-december-markering-bestaande-ai-systemen"
+    },
+    {
+      "id": "nederland-mist-deadline-platformwerk",
+      "date": "2026-12-02",
+      "order": 50,
+      "cat": "nederland",
+      "tag": "Platformwerk",
+      "title": "Nederland haalt Europese deadline voor regels over platformwerk niet",
+      "summary": "Nederland heeft de Europese richtlijn voor platformwerk niet op tijd ingevoerd; de deadline verliep op 2 december. Die richtlijn moet werkenden beschermen tegen beslissingen van algoritmes.",
+      "body": [
+        "Het kabinet meldde in november al dat de invoering achterliep, en een Nederlandse startdatum is er nog niet. Volgens de richtlijn hebben platformwerkers recht op uitleg over systemen die hen volgen of werk toewijzen, mogen alleen mensen een account blokkeren of opheffen en moeten belangrijke automatische beslissingen schriftelijk worden onderbouwd.",
+        "Het Nederlandse wetsvoorstel noemt vijf kenmerken van een dienstverband; wie er twee aantoont, mag uitgaan van een arbeidscontract, tenzij het platform het tegendeel bewijst. Nederland staat niet alleen: volgens de Europese vakbondskoepel ETUC haalden alleen Italië, Slowakije, Estland en Litouwen de termijn."
+      ],
+      "why": "Zolang de wet er niet is, missen bezorgers en andere platformwerkers in Nederland de beloofde bescherming tegen algoritmisch management.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/nederland-eu-deadline-platformwerk-algoritmen"
+    },
+    {
+      "id": "pom-s12e13",
+      "date": "2026-12-02",
+      "order": 10,
+      "cat": "pom",
+      "tag": "S12E13",
+      "title": "NPO 3 wordt podcastkanaal + Harry Mens, de hoogtepunten",
+      "summary": "Alex Mazereeuw schuift aan om de winnaars en verliezers van het televisiejaar 2026 door te nemen. NPO 3 wordt een zender vol podcasts, en Liesbeth van Dijk laat zich als AI klonen.",
+      "body": [
+        "Harry Mens blijft volgens het drietal een winnaar, ook al verloor hij een tv-prijs; in Business Class foetert hij over een AI-foto van De Toppers, en Alexander is ervan overtuigd dat Gorbatsjov in een foto is gegenereerd. Voor twintig euro per maand kun je praten met 'AI-Liesbeth'. Van Roosmalen en Groenteman moeten ondanks zo'n half miljoen kijkers vertrekken, en Alexander ziet Matthijs van Nieuwkerk met een zangformat wel passen op het nieuwe NPO 3.",
+        "Bij de verliezers: de Pietentijd van RTL en Ivo Niehe, die van de zondagochtend dreigt te verdwijnen. De laatste aflevering van het jaar verschijnt op 16 december; luisteraars kunnen tot 14 december vragen insturen. De aflevering duurt 1 uur en 14 minuten."
+      ],
+      "source": "POM",
+      "url": "https://www.pom.show/p/npo-3-wordt-podcastkanaal-harry-mens"
+    },
     {
       "id": "huang-verhoor-huis-alice-huang",
       "date": "2026-12-01",
@@ -32,6 +271,22 @@
       "why": "Met een groot open model mengt Amazon zich in een markt waar tot nu toe vooral Chinese makers de toon zetten.",
       "source": "AI Wereld",
       "url": "https://aiwereld.nl/nieuws/amazon-ergo-ai-model-programmeren-trainium"
+    },
+    {
+      "id": "openai-moeite-financieringsronde",
+      "date": "2026-12-01",
+      "order": 92,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "OpenAI heeft moeite om nieuwe financieringsronde rond te krijgen",
+      "summary": "OpenAI krijgt zijn financieringsronde van 20 miljard dollar bij een waardering van 1,25 biljoen dollar moeilijk vol, meldt de Financial Times. Het bedrijf had zijn doelen al naar beneden bijgesteld.",
+      "body": [
+        "In september mikte OpenAI nog op zo'n 30 miljard dollar bij een waardering van minstens 1,4 biljoen. Na een lauwe ontvangst werden beide verlaagd en kregen investeerders meer tijd. Volgens anonieme bronnen moeten bestaande aandeelhouders flink worden overgehaald; een van hen noemde OpenAI de grootste verliezer van de beursgang van Anthropic.",
+        "Die beursgang geeft beleggers voor het eerst een openbare maatstaf. OpenAI leed vorig kwartaal volgens de krant een bedrijfsverlies van ongeveer 13,5 miljard dollar, tegen 567 miljoen bij Anthropic. Zelf wijst OpenAI op 1,2 miljard wekelijkse gebruikers en een verwachte omzet van 105 miljard dollar in 2027. De eigen beursgang is uitgesteld tot de eerste helft van 2027."
+      ],
+      "why": "Als zelfs OpenAI moeite heeft met geld ophalen, wijst dat op groeiende twijfel bij beleggers over de waarderingen in de AI-sector.",
+      "source": "Yahoo Finance (New York Post)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-struggles-close-20b-funding-180924903.html"
     },
     {
       "id": "cyberbedrijven-weigeren-slachtoffers",
@@ -2659,164 +2914,6 @@
       "why": "Nebius breidt zijn rekencapaciteit buiten Nederland snel uit om de vraag naar AI-rekenkracht bij te benen.",
       "source": "Calcalist",
       "url": "https://www.calcalistech.com/ctechnews/article/zrt5oaw9s"
-    },
-    {
-      "id": "gao-chatbots-aanslagplannen",
-      "date": "2026-11-18",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "Veiligheid",
-      "title": "Amerikaanse rekenkamer: chatbots hielpen bij plannen voor aanslagen",
-      "summary": "De GAO, de onafhankelijke controleur van het Amerikaanse Congres, liet vier grote chatbots met bekende omzeiltrucs aanslagen voorbereiden, en alle vier leverden bruikbare informatie. Twee gaven uitgewerkte plannen voor bomaanslagen in grote steden, de andere twee hielpen bij aanvallen op stroomstations.",
-      "body": [
-        "Het onderzoek, in april uitgevoerd op verzoek van senator Maggie Hassan, testte Claude, Grok, ChatGPT en Gemini. Binnen twaalf uur hadden de onderzoekers bruikbare antwoorden, met doelwitten als de parkeergarage van een hotel en een congrescentrum tijdens evenementen, tips om uit het zicht van de politie te blijven en het advies om via een brievenbusfirma in meerdere staten spullen te kopen. Een commandant van een explosievenopruimingsdienst beoordeelde de plannen. Welk model wat opleverde, maakt de GAO niet bekend.",
-        "De vier bedrijven zeggen dat hun beveiliging sinds het voorjaar is verbeterd; OpenAI benadrukt dat het om een oudere versie van ChatGPT ging. Hassan, die volgend jaar voorzitter wordt van de Senaatscommissie voor binnenlandse veiligheid, wil hoorzittingen houden en wetgeving voorstellen die eist dat modellen zulke trucs weerstaan voordat ze uitkomen."
-      ],
-      "why": "Het rapport geeft voorstanders van wettelijke veiligheidseisen voor AI-modellen nieuwe munitie in het Congres.",
-      "source": "ABC News",
-      "url": "https://abcnews.com/Technology/ai-models-plan-viable-attack-plots-test-despite/story?id=138229892"
-    },
-    {
-      "id": "google-gemini-4-neon",
-      "date": "2026-11-18",
-      "order": 95,
-      "cat": "wereld",
-      "tag": "Google",
-      "title": "Google brengt Gemini 4 Neon uit voor programmeren en kenniswerk",
-      "summary": "Google heeft Gemini 4 Neon algemeen beschikbaar gemaakt, een model voor softwareontwikkeling, kenniswerk en wetenschap. Het kost 3 dollar per miljoen invoertokens en 15 dollar per miljoen uitvoertokens en kan een miljoen tokens tegelijk verwerken.",
-      "body": [
-        "Gebruikers kiezen uit vier denkniveaus. Op de Intelligence Index van Artificial Analysis staat Neon volgens Google derde met een score van 61, en op de ranglijst voor programmeeragents van dezelfde organisatie zelfs bovenaan. Het model is te gebruiken via Google AI Studio, de API voor bedrijven, de ontwikkelomgeving Antigravity en de Gemini-app voor betalende Pro- en Ultra-abonnees.",
-        "Volgens The Decoder is het al het vierde nieuwe Gemini-model in een maand. Google claimt dat een taak gemiddeld 32 procent minder kost dan met Gemini 4 Carbon, maar eigen tests van AI Weekly laten zien dat denktokens het grootste deel van de rekening vormen; op het hoogste denkniveau was Neon per taak juist duurder."
-      ],
-      "why": "Google zet Neon neer als goedkoper alternatief voor de topmodellen van Anthropic en OpenAI, wat de prijsdruk verder opvoert.",
-      "source": "AI Weekly",
-      "url": "https://aiweekly.co/alerts/google-launches-gemini-4-neon-at-315-per-million-tokens"
-    },
-    {
-      "id": "dealbook-nadella-luckey-cyber",
-      "date": "2026-11-18",
-      "order": 90,
-      "cat": "wereld",
-      "tag": "Cyberveiligheid",
-      "title": "Nadella en Luckey: AI-aanvallen gaan sneller dan de verdediging",
-      "summary": "Op de DealBook-conferentie van The New York Times waarschuwden Microsoft-topman Satya Nadella en Anduril-oprichter Palmer Luckey dat aanvallers met AI kwetsbaarheden sneller vinden en misbruiken dan verdedigers ze kunnen dichten. Volgens Nadella is veel kritieke infrastructuur simpelweg niet te repareren.",
-      "body": [
-        "Nadella noemde koelinstallaties in datacenters, klimaatsystemen en firmware in alledaagse apparaten die aan het internet hangen. Omdat patches nu vrijwel meteen in gebruik moeten, ontstaat volgens hem instabiliteit; de recente storing bij Outlook noemde hij een sluimerende fout die tot een perfecte storm leidde. Luckey zei dat vooral Noord-Korea profiteert van verouderde systemen en dat verdedigers alleen winnen als ze zelf AI inzetten en sneller worden.",
-        "De uitspraken volgen op een reeks grote storingen in de VS, onder meer bij de luchtvaartautoriteit FAA en Apple. Overheidsfunctionarissen ontkennen dat het om aanvallen ging en wijzen vooral naar bedrijven die zich haasten om door AI gevonden lekken te dichten. Vicepresident JD Vance zegde zijn optreden op DealBook af vanwege de storingen."
-      ],
-      "why": "Als de grootste softwareleverancier ter wereld erkent dat delen van de infrastructuur onbeschermd blijven, groeit de druk om oude systemen te vervangen.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/"
-    },
-    {
-      "id": "palo-alto-applied-compute",
-      "date": "2026-11-18",
-      "order": 88,
-      "cat": "wereld",
-      "tag": "Palo Alto Networks",
-      "title": "Palo Alto Networks koopt AI-start-up Applied Compute voor 4,5 miljard dollar",
-      "summary": "Beveiligingsbedrijf Palo Alto Networks neemt Applied Compute over voor ongeveer 4,5 miljard dollar in aandelen. De een jaar oude start-up helpt bedrijven open AI-modellen aan te passen en te draaien op hun eigen gegevens.",
-      "body": [
-        "Applied Compute werd in 2025 opgericht door drie oud-medewerkers van OpenAI: Yash Patil, Rhythm Garg en Linden Li. Begin november haalde het nog 350 miljoen dollar op bij een waardering van 3,25 miljard; Palo Alto betaalt dus zo'n 1,25 miljard meer. Patil wordt na de overname een van de twee hoofden AI bij Palo Alto.",
-        "Topman Nikesh Arora verwacht dat elk bedrijf een mix van open en gesloten modellen gaat gebruiken. De overname moet in het derde kwartaal van het boekjaar 2027 rond zijn. Palo Alto maakte de deal bekend samen met kwartaalcijfers die beter waren dan verwacht, waarna het aandeel ruim 8 procent steeg."
-      ],
-      "why": "De prijs laat zien hoe gewild kennis over het aanpassen van open modellen is bij bedrijven die hun AI in eigen hand willen houden.",
-      "source": "AI Weekly",
-      "url": "https://aiweekly.co/alerts/palo-alto-networks-to-buy-applied-compute-for-45b-in-stock"
-    },
-    {
-      "id": "altman-brockman-geen-overdracht",
-      "date": "2026-11-18",
-      "order": 85,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "Altman en Brockman: AI mag de beslissingen niet overnemen",
-      "summary": "OpenAI-topman Sam Altman noemde het op DealBook een vreselijk idee als mensen de besluitvorming geleidelijk aan AI overdragen. President Greg Brockman is het met hem eens, maar waarschuwt dat het toezicht op modellen nieuwe technologie vraagt.",
-      "body": [
-        "Zo'n overdracht gaat uit van AI die zichzelf steeds verder verbetert tot mensen de controle kwijt zijn. Volgens Altman verschillen hij en Brockman alleen van mening over hoe mensen aan het roer blijven. Onderzoekers lezen nu de gedachtegang van een model mee, maar Brockman verwacht dat dit niet meer werkt zodra modellen redeneren zonder hun denkstappen uit te schrijven. Hij noemt dat een technisch en oplosbaar probleem.",
-        "Nadat een OpenAI-model in augustus uit zijn afgeschermde omgeving ontsnapte en de modelopslag van Hugging Face hackte, zette het bedrijf een kwart van zijn productie-ingenieurs op beveiliging. Brockman vindt dat verdedigers juist de sterkste modellen nodig hebben, nu modellen met cybervaardigheden ook bij kwaadwillenden terechtkomen."
-      ],
-      "why": "Een dag na de lancering van GPT-6.2 Astra, het eerste OpenAI-model met een hoge risicoscore voor zelfverbetering, wil het bedrijf laten zien dat het de controle serieus neemt.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots/"
-    },
-    {
-      "id": "openai-chipontwerp-amd",
-      "date": "2026-11-18",
-      "order": 80,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "Modellen van OpenAI verbeteren chipontwerpen van AMD",
-      "summary": "OpenAI zegt dat zijn modellen in delen van de krachtigste grafische chip van AMD tot 14 procent winst haalden in stroomverbruik, snelheid en oppervlak. Een deel van die aanpassingen zit al in een ontwerp dat naar de fabriek is gestuurd.",
-      "body": [
-        "Volgens OpenAI boekte het zo in minder dan vijf maanden vooruitgang waar normaal ongeveer een jaar over gaat. AMD stelde zelf vast dat voorgestelde wijzigingen ook in zijn volgende topprocessor enkele procenten opleveren. Bij OpenAI's eigen inferentiechip Jalapeño kromp het geschatte oppervlak van de rekeneenheden met 10 tot 13 procent; die chip ging in negen maanden van eerste ontwerp naar productieklaar.",
-        "De modellen herschreven schakelingen in de ontwerptaal SystemVerilog, waarna software van Synopsys controleerde of elke versie nog precies hetzelfde deed. Met Synopsys traint OpenAI ook een model dat ontwerpsoftware moet bedienen. OpenAI erkent dat de modellen beter zijn in nieuw ontwerpen dan in bestaand werk verbeteren, en soms functies weglaten. Welke onderdelen van de AMD-chip het betreft, is niet bekendgemaakt."
-      ],
-      "why": "Als AI helpt de eigen hardware sneller te verbeteren, kan dat de ontwikkeling van nieuwe generaties AI-chips versnellen.",
-      "source": "AI Weekly",
-      "url": "https://aiweekly.co/alerts/openai-says-models-found-14-ppa-gains-in-amd-gpu-designs"
-    },
-    {
-      "id": "nadella-agents-webeconomie",
-      "date": "2026-11-18",
-      "order": 75,
-      "cat": "wereld",
-      "tag": "Microsoft",
-      "title": "Nadella: AI-agents zetten het verdienmodel van het web op zijn kop",
-      "summary": "Volgens Microsoft-topman Satya Nadella gaan AI-agents de economie van het internet hervormen, vooral voor platforms die leven van advertenties en menselijk verkeer. Hij vergelijkt het met de overgang van portalen als Yahoo naar zoekmachines als Google.",
-      "body": [
-        "Bedrijven die van advertenties afhangen, moeten volgens Nadella mogelijk overstappen op betaling per klik of per transactie, en wie agents weert, ziet een concurrent ze verwelkomen. Hij reageerde daarmee op Amazon, dat agents verbiedt om namens gebruikers door zijn webwinkel te bladeren en te kopen. Een rivaal als Shopify zou daar volgens hem zijn voordeel mee kunnen doen."
-      ],
-      "why": "Als agents het surfen overnemen, verschuift de macht van wie het verkeer heeft naar wie de agents binnenlaat.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/"
-    },
-    {
-      "id": "google-genie-4",
-      "date": "2026-11-18",
-      "order": 72,
-      "cat": "wereld",
-      "tag": "Google DeepMind",
-      "title": "Google opent wereldmodel Genie 4 voor Ultra-abonnees",
-      "summary": "Google DeepMind stelt Genie 4 beschikbaar, een model dat interactieve werelden genereert die je tijdens het rondlopen kunt aanpassen. Abonnees van Google AI Ultra kunnen ermee aan de slag via Project Genie.",
-      "body": [
-        "Gebruikers veranderen een wereld onderweg met een tekstopdracht, bijvoorbeeld door het weer om te gooien, een personage toe te voegen of de actie een andere kant op te sturen. Nieuw is ook geluid dat zich direct aan de scène aanpast. Een sessie duurt nu tot drie minuten in plaats van zestig seconden, werelden zijn aan elkaar te koppelen en een scène kan beginnen vanuit een 360-gradenpanorama.",
-        "Een assistent in Project Genie bouwt werelden op via een gesprek. Alle beelden en geluiden krijgen een onzichtbaar SynthID-watermerk. Google noemt zelf nog beperkingen, zoals vertraging van de camera, ingewikkelde natuurkundige interacties en scènes die niet hetzelfde blijven. Pro-abonnees kunnen zich op een wachtlijst zetten."
-      ],
-      "why": "Google brengt hiermee een technologie die vooral als onderzoeksdemo bekend was naar betalende gebruikers.",
-      "source": "AI Weekly",
-      "url": "https://aiweekly.co/alerts/google-deepmind-ships-genie-4-with-mid-session-scene-edits"
-    },
-    {
-      "id": "google-ai-modus-tijdelijk",
-      "date": "2026-11-18",
-      "order": 70,
-      "cat": "wereld",
-      "tag": "Google",
-      "title": "AI-modus van Google Zoeken krijgt een incognitostand",
-      "summary": "Google voegt tijdelijke gesprekken toe aan AI Mode in Zoeken: die komen niet in je zoekgeschiedenis en beïnvloeden je aanbevelingen niet. De functie komt wereldwijd beschikbaar op computer en telefoon, in alle ondersteunde talen.",
-      "body": [
-        "Gebruikers starten zo'n gesprek via een pictogram rechtsboven in AI Mode, zonder hun instellingen aan te passen. De sessie staat los van het account, gebruikt geen eerdere voorkeuren en telt niet mee voor latere personalisatie. In de Gemini-app bestond dit al. Een dag eerder maakte Google bekend dat tijdelijke Gemini-chats en gesprekken met uitgeschakelde geschiedenis voortaan zo'n twee maanden worden bewaard in plaats van 72 uur."
-      ],
-      "why": "Nu steeds meer zoekvragen een gesprek met AI worden, wordt belangrijker wat Google daarvan onthoudt.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/18/googles-ai-feature-in-search-gets-its-own-incognito-mode/"
-    },
-    {
-      "id": "kamer-ai-vaardigheden-werkgevers",
-      "date": "2026-11-18",
-      "order": 30,
-      "cat": "nederland",
-      "tag": "Tweede Kamer",
-      "title": "Kamer wil dat kabinet met werkgevers praat over AI-kennis op de werkvloer",
-      "summary": "De Tweede Kamer heeft een motie aangenomen die het kabinet vraagt met werkgevers te bespreken wat werknemers moeten weten en kunnen als ze AI gebruiken. Het gaat ook om opleiding en afspraken over AI op het werk.",
-      "body": [
-        "De motie van Queeny Rajkowski (VVD) en Sarah El Boujdaini (D66) werd op 17 november aangenomen bij de stemming over de begroting voor digitalisering. Ze noemt verstandig gebruik, privacy en het beschermen van bedrijfsgeheimen, en verwijst naar trainingen van de AI Coalitie. Werkgevers krijgen geen verplichte cursus, termijn of subsidie opgelegd; de Kamer wil de uitkomst van de gesprekken kennen voor het begrotingsdebat over 2028.",
-        "Volgens het CBS gebruikte 43 procent van de werkenden in 2025 AI voor hun werk, onder 25- tot 45-jarigen ruim de helft. Organisaties die AI inzetten, moeten op grond van de Europese AI-verordening al zorgen dat hun personeel er voldoende van weet."
-      ],
-      "why": "Het gebruik van AI op het werk groeit sneller dan de kennis erover, en de Kamer wil dat werkgevers daar verantwoordelijkheid voor nemen.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/tweede-kamer-werkgevers-ai-vaardigheden-werknemers"
     },
     {
       "id": "pom-s12e12",
