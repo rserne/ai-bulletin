@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:59:18Z",
+  "updatedAt": "2026-12-06T06:00:39Z",
   "items": [
     {
       "id": "nvidia-zwakke-interne-controle",
@@ -18,6 +18,38 @@
       "url": "https://www.aiaffairs.com/news/nvidia-control-failures-unreported-management-relationships/"
     },
     {
+      "id": "anthropic-openai-zwakke-plekken-versleuteling",
+      "date": "2026-12-05",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "Cyberveiligheid",
+      "title": "Anthropic en OpenAI bevestigen zwakke plekken in internetversleuteling",
+      "summary": "Anthropic en OpenAI melden in een gezamenlijke verklaring dat hun onderzoekers bij het testen van nog niet uitgebrachte modellen los van elkaar zwakke plekken vonden in een deel van de versleuteling die het internet beveiligt. Beide bedrijven halen hun eigen overstap naar quantumbestendige versleuteling naar voren, naar de eerste helft van 2027.",
+      "body": [
+        "Volgens de verklaring zitten de zwakheden in de onderliggende wiskunde en waren ze er altijd al. De nieuwe postkwantumstandaarden van het Amerikaanse NIST rusten op andere wiskunde en zijn niet geraakt; een directe dreiging voor het publiek is er volgens de bedrijven niet. Ze meldden hun vondsten meteen aan de Amerikaanse overheid, die er op 2 december al naar verwees in de oproep van de NSA. Met Anthropics eerdere artikelen over roosterversleuteling hebben de vondsten niets te maken.",
+        "Welke algoritmen getroffen zijn en hoe ernstig het is, blijft geheim: de bedrijven publiceren geen methoden of tijdlijnen, beperken de toegang tot de bevindingen en scherpen de beveiliging van hun sterkste modellen aan, zodat die niet helpen bij nieuwe aanvallen op gangbare versleuteling. Kritieke systemen van beide bedrijven stappen nog eerder over. De onrust raakt ook cryptomunten: bitcoin zakte zaterdag tot onder de 41.000 dollar, ongeveer de helft van de koers van een maand eerder."
+      ],
+      "why": "Dat twee toonaangevende AI-labs zelf bevestigen dat hun modellen gangbare versleuteling verzwakken, maakt de overstap naar nieuwe standaarden voor iedereen urgenter.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "id": "chrome-wantrouwt-p256-certificaten",
+      "date": "2026-12-05",
+      "order": 95,
+      "cat": "wereld",
+      "tag": "Google",
+      "title": "Chrome stopt in maart met vertrouwen in veelgebruikte certificaatsleutels",
+      "summary": "Google laat Chrome vanaf 15 maart 2027 websites wantrouwen waarvan de certificaatketen steunt op een sleutel van een certificaatautoriteit die het elliptische-krommeprotocol P-256 gebruikt. Bezoekers van zulke sites krijgen dan een paginagrote waarschuwing.",
+      "body": [
+        "Het gaat om een groot deel van het web. Volgens een analyse van ctlogs.dev werd in november ruim een kwart van de 629 miljoen nieuwe TLS-certificaten ondertekend door 64 uitgevende instanties met zo'n sleutel, onder meer van Google Trust Services, ZeroSSL, SSL.com en Sectigo. BleepingComputer trof zulke ketens aan bij Google, Cloudflare, OpenAI, de API van Anthropic en de website van de FBI. Google heeft de betrokken instanties benaderd en raadt beheerders aan op tijd nieuwe certificaten te regelen en ook hun eigen P-256-sleutels te vervangen.",
+        "Google noemt de NSA-waarschuwing over AI-ontdekkingen in de cryptografie niet als reden, maar het besluit volgt er kort op. Cryptograaf Bruce Schneier schreef dat een betrouwbare bron hem vertelde dat P-256 gekraakt is, al kent hij de technische details niet en hoeft 'gekraakt' voor cryptografen geen praktische aanval te betekenen. Firefox kiest waar mogelijk voor het sterkere P-384, zonder eigen einddatum, en Cloudflare haalt zijn volledige overstap op quantumbestendige versleuteling naar voren van 2029 naar eind 2027."
+      ],
+      "why": "Websitebeheerders wereldwijd hebben ruim drie maanden om hun certificaten te vervangen, anders zien bezoekers een waarschuwing in de populairste browser.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
+    {
       "id": "huang-verhoor-122-keer-weet-niet",
       "date": "2026-12-05",
       "order": 90,
@@ -32,6 +64,117 @@
       "why": "Het Congres voert de druk op Nvidia op, wat kan uitmonden in strengere regels voor de export van AI-chips.",
       "source": "AI Affairs",
       "url": "https://www.aiaffairs.com/government/house-committees-release-jensen-huang-testimony-transcript/"
+    },
+    {
+      "id": "mi6-chef-ai-risicos-noodlijnen-china",
+      "date": "2026-12-05",
+      "order": 90,
+      "cat": "wereld",
+      "tag": "Veiligheid",
+      "title": "MI6-chef waarschuwt voor rampzalige AI-risico's en wil noodlijnen met China",
+      "summary": "Blaise Metreweli, hoofd van de Britse buitenlandse inlichtingendienst MI6, heeft op het Doha Forum in Qatar gewaarschuwd voor mogelijk rampzalige risico's van AI. Ze wil dat het Westen en China afspraken maken over crisislijnen, het melden van incidenten en het testen van modellen.",
+      "body": [
+        "Metreweli noemde drie gevaren waar MI6 en partners naar kijken: AI die helpt bij chemische, biologische of autonome wapens, aanvallen op vitale infrastructuur en het ondermijnen van de cryptografie waarop de wereldeconomie draait. Ze verwacht een periode van brede, complexe cyberverstoringen en vindt dat AI die zichzelf gaat verbeteren vraagt om mechanismen die mensen de controle laten houden. Ontwikkelaars moeten hun labs volgens haar openstellen voor tests.",
+        "Het Verenigd Koninkrijk wil zijn G20-voorzitterschap gebruiken voor een wereldwijd akkoord onder de noemer 'AI for Good'. Premier Andy Burnham zei eerder al dat de aanval op de Britse uitkeringsinstantie DWP met hulp van AI werd uitgevoerd; die dienst is een week later nog deels offline."
+      ],
+      "why": "Dat het hoofd van een grote westerse inlichtingendienst openlijk pleit voor samenwerking met China over AI, laat zien hoe ernstig veiligheidsdiensten de risico's inschatten.",
+      "source": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261206/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead"
+    },
+    {
+      "id": "tallinn-trainingsstop-uitsterven",
+      "date": "2026-12-05",
+      "order": 85,
+      "cat": "wereld",
+      "tag": "Anthropic",
+      "title": "Anthropic-investeerder Jaan Tallinn wil trainingsstop en vreest uitsterven",
+      "summary": "Skype-medeoprichter Jaan Tallinn, een van de vroege investeerders in Anthropic, verwacht dat de mensheid binnen enkele jaren uitsterft als overheden AI niet aan banden leggen. In een interview met de BBC pleit hij voor wereldwijde regels en een pauze in het trainen van nieuwe modellen.",
+      "body": [
+        "Tallinn leidde in 2021 de eerste grote financieringsronde van Anthropic, van 124 miljoen dollar. Zijn grootste zorg is AI die zelf betere opvolgers bouwt zonder dat er een mens aan te pas komt. Overheden zijn zich volgens hem meer bewust van het probleem, maar staan nog nergens; hij wil vooral meer samenwerking tussen de VS en China. Het volledige gesprek met Laura Kuenssberg wordt zondag uitgezonden.",
+        "Anthropic-topman Dario Amodei schreef eerder dat hij snelheidslimieten zou steunen om volledig zelfverbeterende AI te voorkomen, en het bedrijf stelde de training van zijn volgende model uit tot januari. President Trump noemt angst voor uitsterven door AI daarentegen een hoax; het Witte Huis liet vrijdag weten dat Amerikanen de toekomst bouwen in plaats van die te vrezen."
+      ],
+      "why": "Een pleidooi voor een trainingsstop van een van de geldschieters van Anthropic geeft het debat over het tempo van AI-ontwikkeling extra gewicht.",
+      "source": "IBTimes",
+      "url": "https://www.ibtimes.com/jaan-tallinn-ai-human-extinction-warning-3810549"
+    },
+    {
+      "id": "openai-poincare-vermoeden-vier-dimensies",
+      "date": "2026-12-05",
+      "order": 82,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "OpenAI claimt dat AI beroemd wiskundig vermoeden in vier dimensies weerlegt",
+      "summary": "OpenAI heeft zes manuscripten gepubliceerd die het gladde Poincaré-vermoeden in vier dimensies zouden weerleggen, een van de grote open vragen in de topologie. Een niet bij naam genoemd intern model maakte het werk; vakgenoten hebben het nog niet beoordeeld.",
+      "body": [
+        "De stukken staan in OpenAI's openbare wiskundeverzameling en volgen twee onafhankelijke routes, de ene via Khovanov-homologie en de andere via zogeheten monopolen. Ze beschrijven 'exotische' viersferen: vormen die topologisch gelijk zijn aan de gewone viersfeer, maar glad gezien niet. Een van de artikelen claimt dat er zelfs oneindig veel van zulke varianten bestaan.",
+        "Er hoort een formele uitwerking in de bewijstaal Lean bij, maar die dekt alleen de kernclaim dat het vermoeden niet klopt, en de controle is volgens de bijbehorende wijziging tijdens het opstellen niet gedraaid. OpenAI waarschuwt zelf dat het materiaal onafgewerkt is en in verschillende stadia van controle verkeert. Ook Nature besteedde aandacht aan de claim; onafhankelijke wiskundigen hebben zich nog niet uitgesproken."
+      ],
+      "why": "Als de bewijzen standhouden, lost AI een probleem op waar topologen al decennia op vastzitten.",
+      "source": "Unite.AI",
+      "url": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/"
+    },
+    {
+      "id": "chinese-labs-destilleren-gemini-4",
+      "date": "2026-12-05",
+      "order": 80,
+      "cat": "wereld",
+      "tag": "Google",
+      "title": "Chinese AI-bedrijven proberen Gemini 4 na te bootsen",
+      "summary": "Chinese AI-ontwikkelaars richten zich steeds vaker op Gemini 4 van Google om via destillatie hun eigen modellen te verbeteren, meldt The Information. Ze wijken uit naar Google nu Anthropic en OpenAI hun modellen beter afschermen.",
+      "body": [
+        "Bij destillatie train je een eigen model op de antwoorden van een ander model. Volgens ingewijden ziet Google DeepMind ongebruikelijke toegangspatronen, blokkeert het verdachte accounts, ook van zakelijke klanten, en bereidt het extra maatregelen voor. Medewerkers van Chinese AI-bedrijven zeggen dat hun pogingen met Gemini tot nu toe weinig opleveren.",
+        "Anthropic zegt het uitlekken van de interne redeneringen van Claude met 90 tot 99 procent te hebben teruggedrongen en tienduizenden accounts te hebben geblokkeerd. Bij OpenAI werkten oude trucs om informatie los te krijgen in interne tests nog maar in 0,2 procent van de gevallen bij GPT-6.2 Astra, tegen 54 procent bij GPT-6 Astra. Onderzoekers van DeepSeek schatten dat de achterstand op Amerikaanse modellen zonder destillatie kan oplopen tot negen maanden, tegen drie tot zes nu."
+      ],
+      "why": "Als destillatie moeilijker wordt, kan de voorsprong van Amerikaanse AI-labs op hun Chinese concurrenten groeien.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+    },
+    {
+      "id": "youtube-geen-abonnementsgeld-ai-muziek",
+      "date": "2026-12-05",
+      "order": 78,
+      "cat": "wereld",
+      "tag": "YouTube",
+      "title": "YouTube keert geen abonnementsgeld meer uit voor volledig door AI gemaakte nummers",
+      "summary": "Nummers die volledig door AI zijn gemaakt, delen niet langer mee in de opbrengsten van YouTube Premium en YouTube Music. Makers kunnen er wel nog advertentie-inkomsten mee verdienen.",
+      "body": [
+        "Topman Neal Mohan zegt dat het abonnementsgeld bedoeld is voor de mensen die de muziek maken; de wijziging wordt al ingevoerd. YouTube zet menselijke artiesten voorop in zijn aanbevelingen en geeft nummers waarin AI een grote rol speelt een label. Daarnaast komt er een hulpmiddel dat AI-nummers opspoort die de zangstem van een aangesloten artiest nabootsen; die artiest kan zo'n nummer dan laten verwijderen.",
+        "Universal Music noemt de stap betekenisvol. YouTube volgt Tidal, Qobuz en Bandcamp, die al eerder maatregelen namen tegen AI-muziek. Hoe YouTube 'volledig door AI gemaakt' precies afbakent, is nog niet duidelijk."
+      ],
+      "why": "Met YouTube kiest nu ook een van de grootste muziekplatforms ervoor het geld van abonnees te reserveren voor menselijke muzikanten.",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/youtube/youtube-blocks-ai-generated-songs-from-earning-subscription-revenue-3434102/"
+    },
+    {
+      "id": "deepmind-28000-artikelen-lean",
+      "date": "2026-12-05",
+      "order": 75,
+      "cat": "wereld",
+      "tag": "Google DeepMind",
+      "title": "Google DeepMind zet bijna 28.000 wetenschappelijke artikelen om in controleerbare bewijzen",
+      "summary": "Google DeepMind heeft op GitHub zo'n 27.940 artikelen uit de wiskunde en informatica gepubliceerd die door AI zijn vertaald naar de bewijstaal Lean. Een computer kan daarmee nagaan of de redeneringen kloppen.",
+      "body": [
+        "Het geheel bestaat uit een gedeelde bibliotheek met meer dan 85.000 Lean-bestanden en 42 opslagplaatsen, ingedeeld naar de periode waarin de artikelen verschenen. Ruim 90 procent dateert van 2021 of later. Alleen werk met een vrije licentie is meegenomen, dus het gaat vooral om voorpublicaties van arXiv. Een blogpost of wetenschappelijk artikel van DeepMind ontbreekt nog.",
+        "Bij veel uitwerkingen staan notities over problemen bij het vertalen, zoals ontbrekende aannames; DeepMind benadrukt dat die niet als foutmeldingen over de oorspronkelijke artikelen moeten worden gelezen en verwacht zelf dat er fouten in zitten. Bekende stellingen zijn soms als onbewezen aanname opgenomen, en een vergissing daarin vangt de computercontrole niet op."
+      ],
+      "why": "Een door de computer gecontroleerde bibliotheek van zoveel onderzoek kan wiskundigen en AI-systemen helpen sneller op elkaars werk voort te bouwen.",
+      "source": "OfficeChai",
+      "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/"
+    },
+    {
+      "id": "hitlijsten-strengere-regels-ai-muziek",
+      "date": "2026-12-05",
+      "order": 55,
+      "cat": "nederland",
+      "tag": "Muziek",
+      "title": "Nederlandse hitlijsten scherpen regels voor AI-muziek aan",
+      "summary": "De Single Top 100 en de Album Top 100 hanteren strengere regels voor nummers die met AI zijn gemaakt. Volgens het nieuwe reglement van NVPI komt een AI-opname alleen in de lijst als een mens het grootste deel van het werk deed.",
+      "body": [
+        "Ook de gestreamde versie van een nummer telt mee: bij sommige gelicenseerde varianten worden de streams aan de oorspronkelijke opname toegerekend. De regels bepalen alleen wat meetelt voor de lijsten; streamingdiensten beslissen zelf of een nummer beschikbaar blijft. Hoeveel menselijk werk precies nodig is, staat niet in de berichtgeving. Uit de Muziekmonitor van NVPI bleek eerder dit jaar dat ruim driekwart van de Nederlanders een label op AI-muziek wil."
+      ],
+      "why": "De hitlijsten trekken een duidelijke grens tussen menselijk en door AI gemaakt werk, nu streamingdiensten overspoeld worden met AI-nummers.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/goedemorgen-ai-5-december-2026-beurs-ai-muziek-claude"
     },
     {
       "id": "witte-huis-deadline-veiligheidsteams",
@@ -191,6 +334,21 @@
       "url": "https://www.aiaffairs.com/government/tim-scott-chip-export-bills-china-defence-package/"
     },
     {
+      "id": "openai-chatgpt-californische-ambtenaren",
+      "date": "2026-12-04",
+      "order": 60,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "Californische ambtenaren krijgen ChatGPT met forse korting",
+      "summary": "OpenAI heeft een akkoord gesloten met de staat Californië waardoor diensten van de staat en lokale overheden ChatGPT Enterprise kunnen gebruiken zonder maandelijkse kosten per gebruiker. Op het verbruik krijgen ze de helft korting.",
+      "body": [
+        "Er geldt geen minimumaantal gebruikers en geen vaste uitgave, zodat ook kleine gemeenten en plattelandsdistricten kunnen meedoen. De deal bouwt voort op OpenAI's programma voor Amerikaanse overheden en moet ambtenaren volgens het bedrijf tijd besparen op administratie, ten gunste van de bijna 40 miljoen inwoners. Op 10 december volgt een informatiesessie voor diensten. Hoeveel diensten instappen en hoe met gegevens wordt omgegaan, staat niet in de aankondiging."
+      ],
+      "why": "Overheden worden een steeds belangrijkere markt voor AI-bedrijven, en Californië is de grootste Amerikaanse deelstaat.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/expanding-ai-access-california-government/"
+    },
+    {
       "id": "ncsc-quantumveilige-versleuteling",
       "date": "2026-12-04",
       "order": 55,
@@ -204,6 +362,22 @@
       "why": "Ook Nederlandse organisaties moeten nu beginnen aan een overstap die jaren kost.",
       "source": "NL Times",
       "url": "https://nltimes.nl/2026/12/04/dutch-cybersecurity-agency-warns-organizations-prepare-quantum-computers"
+    },
+    {
+      "id": "openeurollm-prelude-9b",
+      "date": "2026-12-04",
+      "order": 50,
+      "cat": "nederland",
+      "tag": "OpenEuroLLM",
+      "title": "Europees open taalmodel Prelude 9B verschenen, met Nederlandse inbreng",
+      "summary": "Het Europese consortium OpenEuroLLM, waarin SURF en de TU Eindhoven meedoen, heeft zijn eerste model uitgebracht: Prelude 9B. Het model is volledig open, inclusief trainingsdata en code.",
+      "body": [
+        "Prelude telt 9 miljard parameters en is getraind op de Italiaanse supercomputer Leonardo, met 1.024 grafische processors en zo'n 10 biljoen tokens uit 35 talen. Ongeveer 80 procent van de data bestaat uit Engels, wiskunde en code. Volgens het consortium hoort het model bij de sterkste open modellen op meertalige tests en kan het in het Engels meekomen met vergelijkbare volledig open modellen.",
+        "Het is een basismodel dat alleen tekst aanvult: zonder verdere training en veiligheidsmaatregelen is het niet geschikt als chatbot, en zijn kennis loopt tot eind 2025. Een versie die instructies volgt, moet de komende weken verschijnen. Alles staat onder de Apache 2.0-licentie, ook tussenversies en trainingslogboeken."
+      ],
+      "why": "Een volledig open Europees model geeft Nederlandse onderzoekers en bedrijven een alternatief dat niet afhangt van Amerikaanse of Chinese aanbieders.",
+      "source": "Techzine",
+      "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/"
     },
     {
       "id": "huang-senaat-erkent-smokkel",
@@ -2727,86 +2901,6 @@
       "url": "https://aiwereld.nl/nieuws/ap-raadt-ai-camerabrillen-af-onderzoek-zes-modellen"
     },
     {
-      "id": "alice-huang-chipnetwerk-ft-nyt",
-      "date": "2026-11-21",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "Nvidia",
-      "title": "FT en NYT: chipnetwerk rond Alice Huang liep via spelbedrijven en lege vennootschappen",
-      "summary": "Het netwerk rond Alice Huang, de oud-bestuurder van Megaspeed die centraal staat in het Nvidia-schandaal, leverde via honderden lege vennootschappen Nvidia-chips aan China. Dat meldt de Financial Times na eigen onderzoek. The New York Times schreef een dag eerder dat bedrijven rond haar familie toeleverancier zijn van het Chinese leger.",
-      "body": [
-        "De FT volgt de keten vanaf de Chinese serverbouwer Inspur, die sinds maart 2023 op de Amerikaanse zwarte lijst staat, via zijn Amerikaanse dochter Aivres. Megaspeed groeide uit de Singaporese tak van spelbedrijf 7Road; de Maleisische dochter Speedmatrix voerde in het jaar tot december 2025 voor zo'n 4,6 miljard dollar aan apparatuur van Aivres in. Volgens de krant hielp ook Hu Xiaowei bij het smokkelen, die de VS de tweede man van het Cambodjaanse Prince Group noemen. De groep ontkent dat hij er ooit heeft gewerkt.",
-        "De NYT baseert zich op een vertrouwelijke analyse van Strider Technologies: ongeveer 3,6 miljard dollar aan Chinees staatsgeld stroomde door bedrijven rond Huangs familie en kennissen, al lopen de meeste banden indirect. Nvidia blokkeerde Megaspeed in 2025 en beperkte de verkoop aan Aivres; Megaspeed zegt dat Huang in augustus 2025 vertrok. Of het Chinese leger de rekenkracht ook echt gebruikte, is onduidelijk, en The Next Web kon geen van beide berichten zelf controleren."
-      ],
-      "why": "De onthullingen vergroten de druk op Nvidia om uit te leggen hoe verboden chips via een netwerk zo dicht bij de top van het bedrijf in China belandden.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/alice-huang-chip-network-ft-nyt-prince-group-pla-suppliers"
-    },
-    {
-      "id": "taiwan-verbod-short-gaan",
-      "date": "2026-11-21",
-      "order": 95,
-      "cat": "wereld",
-      "tag": "Taiwan",
-      "title": "Taiwan verbiedt short gaan na zwaarste beursweek in ruim dertig jaar",
-      "summary": "De Taiwanese financiële toezichthouder FSC verbiedt vanaf maandag om short te gaan in aandelen die de vorige handelsdag zijn gedaald. Het is de eerste algemene beperking van dit soort sinds 2015. De maatregel volgt op een koersval van ruim 6 procent op vrijdag, aangewakkerd door twijfels over AI-aandelen.",
-      "body": [
-        "De Taiex sloot vrijdag op 36.033 punten, het laagste slot in bijna zeven maanden en ruim 28 procent onder de recordstand van 6 oktober. Het nieuwe verbod vervangt een regel van donderdag die alleen gold voor aandelen die minstens 3,5 procent waren gezakt. Beleggers moeten voortaan 150 in plaats van 130 procent onderpand storten, en de toezichthouder vraagt geldverstrekkers om geen aandelen meer uit te lenen.",
-        "Premier Cho Jung-tai riep zaterdagochtend de hoofden van de economische en financiële diensten bijeen. Een stabiliteitsfonds van 500 miljard Taiwanese dollar mag al sinds 6 november ingrijpen en koopt inmiddels aandelen. Buitenlandse beleggers verkopen al dagen, al neemt dat volgens het ministerie van Financiën af. Hoe lang de maatregelen blijven gelden, is niet bekend."
-      ],
-      "why": "De ingreep laat zien hoe hard de twijfel over AI-investeringen aankomt op een beurs die sterk leunt op de chipindustrie.",
-      "source": "Focus Taiwan",
-      "url": "https://focustaiwan.tw/business/202611210013"
-    },
-    {
-      "id": "vn-autonome-wapens-geen-verbod",
-      "date": "2026-11-21",
-      "order": 92,
-      "cat": "wereld",
-      "tag": "VN",
-      "title": "VN-overleg over autonome wapens eindigt zonder bindend verbod",
-      "summary": "De 128 landen van het VN-wapenverdrag CCW zijn het in Genève niet eens geworden over onderhandelingen voor een bindend verbod op autonome wapens. Ze spraken in de nacht naar zaterdag alleen af om tot 2028 verder te werken aan een mogelijk akkoord.",
-      "body": [
-        "Bijna honderd landen wilden onderhandelen over een verbod op wapens die zonder menselijk vuurbevel kunnen doden; Brazilië, Oostenrijk, België, Ierland, Mexico, Nieuw-Zeeland en Panama hadden daar vooraf een voorstel voor gedaan. Omdat het verdrag met consensus beslist, kan één land elk besluit tegenhouden. Activisten wijzen vooral naar Rusland, maar ook de VS verzetten zich tegen een concreet onderhandelingsmandaat.",
-        "VN-chef Guterres, die eind dit jaar vertrekt, had 2026 genoemd als uiterste datum om onderhandelingen te beginnen. VN-ontwapeningschef Izumi Nakamitsu sprak toch van een flinke prestatie, terwijl Stop Killer Robots de uitkomst de kleinste gemene deler noemde. Max Tegmark van het Future of Life Institute merkte op dat landen nu voor het veertiende jaar afspreken om te blijven praten."
-      ],
-      "why": "Zonder bindende afspraken gaat de ontwikkeling van wapens die zelf doelen kiezen vrijwel ongeremd door.",
-      "source": "The Boston Globe",
-      "url": "https://www.bostonglobe.com/2026/11/21/world/ai-killer-robots-un-more-talks/"
-    },
-    {
-      "id": "amazon-decart-overname",
-      "date": "2026-11-21",
-      "order": 88,
-      "cat": "wereld",
-      "tag": "Amazon",
-      "title": "Amazon onderhandelt over overname van AI-bedrijf Decart voor 7,5 miljard dollar",
-      "summary": "Amazon zit in vergevorderde gesprekken om het Israëlische AI-bedrijf Decart over te nemen voor ongeveer 7,5 miljard dollar, meldt de Financial Times. Een akkoord kan begin volgende week al rond zijn; Amazon en Decart hebben nog niets bevestigd.",
-      "body": [
-        "Decart maakt software die AI-systemen zuiniger laat draaien en modellen die in realtime bewegend beeld maken, zoals Lucy en Oasis. Het bedrijf draait al op Trainium, de eigen AI-chip van Amazon, en bouwt hulpmiddelen om werk makkelijker tussen verschillende soorten AI-chips te verplaatsen.",
-        "In mei werd Decart nog op 4 miljard dollar gewaardeerd. De Israëlische krant Calcalist meldde eerder een pakket van contant geld, aandelen en uitgestelde betalingen, met afspraken die de oprichters vijf jaar aan Amazon binden. Mogelijk volgt de aankondiging op Amazons cloudconferentie re:Invent, die op 30 november begint."
-      ],
-      "why": "Met Decart kan Amazon zijn eigen chips aantrekkelijker maken als alternatief voor die van Nvidia.",
-      "source": "Business Upturn",
-      "url": "https://businessupturn.com/technology/amazon-in-advanced-talks-to-buy-ai-startup-decart-for-7-5-billion-report-says/"
-    },
-    {
-      "id": "cset-chinese-modellen-amerikaanse-chips",
-      "date": "2026-11-21",
-      "order": 80,
-      "cat": "wereld",
-      "tag": "China",
-      "title": "Onderzoekers: Amerikaanse datacenters draaien Chinese AI-modellen",
-      "summary": "Datacenters vol Amerikaanse chips bedienen gebruikers over de hele wereld met Chinese AI-modellen, schrijven drie onderzoekers van denktank CSET in Fortune. Het nieuwste model van DeepSeek is volgens hen te gebruiken via minstens zestien aanbieders buiten China, onder wie Amazon Bedrock.",
-      "body": [
-        "Ook Together AI, Baseten en Fireworks bieden Chinese modellen aan op Amerikaanse hardware. Moonshot AI eist van bedrijven die meer dan 20 miljoen dollar per jaar verdienen met zijn model Kimi K3 een licentie met winstdeling, en vroeg Microsoft, Amazon en Google naar verluidt om 30 procent van die inkomsten. Het stuk verschijnt kort nadat het Amerikaanse ministerie van Handel een maas dichtte waarmee Chinese bedrijven op afstand Amerikaanse chips konden huren.",
-        "Jacob Feldgoise, Hanna Dohmen en Sam Bresnick vinden een verbod voor Amerikaanse cloudbedrijven geen goed idee, omdat het duur is en Chinese vergelding kan uitlokken. Ze pleiten ervoor Amerikaanse modellen met openbare gewichten te steunen, zoals die van Meta en Thinking Machines, onder meer via overheidsinkoop. Hoeveel rekenkracht in totaal naar Chinese modellen gaat, vermelden ze niet."
-      ],
-      "why": "Exportregels houden de chips uit China, maar niet de Chinese modellen die op diezelfde chips draaien.",
-      "source": "Fortune",
-      "url": "https://fortune.com/2026/11/21/data-centers-us-chips-serve-chinese-models/"
-    },
-    {
       "id": "aireport-2026-11-20",
       "date": "2026-11-20",
       "order": 10,
@@ -2864,20 +2958,6 @@
       "body": [
         "Ernst-Jan leest non-fictie tegenwoordig op papier en opende in Rotterdam een winkel vol notitieboekjes. Claude kan zijn handschrift lezen, ook als hij op een winderige pont schreef.",
         "Ook komt Sunsama langs, een agenda-app die taken naast elkaar plant omdat agents parallel werken. En is schrijven nog nodig? Ernst-Jan vergelijkt het met hardlopen: gezond, maar niet meer noodzakelijk. Volgens Alexander is het vooral een manier om met alles om te gaan."
-      ]
-    },
-    {
-      "id": "aireport-2026-11-05",
-      "date": "2026-11-05",
-      "order": 10,
-      "cat": "aireport",
-      "tag": "Podcast",
-      "title": "Hoe AI de Amerikaanse verkiezingen veranderde + daten in San Francisco met ChatGPT",
-      "summary": "Over de rol van AI bij de Amerikaanse verkiezingen. Alexander zweert bij een skill die je groter laat denken over je project en Wietse bouwt de standaardapps van zijn Mac na in zijn eigen stijl.",
-      "source": "AI Report",
-      "url": "https://podcasts.apple.com/nl/podcast/ai-report/id1692318247",
-      "body": [
-        "De podcast krijgt binnenkort een eigen MCP-koppeling; daarom vertelt Jeroen voortaan precies wie waar aan tafel zit. Verder is Jeroen teleurgesteld in Elon Musk, en gaat het over daten in San Francisco met hulp van ChatGPT. De aflevering duurt ongeveer een uur."
       ]
     }
   ]
