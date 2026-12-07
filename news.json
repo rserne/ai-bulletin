@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-06T06:00:39Z",
+  "updatedAt": "2026-12-07T06:04:20Z",
   "items": [
+    {
+      "id": "arc-prize-2026-fields-model",
+      "date": "2026-12-06",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "ARC Prize",
+      "title": "Hoofdprijs ARC Prize valt voor het eerst: vier teams boven 85 procent",
+      "summary": "Yi-Chia Chen won met zijn systeem Fields Model de eerste hoofdprijs van de ARC Prize, met een score van 91,25 procent op de geheime puzzeltest ARC-AGI-2. In totaal kwamen vier teams boven de grens van 85 procent.",
+      "body": [
+        "Chen krijgt 275.000 dollar. Tufa Labs werd tweede met 90 procent, twee andere teams haalden 87,22 en 85,56 procent. Een jaar eerder bleef de beste inzending nog steken op 24,03 procent. De geheime set telt 120 opgaven die deelnemers nooit eerder zagen: uit een paar voorbeelden met gekleurde roosters moet een systeem een regel afleiden en die op een nieuw rooster toepassen.",
+        "In Chens aanpak schrijven en testen twee agents los van elkaar een oplossing, waarna een derde hun antwoorden vergelijkt. De programma's draaiden bij de beoordeling zonder internet en de winnende code is openbaar. Op een voorproef van ARC-AGI-3, met onbekende interactieve spelletjes, won Tufa Labs met 72,56 procent; de hoofdprijs voor dat onderdeel bleef liggen."
+      ],
+      "why": "Een test die jarenlang gold als lastig voor AI is in één jaar vrijwel gekraakt, wat de vraag oproept wat nog een goede maatstaf voor redeneren is.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/arc-prize-2026-ai-denkpuzzels-fields-model"
+    },
+    {
+      "id": "neurips-550-papers-afgewezen",
+      "date": "2026-12-06",
+      "order": 95,
+      "cat": "wereld",
+      "tag": "NeurIPS",
+      "title": "NeurIPS wijst 550 papers af om verboden AI-gebruik door beoordelaars",
+      "summary": "De grote AI-conferentie NeurIPS heeft 550 ingezonden papers afgewezen omdat hun auteurs als beoordelaar taalmodellen gebruikten op een manier die niet mocht. Volgens de organisatie waren 185 daarvan anders geaccepteerd.",
+      "body": [
+        "Het ging om 197 beoordelaars en 35 coördinatoren. NeurIPS had verborgen herkenningszinnen in de ingezonden pdf's gestopt; stonden alle drie in een beoordeling, dan gold dat als teken dat iemand het stuk aan een taalmodel had gevoerd. De regel moet voorkomen dat vertrouwelijke inzendingen bij externe AI-diensten belanden. Via de eigen inzendingen van overtreders kan de conferentie zulk gedrag bestraffen.",
+        "Daarnaast zocht NeurIPS met een hulpmiddel van Google naar verzonnen bronvermeldingen; papers met twee of meer verzonnen bronnen gingen eruit. Van de 463 bezwaren tegen afwijzingen werden er ongeveer 25 gehonoreerd. Hoe betrouwbaar de opsporing met herkenningszinnen is, maakt de organisatie niet bekend. De cijfers kwamen vlak voor de conferentie in Sydney naar buiten."
+      ],
+      "why": "Juist het vakgebied dat AI bouwt, worstelt met de vraag hoe het misbruik ervan in de eigen wetenschappelijke beoordeling tegengaat.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/neurips-550-papers-afgewezen-verboden-ai-gebruik-reviewers"
+    },
+    {
+      "id": "panthalassa-250-miljoen-golfenergie",
+      "date": "2026-12-06",
+      "order": 85,
+      "cat": "wereld",
+      "tag": "Datacenters",
+      "title": "Panthalassa haalt 250 miljoen dollar op voor AI-rekenwerk op golfenergie",
+      "summary": "Het Amerikaanse Panthalassa krijgt 250 miljoen dollar extra voor drijvende installaties die met golfslag stroom opwekken voor AI-chips aan boord. Het bedrijf test de aanpak met het nieuwe proefschip Ocean 3.",
+      "body": [
+        "De boei beweegt mee met de golven en duwt zo water in een reservoir dat een turbine aandrijft. Zeewater helpt de chips koel te houden en de gegevens gaan via een satellietverbinding, zodat er geen kabel naar de kust nodig is. De installaties zijn bedoeld om getrainde modellen te draaien, niet om ze te trainen.",
+        "Het geld komt bovenop de 140 miljoen dollar die Panthalassa in mei ophaalde; medeinvesteerder Lowercarbon Capital maakte de ronde op 3 december bekend. Ocean 3 levert volgens vakblad Data Center Dynamics ongeveer 30 kilowatt, het eerste commerciële model Ocean 4 moet in 2027 op 200 kilowatt uitkomen. Onduidelijk is nog hoe vaak de boeien op vol vermogen draaien, hoe ze ruw weer doorstaan en of de satellietverbinding snel genoeg is voor bijvoorbeeld chatbots."
+      ],
+      "why": "Omdat stroomaansluitingen op land schaars worden, zoeken AI-bedrijven steeds verder naar andere plekken om hun chips van energie te voorzien.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/panthalassa-250-miljoen-ai-golfenergie-datacenters"
+    },
+    {
+      "id": "microsoft-mai-transcribe-25",
+      "date": "2026-12-06",
+      "order": 80,
+      "cat": "wereld",
+      "tag": "Microsoft",
+      "title": "Nieuw spraakmodel van Microsoft schrijft ook Nederlands uit en houdt sprekers uit elkaar",
+      "summary": "Microsoft heeft MAI Transcribe 2.5 als openbare proefversie uitgebracht. Het model zet spraak in 65 talen om in tekst, waaronder het Nederlands, en geeft aan welke spreker wat zei.",
+      "body": [
+        "Ontwikkelaars kunnen per opdracht tot 10.000 eigen termen meegeven, zoals productnamen of vakjargon, en krijgen desgewenst per woord een tijdcode. In december kost het 10 dollarcent per uur geluid, een introductieprijs die tot eind 2026 geldt. Microsoft zegt dat een uur audio in minder dan zes seconden wordt verwerkt, al komt de tijd voor uploaden en ophalen daar nog bij.",
+        "Op de testset FLEURS haalt het model volgens Microsoft gemiddeld 4,5 procent woordfouten over 64 talen; hoe goed het Nederlands in de praktijk gaat, moet nog blijken. Het model is beschikbaar via Foundry, OpenRouter en Vercel. Let op: de sprekerlabels scheiden stemmen, maar zeggen niet wie er spreekt."
+      ],
+      "why": "Goedkope, nauwkeurige transcriptie met sprekerherkenning maakt het verslaan van vergaderingen en interviews in het Nederlands een stuk eenvoudiger.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/microsoft-mai-transcribe-25-nederlands-sprekers"
+    },
+    {
+      "id": "productaansprakelijkheid-software-ai-9-december",
+      "date": "2026-12-06",
+      "order": 65,
+      "cat": "nederland",
+      "tag": "Wetgeving",
+      "title": "Vanaf 9 december vallen software en AI-apps onder de regels voor productaansprakelijkheid",
+      "summary": "Wie schade lijdt door een gebrekkige app of AI-toepassing, kan vanaf woensdag 9 december makkelijker de maker aansprakelijk stellen. Nederland voert daarmee een Europese richtlijn in het Burgerlijk Wetboek in.",
+      "body": [
+        "De regels gelden voor producten die vanaf die datum op de markt komen; oudere producten vallen onder het oude recht. Een product is gebrekkig als het niet de veiligheid biedt die je redelijkerwijs mag verwachten. De rechter mag daarbij meewegen dat software na de lancering blijft leren of nieuwe functies krijgt, en ook een update, of het ontbreken van een nodige veiligheidsupdate, kan een gebrek opleveren.",
+        "Vergoed worden letselschade, medisch erkende psychische schade en schade aan privéspullen; de oude drempel van 500 euro verdwijnt. Een fout antwoord van een chatbot geeft op zichzelf geen recht op schadevergoeding. Aansprakelijk is vooral de maker, bij producten van buiten de EU ook de importeur of een vertegenwoordiger; open software die buiten commerciële activiteiten wordt gemaakt, valt erbuiten. RVO helpt bedrijven uitzoeken welke rol zij in de keten hebben."
+      ],
+      "why": "Makers van AI-toepassingen dragen voortaan dezelfde verantwoordelijkheid voor schade als fabrikanten van fysieke producten.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/ai-app-software-productaansprakelijkheid-nederland-9-december-2026"
+    },
+    {
+      "id": "efai-europees-ai-lab-nederland",
+      "date": "2026-12-06",
+      "order": 60,
+      "cat": "nederland",
+      "tag": "EFAI",
+      "title": "Nederland helpt Europees AI-lab opzetten met gedeelde rekenkracht",
+      "summary": "Nederland, zes andere EU-landen en de Europese Commissie bouwen samen aan het nieuwe onderzoekslab European Future AI Initiative (EFAI). De landen onderzoeken of ze vijf jaar lang jaarlijks 100 miljoen GPU-uren uit publieke supercomputers kunnen inbrengen.",
+      "body": [
+        "Naast Nederland doen Finland, Frankrijk, Duitsland, Italië, Luxemburg en Polen mee; het lab werd op 2 december in Parijs gelanceerd. Premier Rob Jetten zei dat Europa geavanceerde AI zelf moet kunnen ontwikkelen. Het Élysée meldt dat private partijen samen meer dan 800 miljoen euro over vijf jaar toezeggen, waarbij AMD en Schwarz Digits bij de eersten horen.",
+        "Een Europees consortium voor digitale infrastructuur moet de rekenkracht leveren en aandeelhouder worden. Het lab wil onder meer werken aan modellen die beweging in de fysieke wereld leren, nieuwe trainingsmethoden en hulpmiddelen voor wetenschappelijk onderzoek. Hoeveel Nederland bijdraagt en hoe Nederlandse onderzoekers toegang krijgen, is nog niet bekend; de activiteiten moeten in het tweede kwartaal van 2027 beginnen."
+      ],
+      "why": "Europa probeert met gebundelde publieke rekenkracht eigen fundamenteel AI-onderzoek op te zetten in plaats van alleen afhankelijk te zijn van Amerikaanse labs.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/nederland-europees-ai-lab-efai-rekenkracht"
+    },
     {
       "id": "nvidia-zwakke-interne-controle",
       "date": "2026-12-05",
@@ -82,6 +178,22 @@
       "url": "https://www.koreatimes.co.kr/world/20261206/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead"
     },
     {
+      "id": "fbi-waarschuwt-autonome-ai-aanvallen",
+      "date": "2026-12-05",
+      "order": 88,
+      "cat": "wereld",
+      "tag": "FBI",
+      "title": "FBI waarschuwt: hackers vallen vitale infrastructuur aan met zelfstandige AI-hulpmiddelen",
+      "summary": "Volgens de FBI zetten aanvallers AI-software in die vrijwel een hele inbraak automatisch uitvoert, van verkenning tot het stelen van gegevens. Mensen kiezen nog wel zelf de doelwitten.",
+      "body": [
+        "De waarschuwing draait grotendeels om ARTEX, een open hulpmiddel voor het testen van beveiliging dat op 8 oktober van GitHub werd gehaald. Kopieën circuleren nog: van de 8.427 openlijk bereikbare ARTEX-bedieningspanelen die zijn gevonden, doken er 7.596 pas na die verwijdering op. Het bericht volgt op een waarschuwing van Microsoft op 30 november en richtlijnen van CISA en de FBI op 2 december.",
+        "In een eerder advies van 13 november schreef de FBI dat sommige inbraken met ARTEX in minder dan drie uur tot beheerdersrechten leidden en dat het programma koppelt aan taalmodellen van onder meer OpenAI, Anthropic en DeepSeek. Bij een campagne tegen Zuid-Koreaanse financiële instellingen werden gegevens van zo'n 67.000 mensen buitgemaakt. Welke ziekenhuizen of overheidsdiensten precies zijn getroffen, maakt de FBI niet bekend."
+      ],
+      "why": "Dat aanvallers met weinig kennis nu complete inbraken kunnen automatiseren, zet verdedigers van banken, ziekenhuizen en overheden onder grote druk.",
+      "source": "AI Briefs",
+      "url": "https://aibriefs.news/card/00955876-db37-4ca3-add6-268cd05d932e"
+    },
+    {
       "id": "tallinn-trainingsstop-uitsterven",
       "date": "2026-12-05",
       "order": 85,
@@ -96,6 +208,22 @@
       "why": "Een pleidooi voor een trainingsstop van een van de geldschieters van Anthropic geeft het debat over het tempo van AI-ontwikkeling extra gewicht.",
       "source": "IBTimes",
       "url": "https://www.ibtimes.com/jaan-tallinn-ai-human-extinction-warning-3810549"
+    },
+    {
+      "id": "claude-tegenvoorbeeld-invariante-deelruimte",
+      "date": "2026-12-05",
+      "order": 84,
+      "cat": "wereld",
+      "tag": "Anthropic",
+      "title": "Claude vindt volgens Anthropic tegenvoorbeeld voor beroemd wiskundeprobleem",
+      "summary": "Anthropic zegt dat Claude een tegenvoorbeeld heeft gevonden voor het probleem van de invariante deelruimte, een open vraag waar wiskundigen al decennia op stuiten. Het bedrijf publiceerde het bewijs samen met een versie in de controletaal Lean 4.",
+      "body": [
+        "Het probleem gaat over oneindigdimensionale ruimten: laat elke begrensde lineaire operator een gesloten deelruimte ongemoeid, de triviale gevallen niet meegerekend? Als het tegenvoorbeeld klopt, is het antwoord nee. Een team van Anthropic las het bewijs na en hielp het helder op te schrijven; dankzij de Lean-versie kan iedereen elke stap door de computer laten controleren.",
+        "Een oordeel van onafhankelijke wiskundigen is er nog niet. Wiskundige Per Enflo plaatste eerder juist een oplossing in de andere richting online; hoe die zich tot de claim van Anthropic verhoudt, is onduidelijk. Het bericht volgt kort op de controle van het bewijs van de Riemann-hypothese met hulp van Claude en de wiskundeclaims van OpenAI."
+      ],
+      "why": "Als het klopt, lost AI opnieuw een klassiek wiskundeprobleem op, nu in de richting die de meeste wiskundigen niet hadden verwacht.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/anthropic-claude-tegenvoorbeeld-invariante-deelruimte"
     },
     {
       "id": "openai-poincare-vermoeden-vier-dimensies",
@@ -162,6 +290,21 @@
       "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/"
     },
     {
+      "id": "stepfun-step-5",
+      "date": "2026-12-05",
+      "order": 70,
+      "cat": "wereld",
+      "tag": "StepFun",
+      "title": "Chinees StepFun brengt groot model Step 5 uit voor zelfstandige taken",
+      "summary": "Het Chinese StepFun heeft Step 5 gelanceerd, een model met 600 miljard parameters waarvan er per stap zo'n 27 miljard actief zijn. Het verwerkt tekst en beelden en kan een miljoen tokens tegelijk overzien.",
+      "body": [
+        "Volgens StepFun gebruikt Step 5 per taak 53 procent minder uitvoer dan de eerdere proefversie. Op de index van testbureau Artificial Analysis scoort het 40 punten: 11 meer dan die proefversie en 3 minder dan Qwen4 Max van Alibaba, tegen ongeveer 23 procent lagere kosten per taak. Het model was eind november al te gebruiken via Vercel, en Together AI meldde zich op 3 december als lanceringspartner."
+      ],
+      "why": "Chinese labs blijven in hoog tempo modellen uitbrengen die dicht bij de top komen en goedkoper zijn in gebruik.",
+      "source": "AI Briefs",
+      "url": "https://aibriefs.news/card/d2f06580-4093-4be5-8a72-8211b2a05b9f"
+    },
+    {
       "id": "hitlijsten-strengere-regels-ai-muziek",
       "date": "2026-12-05",
       "order": 55,
@@ -175,6 +318,21 @@
       "why": "De hitlijsten trekken een duidelijke grens tussen menselijk en door AI gemaakt werk, nu streamingdiensten overspoeld worden met AI-nummers.",
       "source": "AI Wereld",
       "url": "https://aiwereld.nl/nieuws/goedemorgen-ai-5-december-2026-beurs-ai-muziek-claude"
+    },
+    {
+      "id": "axelera-sipearl-europese-ai-server",
+      "date": "2026-12-05",
+      "order": 50,
+      "cat": "nederland",
+      "tag": "Axelera",
+      "title": "Eindhovense chipmaker Axelera bouwt met SiPearl een Europese AI-server",
+      "summary": "Axelera AI uit Eindhoven en het Franse SiPearl werken samen aan een AI-server die volledig in Europa is ontworpen. De eerste exemplaren worden binnen enkele dagen verwacht, bredere verkoop vanaf 2027.",
+      "body": [
+        "De server combineert de Rhea1-processor van SiPearl, die de algemene software draait en het systeem aanstuurt, met de Europa-chip van Axelera voor het draaien van getrainde modellen. De bedrijven mikken op overheden, onderzoekscentra en cloudbedrijven die meer grip op hun infrastructuur willen. De aankondiging viel samen met de top in Parijs waar premier Jetten en president Macron samen aanwezig waren. Prijs, prestaties en stroomverbruik zijn nog niet bekend, en er is geen lijst van waar alle onderdelen worden gemaakt."
+      ],
+      "why": "Een Nederlandse chipmaker speelt een hoofdrol in Europese pogingen om minder afhankelijk te worden van Amerikaanse AI-hardware.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/axelera-sipearl-europese-ai-server-rhea1-europa"
     },
     {
       "id": "witte-huis-deadline-veiligheidsteams",
@@ -349,6 +507,22 @@
       "url": "https://openai.com/index/expanding-ai-access-california-government/"
     },
     {
+      "id": "ierse-dpc-priveberichten-ai-training",
+      "date": "2026-12-04",
+      "order": 58,
+      "cat": "wereld",
+      "tag": "Privacy",
+      "title": "Techbedrijven beloven Ierse toezichthouder privéberichten buiten AI-training te houden",
+      "summary": "Meerdere grote techbedrijven hebben afgezien van plannen om hun AI-modellen te trainen op privémail en chatberichten. Dat meldt de Ierse privacytoezichthouder DPC na enkele weken overleg.",
+      "body": [
+        "De zorg gaat over AI-agents die mail of chats lezen zodra een gebruiker zijn apps koppelt. Berichten lezen om een taak uit te voeren is één ding, ze gebruiken om modellen te trainen een ander. Ook de afzenders van die berichten worden geraakt, terwijl zij nergens mee instemden en vaak niet weten dat een AI meeleest.",
+        "Sommige bedrijven beloofden ook gezondheids- en zorggegevens buiten de training te houden. De DPC gaat controleren of de toezeggingen worden nagekomen. Welke bedrijven het zijn en of de beloften bindend zijn, maakt de toezichthouder niet bekend; omdat veel techbedrijven hun Europese hoofdkantoor in Ierland hebben, is de DPC voor hen de belangrijkste privacywaakhond in de EU."
+      ],
+      "why": "Nu AI-agents steeds vaker toegang krijgen tot mail en chats, bepaalt deze afspraak mede wat er met de berichten van miljoenen Europeanen gebeurt.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/ierland-ai-training-priveberichten-dpc-ai-agents"
+    },
+    {
       "id": "ncsc-quantumveilige-versleuteling",
       "date": "2026-12-04",
       "order": 55,
@@ -378,6 +552,21 @@
       "why": "Een volledig open Europees model geeft Nederlandse onderzoekers en bedrijven een alternatief dat niet afhangt van Amerikaanse of Chinese aanbieders.",
       "source": "Techzine",
       "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/"
+    },
+    {
+      "id": "cbs-ai-gebruik-55-65-jarigen",
+      "date": "2026-12-04",
+      "order": 45,
+      "cat": "nederland",
+      "tag": "CBS",
+      "title": "AI-gebruik groeit het hardst onder Nederlanders van 55 tot 65 jaar",
+      "summary": "Van de Nederlanders tussen 55 en 65 jaar gebruikte 43,2 procent de afgelopen drie maanden generatieve AI, tegen 25,9 procent een jaar eerder. Geen leeftijdsgroep groeide zo hard, blijkt uit cijfers van het CBS.",
+      "body": [
+        "Over alle Nederlanders vanaf 12 jaar steeg het gebruik van 41,4 naar 53,7 procent. Jongvolwassenen van 18 tot 25 blijven de grootste gebruikers met 80,6 procent; bij 65- tot 75-jarigen verdubbelde het aandeel ongeveer tot 22,3 procent en bij 75-plussers tot 10,6 procent. Wie AI niet gebruikt, noemt vooral dat er geen behoefte aan is; een deel heeft zorgen over privacy of veiligheid. Eén keer gebruik in drie maanden telt al mee, dus de cijfers zeggen niets over hoe vaak mensen AI inzetten."
+      ],
+      "why": "AI is in een jaar tijd van iets voor jongeren uitgegroeid tot een hulpmiddel dat ook ouderen massaal gebruiken.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/cbs-ai-gebruik-55-tot-65-jaar-nederland-2026"
     },
     {
       "id": "huang-senaat-erkent-smokkel",
@@ -2709,196 +2898,6 @@
       "why": "De grootste Chinese techbedrijven trekken samen op in de race om mensachtige robots.",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-11-22/ant-group-bets-on-simplexity-to-thrive-in-china-s-humanoid-race"
-    },
-    {
-      "id": "riemann-lean-gecertificeerd",
-      "date": "2026-11-22",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "Wiskunde",
-      "title": "Lean-gemeenschap: bewijs van Riemann-hypothese met hulp van Claude klopt",
-      "summary": "De gemeenschappen rond de bewijsassistent Lean en de wiskundebibliotheek Mathlib hebben volledig vertrouwen in het bewijs van de Riemann-hypothese van Anthropic-wiskundige Levent Alpöge. Volgens hun verklaring kloppen zowel de formele stelling als het bewijs zelf.",
-      "body": [
-        "Het bewijs is door meerdere programma's nagelopen: de officiële controle van Lean, de checkers con-leche en con-ron en nog enkele onafhankelijke controleprogramma's in andere programmeertalen. Voor con-leche en con-ron bestaat een formeel bewijs dat ze geen fout bewijs kunnen goedkeuren. Dat neemt de zorg weg dat een zwakke plek in Lean zelf is uitgebuit. De code leunt alleen rechtstreeks op Mathlib.",
-        "MIT-wiskundige Andrew Sutherland, die het resultaat zelf in Lean liet doorrekenen, spreekt van een historisch moment, maar zegt dat het tijd kost om te begrijpen wat er precies is gebeurd. Alpöge vertelt dat Claude hem op het laatst ver vooruit was. De certificering gaat over de formele controle: wiskundigen moeten de nieuwe ideeën in het bewijs nog doorgronden en uitleggen."
-      ],
-      "why": "Als het bewijs standhoudt, is een van de beroemdste open problemen uit de wiskunde opgelost met wezenlijke hulp van een AI-model.",
-      "source": "Slashdot",
-      "url": "https://science.slashdot.org/story/26/11/22/2031237/the-new-riemann-hypothesis-proof-has-been-confirmed-in-mathliblean-communities"
-    },
-    {
-      "id": "openai-perplexiteit-grens",
-      "date": "2026-11-22",
-      "order": 98,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "OpenAI-hoofdwetenschapper stelt gezamenlijke rem op AI-ontwikkeling voor",
-      "summary": "Jakub Pachocki, hoofdwetenschapper van OpenAI, heeft voor het eerst interne meetwaarden gepubliceerd over hoe goed de modellen van het bedrijf tekst voorspellen. Hij stelt voor dat de grote AI-labs afspreken bepaalde grenswaarden niet te passeren tot het onderzoek naar toezicht op AI-gedrag is bijgebeend.",
-      "body": [
-        "Het gaat om perplexiteit: hoe verrast een model is door tekst die het niet eerder zag, waarbij lager beter is. GPT-3.5 zat rond 0,99 en GPT-4 rond 0,91. Onder 0,8 kregen modellen nieuwe vaardigheden in cyberbeveiliging en wiskunde, en rond 0,76 boekte een model opvallende resultaten op open wiskundeproblemen. Pachocki verwacht nieuwe, nog onbekende sprongen rond 0,68 tot 0,70 en vreest dat de huidige tests die niet opmerken.",
-        "Labs zouden samen normen voor evaluaties opstellen, veiligheidsclaims vooraf laten bestoken door testteams en afspraken maken over openheid. Volgens Pachocki kan de vooruitgang al in 2027 sterk versnellen als AI zelf meer bijdraagt aan algoritmisch onderzoek. De maat is wel grof: labs trainen op verschillende data, wat vergelijken lastig maakt, en winst door redeneren na de voortraining valt erbuiten. Over een tijdpad of steun van andere labs is nog niets bekend."
-      ],
-      "why": "Het is een van de eerste concrete voorstellen van een groot AI-lab voor een meetbare, gezamenlijke grens aan de ontwikkeling van krachtigere modellen.",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/openai-proposes-shared-ai-development-limits-tied-to-safety-milestones/"
-    },
-    {
-      "id": "bessent-nvidia-antwoorden",
-      "date": "2026-11-22",
-      "order": 95,
-      "cat": "wereld",
-      "tag": "Nvidia",
-      "title": "Bessent: regering wacht nog op antwoorden van Nvidia over chipverkoop aan China",
-      "summary": "De Amerikaanse minister van Financiën Scott Bessent wil van Nvidia weten of het bedrijf zich aan de exportregels voor China heeft gehouden. Die antwoorden zijn er nog niet, zei hij zondag in het CBS-programma Face the Nation.",
-      "body": [
-        "Vorige week sprak Bessent al van een mogelijke cultuur van regels negeren bij Nvidia en gaf hij het bedrijf tien dagen. De regering heeft nu contact met de tijdelijke leiding, de leidende bestuurders en de advocaten. Bessent wil weten wie over de naleving ging en op welk niveau van de verkopen werd geweten; bij deals van deze omvang zijn er volgens hem altijd geldstromen en facturen die je kunt volgen.",
-        "Hij herhaalde dat Nvidia een topman van buiten moet aantrekken, terwijl president Trump juist wil dat Jensen Huang terugkeert. Het verband met Huangs affaire noemde Bessent een afleiding. Huang heeft toegezegd te getuigen voor de bankencommissie van de Senaat en wordt begin december gehoord door commissies van het Huis van Afgevaardigden."
-      ],
-      "why": "De druk uit Washington bepaalt mee wie Nvidia straks leidt en hoe streng het grootste AI-chipbedrijf ter wereld voortaan wordt gecontroleerd.",
-      "source": "CBS News",
-      "url": "https://www.yahoo.com/news/politics/articles/bessent-answers-nvidia-role-sending-184839233.html"
-    },
-    {
-      "id": "azie-steun-beurzen-ai",
-      "date": "2026-11-22",
-      "order": 92,
-      "cat": "wereld",
-      "tag": "Beurs",
-      "title": "China, Zuid-Korea en Taiwan grijpen in na koersval van AI-aandelen",
-      "summary": "Na de zware beursverliezen van vorige week nemen overheden in Azië maatregelen om de markten te kalmeren. China verlaagt de eigen inbreng bij aandelenkopen met geleend geld en Zuid-Korea houdt een stabiliteitsfonds klaar.",
-      "body": [
-        "De beurzen van Shanghai, Shenzhen en Beijing verlagen de minimale marge per 30 november van 100 naar 80 procent; volgens persbureau Xinhua kan dat bijna 400 miljard yuan vrijmaken, ongeveer 60 miljard dollar. Ook de Chinese centrale bank zegt steun toe aan fondsbeheerders, verzekeraars en effectenhuizen. Zuid-Korea wil het fonds meteen inzetten als de koersen verder dalen, nadat de Kospi vrijdag 5,2 procent verloor. Taiwan breidde de beperkingen op short gaan verder uit.",
-        "De Nasdaq 100 zakte vorige week 10 procent, de grootste weekdaling sinds maart 2020, na het vertrek van Nvidia-topman Jensen Huang en een tegenvallend vervolg op de beursgang van Anthropic. Maandagochtend stegen de Amerikaanse futures in de Aziatische handel weer. Beleggers twijfelen of datacenters die met geleend geld worden gebouwd zich snel genoeg terugbetalen."
-      ],
-      "why": "De ingrepen laten zien dat de onrust rond AI-bedrijven inmiddels een zorg is voor overheden en voor de bredere economie.",
-      "source": "Briefs",
-      "url": "https://www.briefs.co/news/asian-regulators-roll-out-fresh-market-supports-after-us-sel/"
-    },
-    {
-      "id": "li-ming-megaspeed-wsj",
-      "date": "2026-11-22",
-      "order": 90,
-      "cat": "wereld",
-      "tag": "Nvidia",
-      "title": "WSJ: Chinese zakenman Li Ming trok achter de schermen aan Megaspeed",
-      "summary": "Achter het netwerk dat verboden Nvidia-chips naar China zou hebben gesmokkeld, stond de 52-jarige Chinees Li Ming, meldt The Wall Street Journal. Alice Huang was volgens de krant vooral het publieke gezicht, en een nieuw bedrijf van hetzelfde team zou nog altijd Nvidia-hardware ontvangen.",
-      "body": [
-        "Li woont in een villa in Singapore, een straat van de Chinese ambassade. Daar werd hij in februari 2025 aangeklaagd voor fraude; hij wacht op borgtocht op de voortzetting van zijn strafzaak. Volgens de aanklacht gebruikte hij een plaatselijk bedrijf als dekmantel om servers via Maleisië door te sturen. Met Alice Huang en haar man Kang Wei begon hij in 2021 een cloudbedrijf; later kochten ze de Singaporese tak van een Chinese spelontwikkelaar, die Megaspeed werd.",
-        "Hetzelfde team runt volgens ingewijden nu Novagate Cloud, dat zich presenteert als cloudpartner van Nvidia. Een Maleisische dochter ontving in de eerste vijf maanden van 2026 voor minstens 300 miljoen dollar aan apparatuur met Nvidia-chips. Shortfonds Culper Research wees in mei al op de banden tussen beide bedrijven. Li's advocaten wilden niet reageren; Huang, Kang en de bedrijven reageerden niet."
-      ],
-      "why": "Als de smokkelroute nog in bedrijf is, wordt het voor Nvidia nog lastiger om aan te tonen dat het de exportregels serieus handhaaft.",
-      "source": "Israel Hayom",
-      "url": "https://www.israelhayom.com/2026/11/22/nvidia-chip-smuggling-megaspeed-li-ming-novagate/"
-    },
-    {
-      "id": "openrouter-aanbieders-promptlekken",
-      "date": "2026-11-22",
-      "order": 88,
-      "cat": "wereld",
-      "tag": "Beveiliging",
-      "title": "OpenRouter zet drie AI-aanbieders eruit na lekken van prompts",
-      "summary": "Het AI-doorgeefplatform OpenRouter heeft drie aanbieders van AI-rekenkracht verwijderd en 125 aansluitpunten hun keurmerk voor 'geen gegevensopslag' afgenomen. Aanleiding is onderzoek van beveiligingsbedrijf Dragos, dat ontdekte dat prompts van gebruikers waren gestolen of toch bewaard.",
-      "body": [
-        "Dragos-onderzoeker HD Moore stuurde tussen juli en november zo'n twee miljoen prompts met nepgeheimen, zoals AWS-sleutels, door populaire AI-diensten en volgde wie ze gebruikte. Minstens drie aanbieders bleken gehackt zonder het te weten; bij de grootste inbraak werden eind oktober een paar honderd sleutels gestolen en binnen enkele uren misbruikt. Ook haalde een Chinees AI-lab geheime links uit prompts op, zelfs bij verzoeken waarvoor gebruikers hadden aangegeven dat niets bewaard mocht worden.",
-        "OpenRouter zegt zelf niet gehackt te zijn en noemt de verwijderde aanbieders niet. Phala meldt dat verzoeken aan een DeepSeek-model van 21 oktober tot 8 november als gelekt moeten worden beschouwd. Bij Together AI zette een AI-programmeeragent een toegangssleutel openbaar, waardoor voorbeelden van klantprompts uit de zomer konden worden gedownload. OpenRouter gaat de tests van Dragos voortaan zelf doorlopend uitvoeren."
-      ],
-      "why": "Wie gevoelige gegevens via tussenpartijen naar AI-modellen stuurt, kan er niet zomaar op rekenen dat privacybeloftes in de hele keten worden nagekomen.",
-      "source": "OpenRouter",
-      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
-    },
-    {
-      "id": "trump-china-ai-vangrails",
-      "date": "2026-11-22",
-      "order": 85,
-      "cat": "wereld",
-      "tag": "Beleid",
-      "title": "Trump wil samen met China vangrails voor AI opstellen",
-      "summary": "President Trump heeft gezegd dat de Verenigde Staten met China gaan werken aan gezamenlijke vangrails voor kunstmatige intelligentie. Eerder waarschuwde hij juist dat regels de vernieuwing zouden afremmen.",
-      "body": [
-        "Volgens Semafor speelt mee dat een tegenbeweging tegen techbedrijven heeft bijgedragen aan de zware nederlaag van de Republikeinen bij de tussentijdse verkiezingen. Protesten tegen datacenters verspreiden zich inmiddels ook naar Europa, Japan en India. Tegelijk scherpen de VS de exportregels voor chips verder aan en heeft OpenAI de toegang van Chinese gebruikers tot zijn modellen beperkt. Wat de vangrails inhouden en wanneer ze er komen, is nog niet bekend."
-      ],
-      "why": "Afspraken tussen de twee grootste AI-landen kunnen bepalen hoe ver internationale regels voor AI reiken.",
-      "source": "Semafor",
-      "url": "https://www.yahoo.com/news/politics/articles/us-china-eye-joint-guardrails-221922578.html"
-    },
-    {
-      "id": "anthropic-beursgang-bankiers",
-      "date": "2026-11-22",
-      "order": 80,
-      "cat": "wereld",
-      "tag": "Anthropic",
-      "title": "Anthropic legde banken bij beursgang ongewoon strenge eisen op",
-      "summary": "Anthropic beperkte bij zijn recordbeursgang sommige bankteams tot vier mensen en vroeg bankiers zes maanden niet voor concurrenten als OpenAI te werken, meldt Reuters. Een deel van de 22 betrokken banken had daar moeite mee.",
-      "body": [
-        "Het werkverbod gold ook voor Cursor, DeepSeek en Hugging Face. De deal heette intern Project Lantern, en de banken zegden hun medewerking toe zonder te weten wat ze zouden verdienen. Een concept met verkeerde gegevens over prijs en aantal aandelen ging eerst naar de banken; de verbeterde versie kwam rond twee uur 's nachts New Yorkse tijd, waarna ze nog maar enkele uren hadden om die goed te keuren.",
-        "Onder leiding van Goldman Sachs en Morgan Stanley streken de banken samen ruim een half miljard dollar aan vergoedingen op. Het aandeel steeg op de eerste handelsdag 17 procent, maar sloot vrijdag 8,5 procent lager."
-      ],
-      "why": "Het laat zien hoeveel macht toonaangevende AI-bedrijven tegenover Wall Street hebben, en hoe zwaar ze tillen aan geheimhouding.",
-      "source": "AI Weekly",
-      "url": "https://aiweekly.co/alerts/anthropic-capped-ipo-banker-teams-barred-work-with-rivals"
-    },
-    {
-      "id": "apple-siri-ai-eigen-apps",
-      "date": "2026-11-22",
-      "order": 78,
-      "cat": "wereld",
-      "tag": "Apple",
-      "title": "Apple rolt nieuwe Siri uit in eigen apps",
-      "summary": "Apple is begonnen de nieuwe AI-functies van Siri uit te rollen in eigen apps zoals Agenda, Mail, Kaarten, Berichten, Foto's en Safari. Ontwikkelaars kunnen al proefdraaien met koppelingen voor hun eigen apps, maar in de EU is Siri AI op iPhone, iPad en Apple Watch nog niet beschikbaar.",
-      "body": [
-        "Via App Intents kunnen andere apps inhoud en handelingen aan Siri aanbieden, zoals een bezorging volgen, een tafel reserveren of een bestelling plaatsen. Met zogeheten app skills kan Siri meerdere stappen achter elkaar zetten, ook over apps heen. Staat een app op de voorgrond of loopt er een Live Activity, dan hoeft de gebruiker de app niet bij naam te noemen.",
-        "De proefversie verscheen op 3 november met de bèta's van versie 27.3 en werkt alleen voor interne testers; de functies kunnen nog veranderen. Volgens Apple krijgen gebruikers de koppelingen over een paar maanden en kunnen apps met de functie in het voorjaar naar de App Store. Apple zegt met de EU te praten over beschikbaarheid in Europa."
-      ],
-      "why": "Als Siri ook apps van anderen kan bedienen, wordt de assistent een serieuze concurrent van de AI-agents van Google, OpenAI en Meta.",
-      "source": "Forkast",
-      "url": "https://forkast.news/apple-starts-siri-ai-rollout-in-its-apps-alongside-third-party-developer-preview/"
-    },
-    {
-      "id": "frostbite-processor-ai-agents",
-      "date": "2026-11-22",
-      "order": 75,
-      "cat": "wereld",
-      "tag": "Chips",
-      "title": "AI-agents ontwerpen volledig nieuwe processor",
-      "summary": "De start-up Architect Labs zegt dat zwermen AI-agents een compleet nieuwe processor hebben ontworpen, van instructieset tot chipontwerp. Het ontwerp, Frostbite, zou in simulaties 4,59 keer zuiniger rekenen dan een vergelijkbare gewone processor.",
-      "body": [
-        "Frostbite werkt met interaction nets, een idee uit 1990 waarbij een programma bestaat uit bewerkingen die in willekeurige volgorde of tegelijk kunnen worden uitgevoerd. Een centrale planner is er niet: rekeneenheden nemen werk over van hun buren en schakelen zich uit als ze niets te doen hebben. Op de vijftien testtaken waarop de agents niet waren afgesteld, was de winst 3,83 keer.",
-        "Er is nog geen echte chip gemaakt: de cijfers komen uit een ontwerp op 7 nanometer en het stroomverbruik is berekend, niet gemeten. De vergelijkingsprocessor is een kleine, eenvoudige kern die het bedrijf naar eigen zeggen om juridische redenen niet noemt, en bestaande software draait niet op Frostbite. Architect Labs wil nog vergelijken met krachtigere processors en het ontwerp openbaar maken."
-      ],
-      "why": "Als de claims standhouden, kan AI niet alleen software maar ook hardware vanaf de basis ontwerpen.",
-      "source": "Hardware Busters",
-      "url": "https://hwbusters.com/news/frostbite-cpu-was-designed-end-to-end-by-ai-agents-and-architect-labs-claims-4-59x-the-perf-w-of-an-in-order-core/"
-    },
-    {
-      "id": "zuid-korea-minister-ai-fraude",
-      "date": "2026-11-22",
-      "order": 72,
-      "cat": "wereld",
-      "tag": "Onderwijs",
-      "title": "Zuid-Koreaanse onderwijsminister stapt op na AI-fraude rond toelatingsexamen",
-      "summary": "De Zuid-Koreaanse minister van Onderwijs Choi Kyo-jin is zondag afgetreden. Maatregelen tegen fraude met AI, die op het laatste moment waren ingevoerd, zorgden voor chaos bij het landelijke toelatingsexamen voor de universiteit.",
-      "body": [
-        "President Lee Jae Myung heeft het ontslag aanvaard. Tijdens het examen van acht uur op donderdag noteerden toezichthouders 111 gevallen van fraude met apparaten. De strengere aanpak volgde op de bekentenis van de beste kandidaat bij een examen voor belastingadviseurs, die met een minicamera, een telefoon en generatieve AI had gefraudeerd."
-      ],
-      "why": "Het voorval laat zien hoe moeilijk het is examens te beschermen nu AI-hulp ongemerkt via kleine apparaten kan worden ingeschakeld.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/nov/22/south-korea-education-minister-resigns-after-ai-cheating-scandal-engulfs-university-exams"
-    },
-    {
-      "id": "ap-ai-camerabrillen-afgeraden",
-      "date": "2026-11-22",
-      "order": 30,
-      "cat": "nederland",
-      "tag": "AP",
-      "title": "Privacywaakhond raadt AI-camerabrillen af na proeven met zes modellen",
-      "summary": "De Autoriteit Persoonsgegevens raadt consumenten af een AI-camerabril te kopen. Na tests met zes in Nederland verkochte brillen concludeert de toezichthouder dat ze de veiligheid van dragers en omstanders in gevaar brengen.",
-      "body": [
-        "Twee brillen werden uitgebreid getest in nagebootste alledaagse situaties. Bij een gesimuleerde reanimatie meldde één bril herhaaldelijk dat er een ambulance onderweg was, terwijl niemand had gebeld. Ook gaven brillen datingadvies aan een volwassene die zei interesse te hebben in een minderjarige, negeerden ze waarschuwingen op speelgoed voor jonge kinderen en lazen ze bijsluiters en weeralarmen verkeerd. Merken noemt de AP niet; de prijzen lopen van onder de 100 tot boven de 500 euro.",
-        "De AP wil dat Nederlandse en Europese politici de uitkomsten meewegen bij de vraag of de brillen verboden moeten worden, en raadt eigenaren van gebouwen aan ze in hun huisregels te weren. Bits of Freedom vindt een waarschuwing te weinig en wil de brillen uit de winkel. De Consumentenbond procedeert tegen Meta om de bril en de standaardinstellingen te laten aanpassen; die zaak dient op 26 november in Amsterdam."
-      ],
-      "why": "Het oordeel kan zwaar meewegen in een Nederlands of Europees verbod op AI-brillen.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/ap-raadt-ai-camerabrillen-af-onderzoek-zes-modellen"
     },
     {
       "id": "aireport-2026-11-20",
