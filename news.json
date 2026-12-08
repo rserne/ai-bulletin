@@ -1,6 +1,180 @@
 {
-  "updatedAt": "2026-12-07T06:04:20Z",
+  "updatedAt": "2026-12-08T06:04:20Z",
   "items": [
+    {
+      "id": "amodei-pauze-alleen-met-china",
+      "date": "2026-12-07",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "Anthropic",
+      "title": "Amodei steunt AI-pauze alleen als China meedoet",
+      "summary": "Anthropic-topman Dario Amodei wil alleen een pauze in de ontwikkeling van AI als die wereldwijd geldt, controleerbaar is en China meedoet. Een pauze van Anthropic of van de Amerikaanse sector alleen wijst hij af.",
+      "body": [
+        "Amodei schreef dit op X als antwoord op een vraag van blogger Scott Alexander. Hij schat de kans op zo'n wereldwijd akkoord, en op het volhouden ervan, zelf zeer laag in, maar vindt dat het geprobeerd moet worden. Als realistischer route noemt hij strenge regels in democratieën, scherpere exportbeperkingen op geavanceerde chips, harder optreden tegen het namaken van modellen via distillatie en betere beveiliging van AI-labs.",
+        "Daarnaast stelt hij afspraken met China voor, zoals noodlijnen om incidenten te melden en een verbod op de gevaarlijkste militaire toepassingen, met biologische wapens als voorbeeld. Dat levert onderzoekers naar AI-veiligheid volgens hem minstens een of twee jaar extra op. Anthropic stelde eerder al de training van zijn volgende model minstens zes weken uit en zet nieuwe modellen pas na veertien dagen in bij het bouwen van hun opvolgers."
+      ],
+      "why": "De topman van een van de leidende AI-labs legt een wereldwijde pauze serieus op tafel, maar maakt China nadrukkelijk de sleutel.",
+      "source": "New York Post (via Yahoo)",
+      "url": "https://www.yahoo.com/news/politics/articles/anthropic-ceo-dario-amodei-warns-173320094.html"
+    },
+    {
+      "id": "nsa-eerste-inzage-ai-cryptografie",
+      "date": "2026-12-07",
+      "order": 98,
+      "cat": "wereld",
+      "tag": "NSA",
+      "title": "NSA wil als eerste inzage in zwakke plekken in versleuteling die AI vindt",
+      "summary": "De Amerikaanse inlichtingendienst NSA overweegt regels die haar als eerste toegang geven tot grote ontdekkingen bij het kraken van versleuteling met AI, meldt Reuters. Google, OpenAI en Anthropic hebben hun cryptografisch onderzoek met AI op verzoek van de dienst stilgelegd.",
+      "body": [
+        "Volgens Reuters denkt de NSA aan een veiligheidsmachtiging voor medewerkers van AI-bedrijven die gevoelig cryptografisch werk doen, en aan beperkingen voor commerciële gebruikers die met AI naar zwakheden in versleutelingsalgoritmen zoeken. Of het om formele eisen gaat en welke instantie ze zou handhaven, is onduidelijk; de labs werken vermoedelijk vrijwillig mee.",
+        "Critici vinden het onbegonnen werk om wiskunde geheim te houden, en het Amerikaanse Congreslid Thomas Massie noemde het tegenhouden van publicatie zinloos. Anderen herinneren aan Dual_EC_DRBG, een standaard voor willekeurige getallen die in 2014 werd ingetrokken en sindsdien symbool staat voor wantrouwen jegens de NSA. De onrust raakte ook bitcoin, dat zaterdag tot ongeveer 40.900 dollar zakte en daarna herstelde tot rond 46.500 dollar."
+      ],
+      "why": "Als een inlichtingendienst bepaalt wat er over zwakke versleuteling naar buiten komt, botst veiligheidsbeleid direct met open wetenschap.",
+      "source": "Gizmodo",
+      "url": "https://gizmodo.com/the-nsa-reportedly-wants-a-first-look-at-any-encryption-flaws-ai-finds-2000849717"
+    },
+    {
+      "id": "pachocki-stoppunt-ai",
+      "date": "2026-12-07",
+      "order": 95,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "Hoofdwetenschapper OpenAI pleit voor stoppunt in de ontwikkeling van AI",
+      "summary": "Jakub Pachocki, hoofdwetenschapper van OpenAI, vindt dat er een stoppunt moet komen voor wat toekomstige AI-modellen kunnen. Dat zei hij in een interview met MIT Technology Review.",
+      "body": [
+        "Pachocki noemt het afspreken van zo'n grens een lastig coördinatieprobleem, binnen de sector maar vooral internationaal. Alleen vertrouwen op betere afstemming van modellen op menselijke doelen vindt hij niet de goede weg; zijn uitgangspunt is dat je niets traint wat je niet kunt beheersen. Hij maakt zich zorgen over een wedloop waarin geen enkele partij als eerste stopt.",
+        "Wat zo'n stoppunt concreet inhoudt en hoe het te handhaven valt, liet hij open. OpenAI reageerde niet op de vraag van Gizmodo of het bedrijf een formeel beleid voor zo'n grens heeft. Dezelfde dag liet Anthropic-topman Dario Amodei weten dat hij een pauze alleen steunt als die wereldwijd geldt."
+      ],
+      "why": "Dat juist de hoofdwetenschapper van OpenAI openlijk over een rem praat, verschuift het debat over AI-veiligheid binnen de grote labs.",
+      "source": "Gizmodo",
+      "url": "https://gizmodo.com/openais-chief-scientist-floats-an-ai-stopping-point-2000849880"
+    },
+    {
+      "id": "alice-huang-onderzoek-buitenlandse-agent",
+      "date": "2026-12-07",
+      "order": 92,
+      "cat": "wereld",
+      "tag": "Nvidia",
+      "title": "Justitie onderzoekt of Alice Huang als buitenlandse agent optrad",
+      "summary": "Het Amerikaanse ministerie van Justitie onderzoekt of Alice Huang, oud-bestuurder van chipverhuurder Megaspeed, optrad als niet-geregistreerde agent van een buitenlandse regering, meldt CBS News. Het aandeel Nvidia zakte maandag ruim 5 procent.",
+      "body": [
+        "De FBI kijkt volgens de zender naar mogelijke overtreding van de wet op buitenlandse agenten en van een verbod op heimelijk optreden voor een andere regering. Dat onderzoek staat los van het lopende onderzoek naar AI-chips die in China belandden. Huang is niet aangeklaagd; zij en Megaspeed ontkennen alles en China noemt de beschuldigingen ongegrond.",
+        "Minister van Justitie Todd Blanche zei zondag dat er geen bewijs is om Nvidia-topman Jensen Huang of iemand anders bij het bedrijf aan te klagen. Senator Mark Warner noemde Huangs verklaringen in de Senaat juist ongeloofwaardig en wees erop dat Nvidia 26 compliancemedewerkers heeft op zo'n 42.000 werknemers. Huang moet op 10 december terugkomen voor een besloten hoorzitting van de inlichtingencommissie van het Huis van Afgevaardigden."
+      ],
+      "why": "De affaire blijft Nvidia, het belangrijkste bedrijf achter de AI-bouwwoede, in de greep houden en drukt op de koersen in de hele sector.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/alice-huang-doj-foreign-agent-probe-cbs"
+    },
+    {
+      "id": "nyt-zwakte-elliptische-krommen",
+      "date": "2026-12-07",
+      "order": 90,
+      "cat": "wereld",
+      "tag": "Cryptografie",
+      "title": "Zwakke plek in versleuteling zit volgens NYT in elliptische krommen",
+      "summary": "De zwakheid die AI-modellen van Anthropic en OpenAI vonden, zit volgens The New York Times in cryptografie op basis van elliptische krommen. Die techniek beveiligt een groot deel van het internetverkeer.",
+      "body": [
+        "Volgens anonieme bronnen van de krant ontdekte Anthropic de zwakke plek in oktober en vond OpenAI hem in november grotendeels opnieuw. Voor misbruik is geen quantumcomputer nodig. De grootste zorg is dat een staat met veel middelen, met name China, dezelfde methode vindt.",
+        "Beide bedrijven hielden zaterdag in een gezamenlijke verklaring vol dat er geen direct gevaar voor het publiek is. Sommige cryptografen wantrouwen elliptische krommen al jaren, vooral de veelgebruikte variant P-256. De wiskunde zelf is niet gepubliceerd, dus onafhankelijke controle is nog niet mogelijk."
+      ],
+      "why": "Klopt dit, dan moeten talloze systemen die op elliptische krommen leunen sneller overstappen dan gepland.",
+      "source": "Gizmodo",
+      "url": "https://gizmodo.com/those-weaknesses-in-cryptography-due-to-ai-heres-where-they-reportedly-are-2000850087"
+    },
+    {
+      "id": "interoperable-context-agents-delen-kennis",
+      "date": "2026-12-07",
+      "order": 88,
+      "cat": "wereld",
+      "tag": "AI-agents",
+      "title": "OpenAI, Microsoft, Nvidia en Notion willen dat AI-agents kennis delen",
+      "summary": "OpenAI, Microsoft, Nvidia en Notion zijn een werkgroep begonnen die gebruikers hun kennisbanken, instructies en vaardigheden moet laten meenemen naar andere AI-assistenten. Ze kondigden dat maandag aan in een open brief.",
+      "body": [
+        "De groep wil voortbouwen op bestaande standaarden als MCP, AGENTS.md, Agent Skills en Agent Plugins, en waar die tekortschieten samen nieuwe maken. Gespreksgeschiedenis, geheugen en persoonlijke instellingen mogen platforms volgens de brief voor zichzelf houden. Dat is beperkter dan Notion-topman Ivan Zhao tegenover Bloomberg suggereerde, toen hij ook geheugen noemde.",
+        "Een technische specificatie, een tijdpad en afspraken over handhaving ontbreken nog. Anthropic, dat MCP en Agent Skills bedacht, en Google staan niet onder de brief. Andere bedrijven kunnen zich per e-mail aanmelden."
+      ],
+      "why": "Wie veel tijd steekt in het inrichten van één AI-assistent, zit daar straks mogelijk minder aan vast.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private"
+    },
+    {
+      "id": "amazon-chronos-3",
+      "date": "2026-12-07",
+      "order": 75,
+      "cat": "wereld",
+      "tag": "Amazon",
+      "title": "Amazon brengt voorspelmodel uit dat je met gewone tekst bijstuurt",
+      "summary": "Amazon heeft Chronos-3 vrijgegeven, een familie van vijf open modellen voor het voorspellen van tijdreeksen. Naast historische cijfers kun je de modellen een geschreven toelichting meegeven, bijvoorbeeld dat er een feestdag aankomt.",
+      "body": [
+        "De modellen variëren van 25 miljoen tot 1,5 miljard parameters en vallen onder de vrije Apache 2.0-licentie. Ze verwerken vier keer zo lange reeksen als voorganger Chronos-2 en scoren op drie gangbare testsets beter, al gaat het om Amazons eigen metingen. De tekstuele toelichting verkleint de voorspelfout op een eigen test van Amazon met ongeveer 30 procent.",
+        "Die tekst wordt eerst door een taalmodel vertaald; in Amazons voorbeeld is dat Claude via Amazon Bedrock. Bijtrainen op eigen gegevens kan nog niet, maar volgt volgens Amazon binnenkort."
+      ],
+      "why": "Bedrijven kunnen kennis die niet in hun cijfers staat nu direct meenemen in voorspellingen van bijvoorbeeld vraag of energieverbruik.",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/amazon/chronos-3"
+    },
+    {
+      "id": "cohere-transcribe-2-nano",
+      "date": "2026-12-07",
+      "order": 72,
+      "cat": "wereld",
+      "tag": "Cohere",
+      "title": "Cohere brengt open spraakmodel Transcribe 2 uit, met een kleine variant",
+      "summary": "Het Canadese Cohere heeft twee nieuwe open modellen voor spraakherkenning uitgebracht: Transcribe 2 en het kleinere Transcribe Nano. Ze werken in 14 talen en herkennen zelf welke taal er wordt gesproken.",
+      "body": [
+        "Nano is bedoeld om op gewone apparaten te draaien. Beide modellen geven per woord een tijdstempel en leveren naar keuze een letterlijke of een opgeschoonde transcriptie. Op zeven openbare Engelse testsets haalt Transcribe 2 volgens Cohere een woordfoutpercentage van 4,39 procent; beide modellen vallen onder de Apache 2.0-licentie."
+      ],
+      "why": "Bedrijven kunnen gesprekken zo vaker op eigen apparatuur laten uitschrijven, zonder audio naar een externe dienst te sturen.",
+      "source": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "id": "wpp-reclame-ai-zoekdiensten",
+      "date": "2026-12-07",
+      "order": 68,
+      "cat": "wereld",
+      "tag": "Reclame",
+      "title": "WPP Media ziet reclame in AI-zoekdiensten snel groeien",
+      "summary": "WPP Media verwacht dat de wereldwijde reclame-uitgaven dit jaar met 11 procent groeien, tot ongeveer 1.300 miljard dollar. Advertenties in generatieve zoekdiensten groeien volgens de prognose het snelst.",
+      "body": [
+        "Eerder ging WPP Media nog uit van 8,9 procent groei; Amerikaanse politieke advertenties zijn buiten beschouwing gelaten. Reclame in AI-zoekdiensten levert dit jaar naar schatting 9,8 miljard dollar op, volgend jaar 22,9 miljard en in 2030 meer dan 120 miljard."
+      ],
+      "why": "Dat AI-antwoorden een serieuze reclamemarkt worden, raakt zowel uitgevers als het verdienmodel van chatbots.",
+      "source": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "id": "sjoerdsma-washington-match-act",
+      "date": "2026-12-07",
+      "order": 65,
+      "cat": "nederland",
+      "tag": "ASML",
+      "title": "Sjoerdsma slaat staatsbezoek over om Amerikaanse chipwet tegen te houden",
+      "summary": "Minister Sjoerdsma van Buitenlandse Handel reist met spoed naar Washington om de MATCH Act van tafel te krijgen. Die Amerikaanse wet beperkt wat ASML nog aan China mag leveren.",
+      "body": [
+        "Hij laat daarvoor het staatsbezoek aan Qatar schieten en vliegt na een handelsmissie in de Verenigde Arabische Emiraten door voor gesprekken op woensdag en donderdag; minister Herbert van Economische Zaken neemt zijn plaats in Qatar in. Het Congres stemt half december over de wet, die inmiddels in de Amerikaanse defensiebegroting is opgenomen. Volgens Sjoerdsma is de stemming in Washington omgeslagen sinds Nvidia-chips in China opdoken.",
+        "Het voorstel richt zich op DUV-machines die ASML nog aan China mag verkopen en verbiedt onderhoud aan machines die daar al staan. Nederland en Japan krijgen 150 dagen om hun regels aan te passen. JPMorgan schat dat ASML in 2028 zo'n 10 procent omzet misloopt als de wet erdoor komt."
+      ],
+      "why": "Voor ASML, het belangrijkste Nederlandse techbedrijf, staat een flink deel van de Chinese omzet op het spel.",
+      "source": "NOS",
+      "url": "https://nos.nl/artikel/2642711-sjoerdsma-naar-vs-alles-op-alles-zetten-om-exportverbod-asml-van-tafel-te-krijgen"
+    },
+    {
+      "id": "meta-muse-nederland",
+      "date": "2026-12-07",
+      "order": 60,
+      "cat": "nederland",
+      "tag": "Meta",
+      "title": "AI-agent Muse van Meta nu ook in Nederland",
+      "summary": "Meta heeft zijn persoonlijke AI-agent Muse sinds 7 december beschikbaar gemaakt in Nederland en de rest van de EU. Volwassenen kunnen hem gratis gebruiken via iOS, Android, muse.ai en WhatsApp; wie meer wil, neemt een abonnement.",
+      "body": [
+        "Muse opent met een eigen browser websites, vult formulieren in en raadpleegt na koppeling je agenda of mailbox. Elke Muse draait op een eigen virtuele computer in de cloud. Volgens Meta vraagt de agent toestemming voor belangrijke stappen, zoals een aankoop of het versturen van een mail.",
+        "Of Meta je gesprekken gebruikt om AI te verbeteren, stel je zelf in; privéberichten zoals e-mail en Instagram-DM's blijven volgens Meta buiten de training. Winkelen via Walmart werkt alleen in de VS en welke Nederlandse winkels volgen, is nog onbekend. Eind november meldde de Europese Commissie al dat Meta de komst had aangekondigd."
+      ],
+      "why": "Iedere Nederlander met een smartphone kan nu een AI namens zichzelf laten handelen, met alle privacyvragen die daarbij horen.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/meta-muse-ai-agent-nederland-beschikbaar-december-2026"
+    },
     {
       "id": "arc-prize-2026-fields-model",
       "date": "2026-12-06",
@@ -64,6 +238,22 @@
       "why": "Goedkope, nauwkeurige transcriptie met sprekerherkenning maakt het verslaan van vergaderingen en interviews in het Nederlands een stuk eenvoudiger.",
       "source": "AI Wereld",
       "url": "https://aiwereld.nl/nieuws/microsoft-mai-transcribe-25-nederlands-sprekers"
+    },
+    {
+      "id": "anything-appbouwer-stopt",
+      "date": "2026-12-06",
+      "order": 65,
+      "cat": "wereld",
+      "tag": "Vibe coding",
+      "title": "Appbouwer Anything stopt en stuurt klanten naar Replit",
+      "summary": "De start-up Anything, waarmee je apps bouwt door ze in gewone taal te beschrijven, stopt met bouwen en hosten. Gebruikers moeten hun apps verhuizen, bij voorkeur naar concurrent Replit.",
+      "body": [
+        "Nieuwe aanmeldingen zijn al gesloten. Op 11 december gaat de editor uit, op 4 januari gaan gehoste apps offline en op 4 maart wist Anything alle projecten, databases en bestanden die niet zijn verhuisd. Wie via Anything een domeinnaam kocht, kan die laten overzetten naar een andere registrar.",
+        "Ruim een jaar geleden werd het bedrijf nog op 100 miljoen dollar gewaardeerd. Waarom het stopt, staat niet in de sluitingsaankondiging."
+      ],
+      "why": "Het einde van Anything laat zien hoe snel een snelgroeiende AI-start-up kan omvallen en hoe afhankelijk gebruikers van zo'n platform zijn.",
+      "source": "Anything",
+      "url": "https://www.anything.com/docs/closure"
     },
     {
       "id": "productaansprakelijkheid-software-ai-9-december",
@@ -2684,220 +2874,6 @@
       "why": "Als AI instapfuncties overneemt, wordt het voor jongeren lastiger om ervaring op te doen en door te groeien.",
       "source": "Accountancy Vanmorgen",
       "url": "https://www.accountancyvanmorgen.nl/2026/11/24/ai-verandert-de-arbeidsmarkt-maar-leidt-nog-niet-tot-meer-innovatie/"
-    },
-    {
-      "id": "nvidia-huang-terug-als-ceo",
-      "date": "2026-11-23",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "Nvidia",
-      "title": "Nvidia haalt Jensen Huang terug als topman",
-      "summary": "Het bestuur van Nvidia heeft Jensen Huang maandag unaniem teruggehaald als president-directeur en bestuurslid, elf dagen nadat hij was opgestapt. Volgens Nvidia kreeg het bestuur input van de top van de Amerikaanse regering en vormt zijn terugkeer geen risico voor de nationale veiligheid.",
-      "body": [
-        "Vorige week zei bestuursvoorzitter Harvey Jones tijdens de kwartaalcijfers nog dat Nvidia niet van plan was Huang terug te halen. Het bestuur draaide bij na een reeks gesprekken met Huang zelf. President Trump vertelde CNBC dat hij zondagavond met Huang had gesproken en direct en indirect contact had met het bestuur; op Truth Social noemde hij Huang een nationale schat. Analist Gil Luria van D.A. Davidson schrijft de ommezwaai toe aan druk vanuit het Witte Huis.",
-        "Beleggers reageerden uitbundig: het aandeel sloot maandag ruim 31 procent hoger, volgens Bloomberg de grootste dagwinst sinds 2003. Het onderzoek naar een vermeende buitenlandse inlichtingenoperatie gericht op Huang loopt door, en volgens Kamerleden geeft hij op 1 december achter gesloten deuren uitleg aan drie commissies van het Huis van Afgevaardigden. Wat interim-topvrouw Colette Kress nu gaat doen, is nog niet bekend. Morningstar-analist Lindsey Stewart wijst op open vragen over het toezicht binnen het bedrijf."
-      ],
-      "why": "Nvidia levert de chips waarop bijna de hele AI-sector draait, en de regering-Trump laat zien dat ze zich rechtstreeks met de leiding van het bedrijf bemoeit.",
-      "source": "ABC News",
-      "url": "https://abcnews.com/Business/nvidia-reinstates-jensen-huang-ceo/story?id=138375516"
-    },
-    {
-      "id": "grok-oregon-virginia-rechtszaak",
-      "date": "2026-11-23",
-      "order": 90,
-      "cat": "wereld",
-      "tag": "xAI",
-      "title": "Oregon en Virginia slepen SpaceX voor de rechter om Grok-deepfakes",
-      "summary": "De Amerikaanse staten Oregon en Virginia hebben SpaceX en gelieerde bedrijven aangeklaagd omdat chatbot Grok seksueel getinte beelden van echte mensen zou hebben gemaakt zonder hun toestemming. Volgens de staten ging het ook om materiaal waarbij kinderen betrokken waren.",
-      "body": [
-        "De staten verwijten het bedrijf dat de beveiliging tekortschoot en dat het misleidende uitspraken deed over de veiligheid van Grok. Ze eisen boetes en rechterlijke bevelen. xAI, de maker van Grok, valt inmiddels onder SpaceX. Het is niet de eerste zaak: eerder dit jaar stapten onder meer de stad Baltimore en slachtoffers in een groepsvordering naar de rechter, en in januari uitten 35 procureurs-generaal al hun zorgen bij xAI."
-      ],
-      "why": "Rechtszaken van staten kunnen AI-bedrijven dwingen hun beeldgeneratoren veel strenger af te schermen.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html"
-    },
-    {
-      "id": "anthropic-claude-ship",
-      "date": "2026-11-23",
-      "order": 88,
-      "cat": "wereld",
-      "tag": "Anthropic",
-      "title": "Anthropic lanceert Claude Ship om code te laten controleren en goedkeuren",
-      "summary": "Anthropic heeft Claude Ship gepresenteerd, een set AI-agents die codewijzigingen beoordelen, problemen oplossen en routinematige wijzigingen zelf goedkeuren. De dienst is als bèta beschikbaar voor Team- en Enterprise-klanten met code op GitHub.",
-      "body": [
-        "Naast het al beschikbare Code Review zijn er twee nieuwe onderdelen. PR Steward lost mislukte tests en conflicten tussen codeversies op en legt na elke aanpassing uit wat er veranderde en hoe dat terug te draaien is; zelf goedkeuren of samenvoegen kan deze agent niet. Claude Approvals keurt wijzigingen goed volgens regels die een team in gewone taal vastlegt, bijvoorbeeld automatisch voor documentatie en altijd met een mens erbij voor gevoelige code.",
-        "Anthropic raadt aan te beginnen in een stand waarin de agent alleen meekijkt, met één repository en een maandelijks budgetplafond. Ontwikkelaars starten het proces met een nieuwe /ship-opdracht in Claude Code. Organisaties die geen gegevens laten bewaren of onder strenge Amerikaanse zorgregels werken, kunnen de dienst nog niet gebruiken."
-      ],
-      "why": "Nu AI steeds meer code schrijft, verschuift het knelpunt naar controle en goedkeuring, en Anthropic laat ook die stap deels aan AI over.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
-    },
-    {
-      "id": "gouverneurs-federale-ai-regels",
-      "date": "2026-11-23",
-      "order": 85,
-      "cat": "wereld",
-      "tag": "VS-beleid",
-      "title": "Amerikaanse gouverneurs vragen Congres om landelijke regels voor de krachtigste AI",
-      "summary": "De National Governors Association heeft principes gepresenteerd waarin gouverneurs van beide partijen het Congres vragen landelijke regels op te stellen voor de meest geavanceerde AI-modellen. Daarbij horen onafhankelijke veiligheidsbeoordelingen en een meldplicht voor incidenten.",
-      "body": [
-        "Het initiatief komt van de gouverneurs Wes Moore, Mike Braun, Josh Stein en Spencer Cox. In hun voorstel gaat Washington over nationale veiligheid en de risico's van de krachtigste modellen, terwijl de staten zeggenschap houden over consumentenbescherming, kinderen, werknemers en discriminatie. Het Witte Huis pleitte in maart in een eigen kader nog voor voorrang van federale regels boven staatswetten. Het gaat om aanbevelingen: er ligt nog geen wetsvoorstel en er is geen indiener bekend."
-      ],
-      "why": "De gouverneurs mengen zich in de strijd over de vraag of Washington staatswetten over AI opzij mag zetten, en stellen een taakverdeling voor.",
-      "source": "National Governors Association",
-      "url": "https://nga.org/news/press-releases/governors-call-for-ai-action"
-    },
-    {
-      "id": "banken-ai-agents-wells-fargo",
-      "date": "2026-11-23",
-      "order": 82,
-      "cat": "wereld",
-      "tag": "Banken",
-      "title": "Amerikaanse banken zetten de rem op AI-agents van klanten",
-      "summary": "Grote Amerikaanse banken beperken de toegang van AI-agents die namens klanten inloggen en geld overmaken. Bij Wells Fargo gelden vanaf dinsdag nieuwe voorwaarden: wie een agent gebruikt, doet dat op eigen risico.",
-      "body": [
-        "Volgens de nieuwe toegangsovereenkomst van Wells Fargo gelden transacties die een agent uitvoert als goedgekeurd door de klant, en is de bank niet verplicht ze te controleren. JPMorgan Chase, Charles Schwab en Citigroup hebben agents die met de inloggegevens van klanten werken geblokkeerd of aan banden gelegd. Alleen-lezentoegang via open bankieren blijft wel toegestaan. Volgens American Banker wil Wells Fargo bovendien dat klanten kunnen aantonen dat ze een agent de toegang weer hebben afgenomen."
-      ],
-      "why": "Nu AI-agents steeds vaker zelf betalingen doen, schuiven banken het risico op fouten en fraude naar de klant.",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/"
-    },
-    {
-      "id": "gpt-6-2-sol-chatgpt-chat",
-      "date": "2026-11-23",
-      "order": 80,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "OpenAI zet GPT-6.2 Sol in het chatgedeelte van ChatGPT",
-      "summary": "OpenAI brengt een versie van GPT-6.2 Sol die is afgestemd op gewone gesprekken naar het chattabblad van ChatGPT. Betalende gebruikers van Plus, Pro, Business en Enterprise krijgen het model wereldwijd.",
-      "body": [
-        "Het model was vorige week al beschikbaar in de onderdelen Work en Codex. Volgens OpenAI herkent de chatversie beter kleine details in foto's, zoals symbolen op een parkeerbord, en volgt ze instructies bij zoekopdrachten nauwkeuriger, bijvoorbeeld bij het vergelijken van hotels of het volgen van prijsdalingen. Op 23 december verdwijnt het oudere GPT-5.6 Sol, en ook GPT-5.6 Terra stopt dan in Work en Codex. Een deel van de gebruikers reageert op sociale media teleurgesteld en vindt het oudere model beter."
-      ],
-      "why": "Het tempo waarin OpenAI modellen vervangt, dwingt gebruikers en bedrijven steeds opnieuw hun werkwijze aan te passen.",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/11/23/chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models/"
-    },
-    {
-      "id": "spacex-rekenkracht-anthropic-google",
-      "date": "2026-11-23",
-      "order": 78,
-      "cat": "wereld",
-      "tag": "SpaceX",
-      "title": "Anthropic en Google huren voor miljarden rekenkracht bij SpaceX",
-      "summary": "Anthropic betaalt SpaceX naar verluidt zo'n 3,1 miljard dollar per maand voor rekenkracht, en Google ongeveer 800 miljoen dollar. Dat meldt The New York Times; de AI-tak van SpaceX levert daardoor inmiddels meer dan de helft van de omzet van het bedrijf.",
-      "body": [
-        "De contracten kunnen tot 2029 lopen, maar beide partijen kunnen ze met een opzegtermijn van negentig dagen beëindigen. Het verhuren van rekenkracht levert SpaceX op dit moment meer op dan de eigen AI-producten, zoals chatbot Grok. Musk heeft medewerkers verteld dat het bedrijf achterloopt in AI en eist dat zuiniger met de chips wordt omgesprongen.",
-        "SpaceX wil 74 miljard dollar investeren in datacenters in Arizona en Texas, maar schrapt ook projecten: het team achter beeldgenerator Grok Imagine is opgeheven en het werk aan AI-gezelschapsapps is gestopt."
-      ],
-      "why": "Concurrenten zijn voor hun rekenkracht van elkaar afhankelijk, wat laat zien hoe schaars en duur AI-infrastructuur is.",
-      "source": "Baton Rouge Business Report",
-      "url": "https://www.businessreport.com/spacex-is-making-billions-powering-the-ai-rivals-its-trying-to-beat/"
-    },
-    {
-      "id": "zhipu-glm-5-4",
-      "date": "2026-11-23",
-      "order": 75,
-      "cat": "wereld",
-      "tag": "Zhipu",
-      "title": "Zhipu brengt GLM-5.4 uit met nieuwe lusarchitectuur",
-      "summary": "Het Chinese AI-bedrijf Zhipu, dat zich internationaal Z.ai noemt, heeft GLM-5.4 uitgebracht. Het model gebruikt een nieuwe opbouw, de Loop Transformer, die bepaalde berekeningen herhaalt om beter te kunnen redeneren.",
-      "body": [
-        "Volgens TechNode kan GLM-5.4 nu ook afbeeldingen verwerken en heeft het een contextvenster van een miljoen tokens. Abonnees van het Coding Plan krijgen ruimere gebruikslimieten. Het idee om delen van een netwerk meermaals te doorlopen staat in de belangstelling: ook Thinking Machines bracht onlangs met Inkling 2 Mini een open model uit dat zijn middelste lagen herhaalt."
-      ],
-      "why": "Chinese AI-labs blijven in hoog tempo nieuwe modellen uitbrengen die de concurrentie aangaan met Amerikaanse modellen.",
-      "source": "Z.ai",
-      "url": "https://z.ai/blog/glm-5.4"
-    },
-    {
-      "id": "deepmind-agents-quantumalgoritmes",
-      "date": "2026-11-23",
-      "order": 72,
-      "cat": "wereld",
-      "tag": "Google DeepMind",
-      "title": "AI-agents van Google DeepMind maken quantumalgoritmes sneller",
-      "summary": "Teams van Gemini 4-agents hebben bekende quantumalgoritmes verbeterd, waarbij elke vondst formeel werd gecontroleerd met de bewijsassistent Lean. Voor een berekening uit fusieonderzoek daalden de geschatte rekenkosten bijna twaalf keer.",
-      "body": [
-        "Elk probleem kreeg een eigen team van agents, dat ideeën pas na controle in een gedeeld notitieboek mocht zetten. Om de vier uur kwamen de teams samen op een virtuele conferentie om ideeën uit te wisselen. Bij het fusieprobleem daalde het aantal benodigde foutgecorrigeerde qubits van 5650 naar 4338; een berekening aan een enzym dat medicijnen afbreekt werd 2,5 keer goedkoper en een veelgebruikte rekenstap zelfs 290 keer sneller.",
-        "Google DeepMind en Google Quantum AI geven de Lean-bibliotheek en de gecontroleerde oplossingen vrij als open source. De onderzoekers waarschuwen dat volledige simulaties nog altijd meer vragen dan de eerste foutgecorrigeerde quantumcomputers waarschijnlijk kunnen leveren."
-      ],
-      "why": "Het laat zien hoe AI-agents met formele controle betrouwbaar wetenschappelijk werk kunnen doen, en het brengt nuttige quantumberekeningen dichterbij.",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-    },
-    {
-      "id": "nhs-ai-borstkanker-proef",
-      "date": "2026-11-23",
-      "order": 70,
-      "cat": "wereld",
-      "tag": "Zorg",
-      "title": "Britse NHS begint grote proef met AI bij borstkankeronderzoek",
-      "summary": "In Engeland is de werving begonnen voor een proef van de NHS waaraan bijna 700.000 vrouwen meedoen. De proef duurt drie jaar en moet uitwijzen of AI specialisten helpt borstkanker eerder te ontdekken.",
-      "body": [
-        "De onderzoekers willen ook weten of AI de tijd verkort die nodig is om mammogrammen te beoordelen. Dat is van belang omdat het bevolkingsonderzoek veel werk vraagt van een beperkt aantal specialisten."
-      ],
-      "why": "Als de proef slaagt, kan AI een vaste rol krijgen in het bevolkingsonderzoek naar borstkanker, ook buiten het Verenigd Koninkrijk.",
-      "source": "Semafor",
-      "url": "https://www.semafor.com/article/11/23/2026/uk-starts-major-ai-breast-cancer-trial"
-    },
-    {
-      "id": "openai-beurzen-onderzoekers",
-      "date": "2026-11-23",
-      "order": 68,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "OpenAI geeft 50.000 onderzoekers ChatGPT Plus",
-      "summary": "OpenAI is maandag begonnen met het uitdelen van 50.000 beurzen voor academische onderzoekers. Wie er op tijd bij is, krijgt ChatGPT Plus voor zichzelf en maximaal twee collega's.",
-      "body": [
-        "De beurzen gaan op volgorde van aanmelding en geven toegang tot Plus, niet tot het duurdere Pro. Aan een eerdere proef deden zo'n 20.000 onderzoekers in 33 landen mee. Uit een eigen studie van OpenAI onder ruim 1800 deelnemers zou blijken dat het werk zonder AI bijna twee keer zo lang had geduurd; die cijfers zijn niet onafhankelijk getoetst."
-      ],
-      "why": "Met de beurzen wil OpenAI ChatGPT een vaste plek geven in het dagelijkse werk van wetenschappers.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers/"
-    },
-    {
-      "id": "google-ai-modus-drive-wallet",
-      "date": "2026-11-23",
-      "order": 65,
-      "cat": "wereld",
-      "tag": "Google",
-      "title": "AI-modus in Google Zoeken kan nu Drive en Wallet raadplegen",
-      "summary": "Gebruikers van de AI-modus in Google Zoeken kunnen voortaan hun Google Drive en Google Wallet koppelen voor persoonlijkere antwoorden. Die koppeling is optioneel.",
-      "body": [
-        "Google krijgt alleen leestoegang tot Wallet. Daarnaast kan de context van een gesprek worden meegenomen tussen Gemini en de AI-modus in Zoeken, zodat de twee diensten dichter bij elkaar komen te liggen."
-      ],
-      "why": "Hoe meer persoonlijke gegevens de zoekmachine mag gebruiken, hoe nuttiger de antwoorden kunnen worden, maar ook hoe groter de privacyvraag.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/"
-    },
-    {
-      "id": "swe-cowork-codeeragents",
-      "date": "2026-11-23",
-      "order": 60,
-      "cat": "wereld",
-      "tag": "Onderzoek",
-      "title": "Codeeragents maken in nagebootst bedrijf zelden een opdracht af",
-      "summary": "Een nieuwe test, SWE-CoWork, laat zien dat AI-codeeragents in een realistische werkomgeving maar zelden een opdracht volledig afronden. De twee beste modellen, Claude Opus 5.5 en GPT-6 Astra, haalden ongeveer 63 procent van de tests, maar maakten minder dan 8 procent van de opdrachten helemaal af.",
-      "body": [
-        "De onderzoekers zetten elf codeermodellen in een gesimuleerd bedrijf met 26 collega's, 101 codebases en elf programmeertalen. Kregen twee modellen vooraf de volledige eisen mee, dan steeg hun score met ongeveer 16 punten, maar maakten ze niet vaker een opdracht helemaal af. In 31 procent van de gevallen meldde een agent werk als klaar terwijl het nog door de tests zakte."
-      ],
-      "why": "Losse programmeertests geven een te rooskleurig beeld van hoe zelfstandig AI-agents in de praktijk kunnen werken.",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.20218"
-    },
-    {
-      "id": "simplexity-robotics-ant",
-      "date": "2026-11-23",
-      "order": 58,
-      "cat": "wereld",
-      "tag": "Robotica",
-      "title": "Ant Group leidt investering in Chinese robotmaker Simplexity",
-      "summary": "Het Chinese robotbedrijf Simplexity Robotics heeft 100 miljoen dollar opgehaald, bij een waardering van 1,6 miljard dollar. Ant Group leidde de ronde, Alibaba en Tencent deden mee.",
-      "body": [
-        "Simplexity werkt aan zogeheten fysieke AI: systemen die in de echte wereld handelen, zoals robots. Volgens Bloomberg wil Ant met de investering een plek veroveren in de Chinese race om mensachtige robots. Het gaat om een ronde vóór de Series A, dus het bedrijf staat nog aan het begin."
-      ],
-      "why": "De grootste Chinese techbedrijven trekken samen op in de race om mensachtige robots.",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-22/ant-group-bets-on-simplexity-to-thrive-in-china-s-humanoid-race"
     },
     {
       "id": "aireport-2026-11-20",
