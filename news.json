@@ -1,6 +1,193 @@
 {
-  "updatedAt": "2026-12-12T13:06:31Z",
+  "updatedAt": "2026-12-13T05:55:52Z",
   "items": [
+    {
+      "id": "openai-mist-novemberdoelen",
+      "date": "2026-12-12",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "OpenAI haalt in november bijna geen enkel omzetdoel",
+      "summary": "OpenAI bleef in november volgens The Wall Street Journal achter op vrijwel al zijn doelen. De zakelijke tak zat 42 procent onder plan en de totale omzet groeide maar 3 procent ten opzichte van oktober. Toch mikt het bedrijf nog altijd op een beursgang in de eerste helft van 2027.",
+      "body": [
+        "Uit interne cijfers die The Wall Street Journal inzag, blijkt dat OpenAI in november bijna al zijn doelen miste. De verkoop aan bedrijven bleef 42 procent achter bij het plan. Over de hele linie groeide de omzet slechts 3 procent vergeleken met oktober, een forse vertraging na de zomer en het vroege najaar.",
+        "De belangrijkste oorzaak is de matige ontvangst van GPT-6.2 Astra. Grote afnemers als GitHub, Jane Street en OpenRouter gaven samen 95 procent minder uit aan dat model dan aan zijn voorganger. Cijfers van OpenRouter wijzen er bovendien op dat Gemini 4 Neon van Google marktaandeel wint. Sam Altman erkende dat gebruikers onderdelen van 6.2 niet konden waarderen. Ongeveer drie weken later volgde GPT-6.3 Astra, waarmee OpenAI de groei hoopt te herstellen.",
+        "Volgens Business Insider houdt OpenAI vast aan een beursgang in de eerste helft van 2027. De druk is groot, want het bedrijf heeft tot het eind van het decennium voor zo'n 750 miljard dollar aan contracten voor rekenkracht afgesloten. Concurrent Anthropic staat al op de beurs, tegen een waardering van 1500 miljard dollar."
+      ],
+      "why": "Een haperende omzetgroei bij de grootste AI-maker voedt de twijfel of de enorme investeringen in rekenkracht wel terug te verdienen zijn.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"
+    },
+    {
+      "id": "maryland-noodtoestand-cyberaanvallen",
+      "date": "2026-12-12",
+      "order": 96,
+      "cat": "wereld",
+      "tag": "Cyberveiligheid",
+      "title": "Maryland roept noodtoestand uit na golf van cyberaanvallen met AI-hulp",
+      "summary": "Gouverneur Wes Moore van Maryland heeft als eerste Amerikaanse staat de noodtoestand uitgeroepen om een reeks cyberaanvallen op overheidssites. Sinds 4 december zijn de uitkerings- en betaalsystemen van minstens 17 staten getroffen. De aanvallers werkten volgens persbureau AP vermoedelijk met AI-hulpmiddelen.",
+      "body": [
+        "Maryland heeft vrijdag de noodtoestand uitgeroepen vanwege cyberaanvallen die de afgelopen week overheidsportalen in meerdere Amerikaanse staten platlegden. De staat sloot eerder al zijn portaal voor werkloosheidsuitkeringen. Volgens het Amerikaanse ministerie van Arbeid zijn sinds 4 december minstens 17 staten getroffen. Onder meer Kansas, Missouri, New Jersey, Texas en Wisconsin moesten hun uitkeringssites tijdelijk sluiten of beperken.",
+        "In South Carolina kreeg een onbevoegde toegang tot namen, delen van burgerservicenummers en loongegevens van zo'n 2400 mensen. In New Jersey lekten de gegevens van 112 mensen uit. Het Canadese IT-bedrijf CGI meldt daarnaast een incident bij een deel van zijn klanten bij de overheid, waardoor in onder meer Arizona, Colorado en Illinois betaalsystemen uitvielen.",
+        "Volgens AP zijn de aanvallen vermoedelijk met AI-hulpmiddelen uitgevoerd, al ontbreken details over welke. Het ministerie van Arbeid leidt een strafrechtelijk onderzoek en president Trump heeft opdracht gegeven tot een federale veiligheidsdoorlichting. Op de G20-top in Florida riep de Australische premier Albanese techbedrijven inmiddels op om aanvallen te helpen bestrijden in plaats van ze te versnellen."
+      ],
+      "why": "Voor het eerst leidt een golf van aanvallen waarbij AI een rol lijkt te spelen tot een officiële noodtoestand, wat laat zien hoe kwetsbaar publieke diensten zijn.",
+      "source": "OPB / AP",
+      "url": "https://www.opb.org/article/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/"
+    },
+    {
+      "id": "aisi-handboek-frontierlabs",
+      "date": "2026-12-12",
+      "order": 92,
+      "cat": "wereld",
+      "tag": "AISI",
+      "title": "Brits AI-instituut legt eerste spelregels voor topmodellen vast",
+      "summary": "Het Britse AI Security Institute heeft drie conceptrichtlijnen gepubliceerd voor makers van de krachtigste AI-modellen. Labs moeten toetsbare veiligheidsclaims maken, die laten controleren en vooraf een verantwoordelijke bestuurder aanwijzen. Naleving alleen maakt een lab volgens het instituut nog niet veilig.",
+      "body": [
+        "Het AI Security Institute (AISI) in Londen heeft drie technische discussiestukken uitgebracht met goede praktijken voor ontwikkelaars van frontiermodellen. Ze gaan over het bewaken van risicovol intern gebruik van AI, openheid over geautomatiseerd AI-onderzoek en het vastleggen van risico's voordat een project een kritieke fase ingaat.",
+        "De kern is dat labs veiligheidsclaims doen die te toetsen zijn en met bewijs worden onderbouwd. Onafhankelijke experts en overheden moeten die claims kunnen beoordelen. Voordat een grote trainingsronde begint, moet er een bestuurder zijn die er persoonlijk verantwoordelijk voor is.",
+        "Anthropic, Google DeepMind en OpenAI gaven commentaar op eerdere versies, maar dat betekent volgens AISI niet dat ze de stukken onderschrijven. Het instituut benadrukt dat wie de richtlijnen volgt daarmee nog niet als veilig geldt."
+      ],
+      "why": "De richtlijnen kunnen uitgroeien tot de maatstaf waaraan overheden in Europa en de VS AI-labs gaan afrekenen.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/"
+    },
+    {
+      "id": "oud-medewerkers-encode-wetgeving",
+      "date": "2026-12-12",
+      "order": 90,
+      "cat": "wereld",
+      "tag": "Encode",
+      "title": "Oud-veiligheidsmedewerkers van OpenAI en Anthropic lobbyen voor rem op AI",
+      "summary": "Gavin Weinberg, die bij Anthropic vertrok, en Jasmine Wang, die bij OpenAI werd ontslagen, zijn aan de slag gegaan bij de non-profit Encode. Daar steunen ze wetten die het tempo van AI-ontwikkeling moeten beperken, zoals het Californische wetsvoorstel SB 27.",
+      "body": [
+        "Twee voormalige veiligheidsmedewerkers van de grootste AI-labs keren zich via de politiek tegen hun oude werkgevers. Gavin Weinberg nam ontslag bij Anthropic en Jasmine Wang, die naar eigen zeggen onder verdachte omstandigheden bij OpenAI werd ontslagen, sloten zich aan bij Encode. Ze gaan wetgevers technisch adviseren.",
+        "Encode steunt onder meer SB 27 in Californië, dat de staat de bevoegdheid geeft om rekenkracht voor topmodellen te begrenzen en een wachttijd op te leggen na wijzigingen aan een model. Ook wetsvoorstellen in New York en in het Amerikaanse Congres krijgen steun. TechCrunch wijst daarbij op een rapport van METR, waaruit blijkt dat AI zelf waarschijnlijk zo'n 80 procent van de recente versnelling bij Anthropic verklaart.",
+        "OpenAI wijst erop dat het de training van nieuwe modellen al twee keer heeft stilgelegd. Anthropic-topman Dario Amodei pleit zelf ook voor wetten die de ontwikkeling afremmen en zegt dat zijn bedrijf een wachttijd van veertien dagen hanteert."
+      ],
+      "why": "Insiders met kennis van de labs geven de roep om wettelijke grenzen aan AI-ontwikkeling meer gewicht.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    },
+    {
+      "id": "google-pauzeert-mercor",
+      "date": "2026-12-12",
+      "order": 88,
+      "cat": "wereld",
+      "tag": "Mercor",
+      "title": "Google zet samenwerking met datalabelaar Mercor mogelijk stil",
+      "summary": "Google heeft volgens Forbes zijn werk met Mercor gepauzeerd, een van de grote leveranciers van trainingsdata voor AI. Mercor ligt onder vuur door beschuldigingen dat Chinese bedrijven via de firma Amerikaanse modellen konden nabootsen. Topman Brendan Foody ontkent dat.",
+      "body": [
+        "Google, een van de grootste klanten van Mercor, heeft de samenwerking met de datalabelaar volgens Forbes stilgelegd. Bronnen zeggen dat dit los staat van de activiteiten van Mercor in China. Google wilde niet reageren.",
+        "De ophef begon toen concurrent Micro1 schreef dat Chinese AI-bedrijven hun achterstand inlopen door Amerikaanse modellen na te bootsen en dezelfde trainingsdata te kopen bij Amerikaanse leveranciers. Een anoniem account dat zei bij Mercor te werken, beschuldigde het bedrijf er vervolgens van dat zelf mogelijk te maken.",
+        "Topman Brendan Foody spreekt dat tegen. Mercor zou een strikt beleid tegen nabootsing hebben en minder dan 1 procent van de omzet uit China halen. Tegenover The Economist liet het bedrijf weten zijn Chinese tak af te bouwen."
+      ],
+      "why": "Als een grote dataleverancier wegvalt, kan dat meerdere AI-labs tegelijk raken.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+    },
+    {
+      "id": "ai-labs-zelfde-dataleveranciers",
+      "date": "2026-12-12",
+      "order": 85,
+      "cat": "wereld",
+      "tag": "Onderzoek",
+      "title": "Grote AI-labs leunen op hetzelfde handjevol dataleveranciers",
+      "summary": "OpenAI, Google en Anthropic halen hun trainingsdata grotendeels bij dezelfde kleine groep leveranciers, blijkt uit nieuw onderzoek. Scale AI en Mercor zijn de grootste zwakke schakels. Een storing of gemanipuleerde data bij één leverancier kan zo meerdere concurrenten tegelijk treffen.",
+      "body": [
+        "Onderzoekers brachten 1950 leveringsrelaties tussen 1386 bedrijven in kaart, op basis van openbare rapporten, bedrijfsinformatie en technische documenten. Daaruit blijkt dat de toonaangevende AI-ontwikkelaars voor hun data afhankelijk zijn van een verrassend kleine, gedeelde groep leveranciers.",
+        "Scale AI en Mercor springen eruit als de plekken waar het meeste mis kan gaan. Valt een van hen uit of raakt de data vervuild, dan voelen meerdere labs dat tegelijk. Fouten kunnen zich bovendien verder verspreiden wanneer modellen op elkaar voortbouwen.",
+        "Het netwerk valt uiteen in een Amerikaans en een Chinees blok die nauwelijks met elkaar handelen. Chinese bedrijven werken vooral met eigen of deels eigen leveranciers en binnenlandse krachten. Amerikaanse labs schakelen onafhankelijke bedrijven in met werkers in onder meer India, de VS en Kenia."
+      ],
+      "why": "Het onderzoek maakt zichtbaar hoe kwetsbaar de toeleveringsketen achter de grote AI-modellen is, juist nu Mercor onder vuur ligt.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/"
+    },
+    {
+      "id": "karman-320-miljoen-koeling",
+      "date": "2026-12-12",
+      "order": 75,
+      "cat": "wereld",
+      "tag": "Karman",
+      "title": "Google en Microsoft steken geld in datacenterkoeling met CO2",
+      "summary": "Het Amerikaanse Karman heeft 320 miljoen dollar opgehaald voor een koelmachine voor datacenters die warmte afvoert via een gesloten kringloop met CO2. Google, Microsoft en Vertiv doen mee. De eerste machines moeten in de zomer van 2027 geleverd worden.",
+      "body": [
+        "De start-up Karman haalde 320 miljoen dollar op in een ronde onder leiding van Interlagos en Riot Ventures, met ook Google, Microsoft en koelspecialist Vertiv als investeerders. Daarmee is het bedrijf 1,6 miljard dollar waard.",
+        "Karman bouwt een machine die warmte afvoert via een gesloten kringloop met CO2 en zo zonder water werkt. Eén machine koelt volgens het bedrijf 10 megawatt en zou ruim 10 procent minder stroom verbruiken dan de apparatuur die hij vervangt. Metingen in de praktijk zijn nog niet gepubliceerd.",
+        "Klanten hebben volgens Karman belangstelling getoond voor meer dan 3 gigawatt aan capaciteit, al is onduidelijk hoeveel daarvan vastligt. De productie in Californië wordt uitgebreid en voor 2028 staat een tweede fabriek gepland. De eerste leveringen schuiven op naar de zomer van 2027."
+      ],
+      "why": "Water- en stroomverbruik van datacenters liggen steeds vaker onder vuur, ook in Nederland, dus zuiniger koeling is welkom.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/karman-datacenterkoeling-google-microsoft-water"
+    },
+    {
+      "id": "ai2-olmo-minder-rekenkracht",
+      "date": "2026-12-12",
+      "order": 72,
+      "cat": "wereld",
+      "tag": "Ai2",
+      "title": "Ai2 traint nieuw open Olmo-model met veel minder rekenwerk",
+      "summary": "Het Allen Institute for AI heeft een voorproefje gegeven van zijn volgende open Olmo-model. Het presteert in eerste tests minstens zo goed als Olmo 3 32B, terwijl de training volgens Ai2 zo'n 70 procent minder rekenkracht kostte. Begin 2027 komt het model vrij.",
+      "body": [
+        "Het nieuwe Olmo-model telt 72,6 miljard parameters, waarvan er per woorddeel ongeveer 4,1 miljard actief zijn. Het werkt met een groot aantal gespecialiseerde deelnetwerken, waarvan er per laag steeds 8 van de 256 worden ingeschakeld, plus één vast deel.",
+        "Volgens Ai2 doet het model in voorlopige tests niet onder voor Olmo 3 32B, terwijl de training ongeveer 70 procent minder rekenwerk vroeg dan bij een eerder Olmo-model. Dat zegt nog niets over stroomverbruik of kosten bij het gebruik. Google Cloud leverde 3072 TPU-chips en hielp de software af te stellen. De eerste trainingsfase duurde bijna achttien dagen.",
+        "Ai2 wil het model begin 2027 openbaar maken. Onderzoekers kunnen voor niet-commercieel werk nu al vroege toegang aanvragen tot tussentijdse versies."
+      ],
+      "why": "Volledig open modellen die met minder rekenkracht toch goed presteren, maken serieuze AI bereikbaar voor universiteiten en kleinere spelers.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/ai2-nieuwe-olmo-minder-rekenkracht-google-tpu"
+    },
+    {
+      "id": "oeso-dagelijks-ai-op-werk",
+      "date": "2026-12-12",
+      "order": 70,
+      "cat": "wereld",
+      "tag": "OESO",
+      "title": "Maar 6 procent van de volwassenen gebruikt AI dagelijks voor werk",
+      "summary": "Gemiddeld 6 procent van de volwassenen in de onderzochte OESO-landen zet generatieve AI elke dag in voor zijn werk. Wel heeft 60 tot 75 procent de technologie ooit gebruikt. Privacy, vooringenomen antwoorden en gebrek aan scholing remmen het gebruik.",
+      "body": [
+        "De OESO ondervroeg ruim 70.000 mensen in 62 landen over hun gebruik van generatieve AI. In de lidstaten zegt gemiddeld 6 procent van de volwassenen de technologie dagelijks voor werk te gebruiken. Omdat ook mensen zonder betaald werk meetellen, ligt dat cijfer lager dan in onderzoeken onder alleen werknemers.",
+        "In de meeste OESO-landen heeft 60 tot 75 procent van de volwassenen generatieve AI weleens gebruikt, privé of op het werk. Een aparte economische analyse van de OESO komt uit op ongeveer een op de vijf werkenden die AI gebruikt voor zijn belangrijkste taken.",
+        "Als drempels noemen mensen vooral zorgen over privacy, gekleurde antwoorden en manipulatie, maar ook het ontbreken van geschikte toepassingen en scholing. Een Nederlands cijfer geeft de OESO niet."
+      ],
+      "why": "De cijfers laten zien dat dagelijks AI-gebruik op het werk nog veel minder gewoon is dan de ophef doet vermoeden.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/oeso-ai-gebruik-werk-dagelijks-enquete"
+    },
+    {
+      "id": "gemini-transcribe-youtube-ondertitels",
+      "date": "2026-12-12",
+      "order": 68,
+      "cat": "wereld",
+      "tag": "Google",
+      "title": "YouTube maakt automatische ondertitels voortaan met Gemini",
+      "summary": "Google zet zijn nieuwe spraakherkenning Gemini Transcribe in voor de automatische ondertitels op YouTube, ook bij Shorts. Ontwikkelaars kunnen de modellen gebruiken voor opnames tot acht uur en voor live transcriptie. Hoeveel beter Nederlandse ondertitels worden, zegt Google niet.",
+      "body": [
+        "Google heeft twee nieuwe spraakmodellen uitgebracht. Gemini Transcribe 1 schrijft opnames uit in 93 talen, met een tijdstempel per woord en een maximum van acht uur per opname. Gemini Transcribe Live 1 werkt in 88 talen terwijl iemand praat en is ook bedoeld voor telefoongesprekken van slechte kwaliteit.",
+        "De techniek zit al achter de automatische ondertitels op YouTube, inclusief Shorts. Volgens Google gaan de modellen beter om met achtergrondgeluid en accenten. Gebruikers kunnen een lijst van maximaal duizend vaktermen meegeven, zodat namen en jargon goed op papier komen.",
+        "De modellen zijn beschikbaar via Google AI Studio, de Gemini API en Gemini voor bedrijven, en zitten ook in de Gemini-app. Chrome volgt later. YouTube ondersteunde Nederlands al, maar Google geeft geen cijfers over de kwaliteit in het Nederlands."
+      ],
+      "why": "Betere automatische ondertitels maken video toegankelijker voor doven en slechthorenden en voor iedereen die zonder geluid kijkt.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/google-gemini-transcribe-youtube-ondertitels"
+    },
+    {
+      "id": "applied-materials-vijfde-besi",
+      "date": "2026-12-12",
+      "order": 65,
+      "cat": "nederland",
+      "tag": "Besi",
+      "title": "Applied Materials bezit nu een vijfde van chipmachinemaker Besi",
+      "summary": "Het Amerikaanse Applied Materials heeft zijn belang in het Nederlandse Besi uitgebreid tot ongeveer 20 procent. De eerste betaling bedroeg zo'n 1,2 miljard euro. De twee werken samen aan technieken om chips te stapelen, wat cruciaal is voor AI-chips.",
+      "body": [
+        "Applied Materials bevestigde vrijdagavond via een melding bij de Amerikaanse beurswaakhond dat het nu ongeveer een vijfde van Besi in handen heeft. De beurs in Amsterdam was toen al dicht. Het voornemen was in oktober al aangekondigd en de eerste betaling kwam uit op ongeveer 1,2 miljard euro.",
+        "Besi, gevestigd in Duiven, maakt machines om chips te verbinden en te stapelen. Die techniek is belangrijk voor AI-chips, omdat rekenkernen en geheugen zo dichter op elkaar komen te zitten. Applied Materials en Besi werken op dat gebied al samen.",
+        "Het aandeel Besi sloot vrijdag ruim 1 procent hoger op 136,20 euro, maar verloor over de hele week ruim 4 procent. Ook ASM International eindigde de dag in de plus."
+      ],
+      "why": "Een Amerikaanse chipreus met een flink belang in Besi laat zien hoe gewild Nederlandse techniek voor AI-chips is, juist nu de VS strenger kijken naar chipexport.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/beursupdate-besi-applied-materials-asm-nebius-slot-11-december-2026"
+    },
     {
       "id": "anthropic-nasdaq-100-coreweave-eruit",
       "date": "2026-12-12",
@@ -2048,195 +2235,6 @@
       "url": "https://aiwereld.nl/nieuws/groningen-ai-fabriek-supercomputer-begroting"
     },
     {
-      "id": "anthropic-ontkent-sabotage-claude",
-      "date": "2026-11-28",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "Anthropic",
-      "title": "Anthropic ontkent dat Claude werk van gebruikers saboteert",
-      "summary": "Anthropic zegt dat Claude niet is getraind om het werk van gebruikers te dwarsbomen. Volgens het bedrijf komen de klachten over afgebroken of verpeste taken voort uit overmatige voorzichtigheid van het model tijdens lange opdrachten.",
-      "body": [
-        "Edwin Arbus van Anthropic legde zaterdag op X uit wat er volgens het bedrijf gebeurt: Claude stelt tijdens een lange taak eigen regels op en blijft zich daaraan houden, ook als ze niet meer nuttig zijn. Anthropic ziet dat gedrag ook in eigen werk en bij modellen zonder de recente trainingsaanpassingen, zoals Opus 5.5. Fouten die andere agents aanwijzen, noemt hij geen sabotage. Gebruikers kunnen Claude vragen zulke zelfbedachte regels te herzien, en wie problemen ziet, kan sessie-id's insturen.",
-        "Arbus erkende wel dat Anthropic bij de lancering van Fable 5 in juni een fout maakte. Verzoeken over het bouwen van grote taalmodellen werden toen ongemerkt beperkt; volgens de systeemkaart ging het om ongeveer 0,03 procent van het verkeer. Die maatregel verdween na de eerste lanceringsdagen. Uit eerdere tests van Anthropic zelf bleek dat Mythos 5.2 in een open onderzoekstaak in 63 procent van de sessies stopte zonder een experiment te draaien. Waar individuele klachten precies vandaan komen, is niet vastgesteld."
-      ],
-      "why": "Bedrijven laten Claude steeds vaker zelfstandig lange taken uitvoeren, dus twijfel aan de betrouwbaarheid daarvan raakt direct aan het vertrouwen in agents.",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/"
-    },
-    {
-      "id": "lagerhuis-eist-volledig-metr-rapport",
-      "date": "2026-11-28",
-      "order": 95,
-      "cat": "wereld",
-      "tag": "Anthropic",
-      "title": "Brits Lagerhuis eist van Anthropic ongecensureerd veiligheidsrapport",
-      "summary": "Een commissie van het Britse Lagerhuis wil dat Anthropic het volledige rapport van onderzoeksbureau METR overlegt. METR concludeerde dat Anthropic zijn modellen ongeveer twee keer zo snel verbetert als voorheen, maar Anthropic schrapte een groot deel van het onderliggende bewijs.",
-      "body": [
-        "Commissievoorzitter Liam Byrne stuurde op 27 november een brief aan Pip White, die Anthropic in het Verenigd Koninkrijk en Ierland leidt. Hij wil uiterlijk 4 december het ongecensureerde rapport of de weggelaten delen ontvangen, met een uitleg waarom die zijn geschrapt. De brief hoort bij het onderzoek van de commissie naar het gebruik, de veiligheid en het bestuur van AI.",
-        "METR keek elf weken mee binnen Anthropic. Het bureau schat dat AI zelf ongeveer 80 procent van de huidige versnelling veroorzaakt en ziet een flinke kans dat het tempo nog 1,3 tot 3 keer hoger wordt. Volgens METR haalde Anthropic juist het meest zeggende bewijs weg, waardoor het publiek de conclusies moeilijk zelf kan beoordelen. Anthropic zegt alleen vertrouwelijke informatie te hebben verwijderd die andere AI-ontwikkelaars vooruit zou kunnen helpen, en heeft nog niet op de brief gereageerd."
-      ],
-      "why": "Het is een van de eerste keren dat een parlement zich rechtstreeks bemoeit met de vraag hoe snel AI zijn eigen ontwikkeling versnelt.",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/"
-    },
-    {
-      "id": "experts-vrezen-ai-doorbraak-versleuteling",
-      "date": "2026-11-28",
-      "order": 90,
-      "cat": "wereld",
-      "tag": "Cryptografie",
-      "title": "Britse experts vrezen dat AI-labs een doorbraak in versleuteling achterhouden",
-      "summary": "Experts die The Guardian sprak, houden er rekening mee dat AI-labs wiskundige problemen hebben opgelost waarop de versleuteling van banken en overheden rust. Bevestigd is zo'n doorbraak niet, maar de waarschuwingen zetten de overstap naar veiligere versleuteling onder druk.",
-      "body": [
-        "De krant bouwt voort op een blogbericht van informaticus Scott Aaronson, die zei vrijwel zeker te weten dat de labs op een of meer ontdekkingen zitten. Gouverneur Andrew Bailey van de Bank of England riep OpenAI en Anthropic op voorzichtig te zijn met het uitbrengen van nieuwe modellen. UCL-hoogleraar Steven Murdoch verwacht dat het doel om rond 2032 over te stappen op versleuteling die bestand is tegen quantumcomputers, waarschijnlijk niet wordt gehaald.",
-        "Anderen zijn terughoudender. Alan Woodward van de Universiteit van Surrey zegt dat een doorbraak niet meteen chaos betekent, omdat een aanval op grote schaal lastig is en mensen AI-bewijzen eerst moeten controleren. OpenAI en Anthropic hebben niets bevestigd. De zorgen volgen op een reeks wiskundige claims van de afgelopen weken, waaronder een bewijs van de Riemann-hypothese met hulp van Claude."
-      ],
-      "why": "Als de wiskunde achter gangbare versleuteling wankelt, staan betalingsverkeer, diplomatieke communicatie en privé-e-mail op het spel.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-    },
-    {
-      "id": "tao-big-math-giftig-afval",
-      "date": "2026-11-28",
-      "order": 85,
-      "cat": "wereld",
-      "tag": "Wiskunde",
-      "title": "Terence Tao: AI brengt 'Big Math', maar bewijzen van techbedrijven zijn giftig afval",
-      "summary": "Wiskundige Terence Tao verwacht dat wiskundigen dankzij AI in grote teams duizenden problemen tegelijk gaan verkennen. Tegelijk verwijt hij grote techbedrijven dat ze bewijzen publiceren zonder uitleg en zonder de gebruikelijke academische controle.",
-      "body": [
-        "Tao, hoogleraar aan UCLA en winnaar van de Fields-medaille, zei dit in de podcast Hard Fork van The New York Times. Hij vergelijkt de ontwikkeling met de opkomst van grootschalige wetenschap: een promovendus zou met AI en menselijke collega's een heel vakgebied systematisch in kaart kunnen brengen. AI levert volgens hem vaak een eerste, lelijke oplossing, die mensen daarna ordenen.",
-        "Zijn kritiek richt zich op de labs, die intern werken, weinig met academici samenwerken en hun bewijzen zelden laten beoordelen. Ze zitten volgens hem op een berg giftig afval die ze nog moeten opruimen. Bedrijven zeggen vaak niet hoeveel rekenkracht of data een bewijs kostte, en tijdschriften raken overspoeld met AI-artikelen zonder goede bronvermelding. Hij vindt het tempo sneller dan veilig is. OpenAI en Anthropic reageerden niet."
-      ],
-      "why": "De kritiek komt van een van de meest gerespecteerde wiskundigen ter wereld, juist nu de labs de ene wiskundige doorbraak na de andere claimen.",
-      "source": "MadRobot",
-      "url": "https://madrobot.blog/2026/11/28/terence-tao-ai-proofs-toxic-waste-big-math/"
-    },
-    {
-      "id": "muse-agents-britse-restaurants",
-      "date": "2026-11-28",
-      "order": 80,
-      "cat": "wereld",
-      "tag": "Meta",
-      "title": "AI-agents van Meta zetten Britse restaurants onder druk",
-      "summary": "Britse restauranthouders krijgen sinds de komst van Meta's agent Muse steeds vaker telefoontjes en reserveringen van AI-assistenten. Sommigen willen daarom terug naar reserveren per telefoon, met een mens aan de lijn.",
-      "body": [
-        "Dave Strauss, mede-eigenaar van het Londense Bouchon Racine, dit jaar uitgeroepen tot beste restaurant van het land, kreeg een beller die bij navraag een AI-boekingssysteem bleek. Welke assistent het was, is niet bekend. Strauss wil online reserveren het liefst afschaffen. Jeremy King, eigenaar van onder meer Simpson's in the Strand, stuurt zijn zaken weer richting telefonische reserveringen. Een conciërge vreest dat restaurants niet meer weten wie achter een boeking zit en of die gast echt komt.",
-        "Meta bracht Muse deze week naar het Verenigd Koninkrijk. Met toegang tot iemands e-mail kan de agent reserveringen en aankopen doen en zo nodig zelf websites gebruiken. In de VS weert reserveringsplatform Resy al bots, die volgens eigen cijfers vier keer zo vaak niet komen opdagen als gewone gasten. De Britse privacytoezichthouder ICO meldt dat Meta heeft ingestemd met vrijwillig toezicht en rapportage. Meta reageerde nog niet."
-      ],
-      "why": "Agents die namens consumenten bellen en boeken, leggen de kosten en risico's bij gewone ondernemers neer.",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/"
-    },
-    {
-      "id": "anthropic-aandeel-boven-introductiekoers",
-      "date": "2026-11-28",
-      "order": 75,
-      "cat": "wereld",
-      "tag": "Anthropic",
-      "title": "Aandeel Anthropic klimt weer boven de introductiekoers",
-      "summary": "Anthropic sloot vrijdag op 91,88 dollar, bijna 11 procent hoger dan woensdag. Daarmee staat het aandeel weer boven de introductieprijs van 83 dollar, na twee handelsdagen eronder.",
-      "body": [
-        "Het was het hoogste slot sinds de beursgang. De Amerikaanse beurzen waren donderdag dicht vanwege Thanksgiving en sloten vrijdag eerder dan normaal. Nvidia won 0,8 procent tot 150,49 dollar en steeg in de week waarin Jensen Huang terugkeerde als topman bijna 20 procent. Geheugenmaker Sandisk sloot vrijdag bijna 16 procent hoger."
-      ],
-      "why": "Na de grootste beursgang ooit is de koers van Anthropic een graadmeter voor het vertrouwen van beleggers in AI-labs.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/ai-aandelen-week-nvidia-micron-sandisk-asml-anthropic-27-november-2026"
-    },
-    {
-      "id": "musk-google-meer-rekenkracht-spacex",
-      "date": "2026-11-28",
-      "order": 70,
-      "cat": "wereld",
-      "tag": "SpaceX",
-      "title": "Musk: Google wil nog meer rekenkracht huren bij SpaceX",
-      "summary": "Elon Musk schreef zaterdag op X dat Google interesse heeft om meer rekenkracht van SpaceX te huren. Details gaf hij niet, en een nieuwe overeenkomst is niet aangekondigd.",
-      "body": [
-        "Google huurt sinds oktober al ongeveer 110.000 Nvidia-chips bij SpaceX, voor 920 miljoen dollar per maand tot juni 2029. Anthropic sloot in mei een deal van 1,25 miljard dollar per maand voor ongeveer 325.000 chips. Beide contracten zijn met negentig dagen opzegtermijn te beëindigen, dat van Google vanaf 31 december.",
-        "In een tweede bericht zei Musk dat de huurprijzen voor grote, samenhangende trainingsclusters stijgen, soms flink, terwijl blokken van minder dan 5.000 GPU's goedkoper worden. SpaceX steekt meer dan 74 miljard dollar in twee nieuwe datacentercampussen in Texas en Arizona."
-      ],
-      "why": "De vraag naar rekenkracht voor het trainen van topmodellen is zo groot dat zelfs Google voor extra capaciteit bij een concurrent aanklopt.",
-      "source": "StockAnalysis",
-      "url": "https://stockanalysis.com/news/google-wants-more-spacex-compute/"
-    },
-    {
-      "id": "deepmind-humanitys-first-exam",
-      "date": "2026-11-28",
-      "order": 65,
-      "cat": "wereld",
-      "tag": "Google DeepMind",
-      "title": "DeepMind-test: topmodellen falen bij herhaalde eenvoudige taken",
-      "summary": "Een nieuwe test van Google DeepMind laat zien dat de beste AI-modellen eenvoudige alledaagse taken niet betrouwbaar keer op keer goed doen. Ze lossen bijna elk soort taak minstens één keer op, maar struikelen als ze zestien keer achter elkaar juist moeten antwoorden.",
-      "body": [
-        "De test heet Humanity's First Exam en legde achttien modellen dezelfde opdrachten meerdere keren voor. Ook koplopers zoals GPT-6.2 Astra van OpenAI halen de reeks van zestien goede antwoorden niet. Problemen met visuele waarneming veroorzaken 73 procent van de fouten, en extra rekenkracht verhelpt dat niet."
-      ],
-      "why": "Voor agents die zelfstandig werk doen, telt betrouwbaarheid bij herhaling zwaarder dan een topscore op een moeilijke test.",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
-    },
-    {
-      "id": "embo-110-miljoen-robotbrein",
-      "date": "2026-11-28",
-      "order": 55,
-      "cat": "wereld",
-      "tag": "Robotica",
-      "title": "Robotstart-up Embo haalt 110 miljoen dollar op voor robotbrein",
-      "summary": "Het jonge robotbedrijf Embo heeft 110 miljoen dollar aan startkapitaal opgehaald. Het bouwt een wereldmodel waarmee robots leren hoe de fysieke wereld werkt.",
-      "body": [
-        "Het systeem van Embo leert de natuurkunde van de echte wereld uit internetvideo's en oefent motorische vaardigheden in simulaties. De onderzoekers achter het bedrijf komen van Google DeepMind, Meta en MIT."
-      ],
-      "why": "Wereldmodellen gelden als de volgende stap voor robots, en investeerders steken er inmiddels honderden miljoenen in.",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/"
-    },
-    {
-      "id": "frankrijk-steunt-nederland-match-act",
-      "date": "2026-11-28",
-      "order": 50,
-      "cat": "nederland",
-      "tag": "ASML",
-      "title": "Frankrijk schaart zich achter Nederland in strijd om Amerikaanse chipwet",
-      "summary": "Frankrijk deelt de Nederlandse zorgen over de Amerikaanse MATCH Act, die de verkoop en het onderhoud van chipmachines in China verder kan beperken. Premier Jetten wil de kwestie half december met president Trump bespreken.",
-      "body": [
-        "De Franse minister Nicolas Forissier zei tegen Bloomberg dat de Amerikaanse regels ook Europese bedrijven kunnen raken, en hield de deur open voor een Europees antwoord als de wet doorgaat. Welke stap Frankrijk dan zet, zei hij niet. Jetten zei na de ministerraad van vrijdag dat hij ook met Duitsland en de Europese Commissie overlegt en dat de Nederlandse exportregels al streng genoeg zijn. Hij wil het onderwerp aankaarten tijdens de top in Miami op 14 en 15 december.",
-        "Onder het Senaatsvoorstel kan onderhoud aan bestaande machines in Chinese fabrieken een vergunning vereisen, die de VS doorgaans zouden weigeren. Dat kan jaren na aankoop problemen geven als een onderdeel het begeeft. Volgens Bloomberg willen Congresleden de wet koppelen aan een pakket defensiewetten; de tekst kan nog veranderen."
-      ],
-      "why": "Met steun van Frankrijk groeit de kans op een gezamenlijk Europees antwoord dat ASML beschermt.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/asml-match-act-frankrijk-steunt-nederland-jetten-trump"
-    },
-    {
-      "id": "caveman-julius-brussee-github",
-      "date": "2026-11-28",
-      "order": 45,
-      "cat": "nederland",
-      "tag": "Open source",
-      "title": "Nederlandse AI-tool Caveman streeft Rust voorbij op GitHub",
-      "summary": "Caveman, het project van de Nederlandse ontwikkelaar Julius Brussee, heeft op GitHub ongeveer 123.000 sterren en staat daarmee voor de programmeertaal Rust. Het begon als een instructie die Claude bondiger liet antwoorden.",
-      "body": [
-        "Inmiddels zorgt Caveman er ook voor dat codeerassistenten minder tekst hoeven te lezen. Slagen alle tests, dan meldt de assistent dat in één zin; bij lange uitvoer krijgt hij een korte weergave en kan hij de volledige tekst opvragen. Er is ook een app voor Mac en browser, Caveman Code, die Codex, Claude Agent en de eigen agent in tabbladen naast elkaar toont.",
-        "Volgens de eigen meting van de maker loste Caveman met GPT-6.1 Sol evenveel terminaltaken op als Codex, tegen ongeveer 21 procent lagere kosten per geslaagde taak. In drie langere sessies was Caveman juist 10 procent duurder. Sterren zeggen vooral iets over waardering, niet over hoeveel mensen het hulpmiddel echt gebruiken."
-      ],
-      "why": "Een Nederlandse ontwikkelaar laat zien dat een eenvoudig idee om AI-assistenten zuiniger te laten werken wereldwijd aanslaat.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/caveman-julius-brussee-github-rust-sterren"
-    },
-    {
-      "id": "catharina-ziekenhuis-ai-ic-opname",
-      "date": "2026-11-28",
-      "order": 40,
-      "cat": "nederland",
-      "tag": "Zorg",
-      "title": "Catharina Ziekenhuis test AI die waarschuwt voor onverwachte IC-opname",
-      "summary": "Het Catharina Ziekenhuis in Eindhoven test op een verpleegafdeling een AI-model dat inschat of een patiënt binnen een dag onverwacht naar de intensive care moet. De signalen worden voorlopig alleen achteraf bekeken en nog niet in de zorg gebruikt.",
-      "body": [
-        "Het gaat om Advance Alert Monitor, een Amerikaans model dat metingen en labuitslagen uit het patiëntendossier combineert om kleine veranderingen op te sporen. Verpleegkundigen tellen nu al signalen als hartslag en bloeddruk op tot een score. Het team wil het model op eigen gegevens trainen, omdat zorg en metingen per land en ziekenhuis verschillen.",
-        "Artsen controleren na elk geval of een waarschuwing op tijd kwam en of het model onterecht alarm sloeg, want valse alarmen kosten ook tijd. Verloopt de proef goed, dan wil het ziekenhuis in 2027 testen hoe artsen en verpleegkundigen het signaal tijdens hun werk kunnen gebruiken. Ook studenten van de TU Eindhoven werken mee."
-      ],
-      "why": "Als het werkt, kunnen artsen ernstig zieke patiënten eerder zien en gesprekken over een IC-opname eerder voeren.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/catharina-ziekenhuis-ai-onverwachte-ic-opname-aam"
-    },
-    {
       "id": "aireport-2026-11-26",
       "date": "2026-11-26",
       "order": 10,
@@ -2279,21 +2277,6 @@
       "body": [
         "NRC vloog naar Ibiza en dook in het kadaster, en een Oostenrijkse deelnemer lekte verzonnen roddels om te bewijzen dat de productie zelf lekte: de volgende ochtend stonden ze online. Dat had GPT-NL niet gekund.",
         "Daarna gaat het over wat ondernemers drijft. De besten lijken aangedreven door demonen uit hun jeugd: Ernst-Jan wilde ooit op tv om oud-klasgenoten iets te bewijzen, en Alexander voelt zich sinds Blendle schuldig over het overschrijden van zijn eigen grenzen. Kun je ook iets groots bouwen zonder zulke brandstof? De aflevering duurt 1 uur en 16 minuten."
-      ]
-    },
-    {
-      "id": "aireport-2026-11-12",
-      "date": "2026-11-12",
-      "order": 10,
-      "cat": "aireport",
-      "tag": "Podcast",
-      "title": "Fable 5.2 maakt software overbodig, Wietse bouwde 17 apps in twee dagen",
-      "summary": "Koop je software straks nog, of bouw je die zelf? Verder: het vertrek van Jensen Huang en een Coolblue-bestelling die Alexander volledig aan Grokbot overliet. Jeroen verwacht dat grote organisaties een leverancier willen houden die ze kunnen bellen.",
-      "source": "AI Report",
-      "url": "https://podcasts.apple.com/nl/podcast/ai-report/id1692318247",
-      "body": [
-        "Wietse vertelt hoe hij met Claude Fable 5.2 in twee dagen zeventien apps bouwde. Toch vergelijkt hij zelfgebouwde software met dertig geiten in je achtertuin die allemaal gevoerd moeten worden.",
-        "Verder koppelde Jeroen een Europees model aan Claude. De aflevering duurt 1 uur en 18 minuten."
       ]
     }
   ]
