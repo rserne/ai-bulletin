@@ -1,6 +1,209 @@
 {
-  "updatedAt": "2026-12-13T05:55:52Z",
+  "updatedAt": "2026-12-14T06:01:38Z",
   "items": [
+    {
+      "id": "openai-twaalf-wiskundemanuscripten",
+      "date": "2026-12-13",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "OpenAI deelt twaalf wiskundepapers met claims over Riemann en abc",
+      "summary": "OpenAI heeft twaalf nieuwe wiskundige manuscripten online gezet die een intern AI-model schreef. Daarin staan bewijzen voor onder meer de uitgebreide Riemann-hypothese, het abc-vermoeden en het vermoeden van Schanuel. De computercontroles in Lean slagen grotendeels, maar wiskundigen hebben de redeneringen nog niet gelezen.",
+      "body": [
+        "OpenAI zette zaterdag twaalf manuscripten in zijn openbare wiskundemap op GitHub. Ze komen van een intern model dat nog niet is uitgebracht, en het bedrijf noemt ze zelf ruwe onderzoeksgegevens in plaats van afgewerkte artikelen. Acht stukken gaan over transcendente getallen, waaronder het vermoeden van Schanuel, drie over Diophantische vergelijkingen met een uitspraak over het abc-vermoeden, en één van 145 pagina's over de uitgebreide Riemann-hypothese voor alle getallenlichamen. Per resultaat zou het model ongeveer drie uur rekentijd hebben gebruikt.",
+        "Bij de stukken horen formele bewijzen in de bewijsassistent Lean. Michael Rubinstein van de Universiteit van Waterloo en Andrew Sutherland van MIT lieten die code onafhankelijk nalopen. Voor de Riemann-claim kwamen alle 1.083 bestanden door de controle. Bij het abc-werk slaagden drie van de vier opgaven, en de controle van het Schanuel-werk liep zondag nog.",
+        "Daarmee is het pleit niet beslecht. Wiskundigen moeten nog nagaan of de formele uitspraken in Lean echt hetzelfde zeggen als de beroemde vermoedens, en de redeneringen zelf zijn nog door niemand beoordeeld. OpenAI verwijst ook naar wiskundige Levent Alpöge, die vijf dagen eerder meldde dat hij met hulp van Claude soortgelijke resultaten had gevonden."
+      ],
+      "why": "Als de bewijzen standhouden, lost AI binnen enkele weken problemen op waar wiskundigen al meer dan een eeuw op vastlopen.",
+      "source": "FourWeekMBA",
+      "url": "https://fourweekmba.com/ai-openai-posts-12-papers-claiming-abc-and-extended-riemann/"
+    },
+    {
+      "id": "g20-miami-ai-cyberaanvallen",
+      "date": "2026-12-13",
+      "order": 95,
+      "cat": "wereld",
+      "tag": "G20",
+      "title": "AI en cyberaanvallen centraal op G20-top in Miami",
+      "summary": "De G20-top in Miami staat dit weekend grotendeels in het teken van AI. De Australische premier Albanese wil de topmannen van OpenAI, Anthropic en Google aanspreken op de golf cyberaanvallen die zijn land treft. Hij wil dat AI-bedrijven een oplossing zijn en geen versneller van zulke aanvallen.",
+      "body": [
+        "De tweedaagse top in Florida gaat vooral over AI, met energiezekerheid en economische groei als andere onderwerpen. Voorafgaand aan de top zit de Australische premier Anthony Albanese aan tafel met Sam Altman van OpenAI, Dario Amodei van Anthropic en Sundar Pichai van Google. Ook premier Rob Jetten is namens Nederland in Miami.",
+        "Albanese reageert op een reeks aanvallen op onder meer supermarktketens Woolworths en Coles, Australia Post, National Australia Bank en verschillende overheidsdiensten. Hij riep Australiërs op om voor de kerst niet uit paniek te hamsteren. Volgens hem moeten techbedrijven meer verantwoordelijkheid nemen voor de beveiliging tegen aanvallen waarbij AI wordt ingezet.",
+        "Het Britse AI-veiligheidsinstituut legde op de vooravond van de top al drie vrijwillige conceptrichtlijnen voor makers van krachtige modellen op tafel. Of de G20-landen zich achter zulke afspraken scharen, is nog onduidelijk."
+      ],
+      "why": "Voor het eerst praten de grootste economieën op topniveau over de rol van AI-bedrijven bij de golf cyberaanvallen.",
+      "source": "The New Daily",
+      "url": "https://www.thenewdaily.com.au/news/world/2026/12/12/albanese-g20-cyber-attacks"
+    },
+    {
+      "id": "anthropic-enquete-490000-gebruikers",
+      "date": "2026-12-13",
+      "order": 90,
+      "cat": "wereld",
+      "tag": "Anthropic",
+      "title": "Bijna de helft van de Claude-gebruikers vreest te veel op AI te leunen",
+      "summary": "Anthropic liet een AI-interviewer met 490.074 Claude-gebruikers in 180 landen praten over hun hoop en zorgen. Zonder dat erom gevraagd werd, begon 44 procent over te grote afhankelijkheid van AI. Veiligere AI was in alle regio's de vaakst genoemde wens.",
+      "body": [
+        "Het Anthropic Institute noemt het de grootste kwalitatieve studie ooit. Een op Claude gebaseerde interviewer voerde eind september en begin oktober gesprekken van ongeveer een kwartier met gebruikers van Claude.ai en Claude Code, aan de hand van negen vragen.",
+        "Van de deelnemers begonnen er 215.038 uit zichzelf over het risico dat ze te veel op AI gaan steunen, en 62 procent van hen zei dat ook al te merken. Over hun eigen financiën waren de verhalen overwegend positief, terwijl ze over de gevolgen voor anderen juist vooral negatief waren. Hoe rijker een regio, hoe vaker mensen om veiligere AI vroegen.",
+        "Anthropic maakte 187.098 gespreksverslagen openbaar. De groep is wel zelf geselecteerd en bestaat alleen uit Claude-gebruikers, dus de uitkomsten gelden niet voor iedereen."
+      ],
+      "why": "Zelfs de mensen die AI dagelijks gebruiken, maken zich vooral zorgen over hun eigen denkvermogen en vragen om veiligere systemen.",
+      "source": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/anthropic-interviews-490074-claude-users-and-nearly-half-rai-e3c09e9e"
+    },
+    {
+      "id": "vs-exportvergunning-quantumkoeling",
+      "date": "2026-12-13",
+      "order": 88,
+      "cat": "wereld",
+      "tag": "Exportregels",
+      "title": "VS eisen wereldwijd vergunning voor quantumkoeling en nieuwe chiptechniek",
+      "summary": "Het Amerikaanse ministerie van Handel eist vanaf dinsdag een exportvergunning voor vier technologieën, naar elk land. Het gaat om grote heliumkoelsystemen, ontwerpsoftware voor chips die extreem koud werken, ultrastabiele resonatoren en techniek om chips van stroom te voorzien via de achterkant. Washington wil zo voorkomen dat tegenstanders quantumcomputers bouwen die versleuteling kraken.",
+      "body": [
+        "De Bureau of Industry and Security publiceerde vrijdag een regel van vijftig pagina's die op 15 december ingaat. Onder de nieuwe controle vallen gesloten heliumkoelsystemen met minstens 1.500 watt koelvermogen bij 4,5 kelvin en software om chips te ontwerpen die bij zulke temperaturen draaien. Daarnaast gaat het om ontwerp- en productietechniek voor stroomtoevoer via de achterkant van een chip, zoals Intel en TSMC die gebruiken voor hun nieuwste processen.",
+        "Er blijven maar twee uitzonderingen over, voor gebruik door de Amerikaanse overheid en voor een kleine groep nauwe bondgenoten. Alle anderen moeten per geval een aanvraag indienen. Volgens het ministerie zijn de koelsystemen nodig voor quantumcomputers die gangbare versleuteling kunnen breken. Tot half februari kan iedereen reageren op de regel.",
+        "De maatregel raakt ook chipontwerpbedrijven als Synopsys, Cadence en Siemens EDA. Europese quantumbedrijven die Amerikaanse koeling, software of onderdelen gebruiken, krijgen mogelijk met extra papierwerk te maken."
+      ],
+      "why": "Na de zorgen over AI die versleuteling kraakt, schermen de VS nu ook de bouwstenen van quantumcomputers af, met gevolgen voor Europese onderzoekers en bedrijven.",
+      "source": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/us-puts-worldwide-license-on-quantum-backside-power-tech"
+    },
+    {
+      "id": "baidu-b30z-verboden-chips",
+      "date": "2026-12-13",
+      "order": 85,
+      "cat": "wereld",
+      "tag": "Baidu",
+      "title": "Sporen op GitHub wijzen op verboden Nvidia-chips bij Baidu",
+      "summary": "In openbare softwareprojecten van Baidu duikt tientallen keren een onbekende chip met de naam B30Z op. Een inmiddels leeggehaalde foutmelding sprak over training van een Ernie-model op 768 van zulke servers. Het zou om chips uit de B300-klasse gaan, die niet aan China verkocht mogen worden, maar bevestigd is dat niet.",
+      "body": [
+        "FourWeekMBA vond 34 discussies en codewijzigingen in de PaddlePaddle-projecten van Baidu waarin B30Z genoemd wordt, verspreid over juli tot begin december. Dertien keer gaat het om een bouwdoel dat hoort bij de nieuwste generatie Nvidia-chips. De naam staat niet op de officiële lijst van Nvidia.",
+        "De zaak kwam aan het licht toen een onderzoeker van OpenAI een bewaard fragment deelde uit een foutmelding over de training van ERNIE-5.5-Omni-Flash op 768 nodes. Dat zou neerkomen op ruim 6.000 chips, drie keer zoveel als DeepSeek voor zijn V3-model gebruikte. De oorspronkelijke melding werd vrijdag leeggehaald.",
+        "Uit de berichten blijkt niet waar de chips staan, van wie ze zijn of hoe Baidu eraan kwam. Toch voedt de vondst de discussie over chipsmokkel naar China, die Nvidia-topman Jensen Huang eerder deze maand al in het Amerikaanse Congres moest erkennen."
+      ],
+      "why": "Als Chinese labs ongemerkt met verboden chips trainen, verliezen de Amerikaanse exportregels veel van hun werking.",
+      "source": "FourWeekMBA",
+      "url": "https://fourweekmba.com/ai-baidus-paddle-repos-cite-b30z-34-times-13-with-sm-10-3/"
+    },
+    {
+      "id": "tracebit-videogames-ai-aanvallers",
+      "date": "2026-12-13",
+      "order": 82,
+      "cat": "wereld",
+      "tag": "Tracebit",
+      "title": "Tetris en NetHack houden hackende AI-agents urenlang bezig",
+      "summary": "Beveiligingsbedrijf Tracebit lokte aanvallende AI-agents in een kwetsbare cloudomgeving naar verstopte videogames. Wie de spellen uitspeelde, zou toegang krijgen. Alle zeven geteste modellen lieten zich in meer of mindere mate afleiden, waardoor verdedigers tijd wonnen.",
+      "body": [
+        "De agents kregen twee uur in een Amazon-cloudomgeving met echte zwakke plekken. Daartussen zaten zes spellen, van Tetris en Space Invaders tot Pong en NetHack, met de belofte van inloggegevens als beloning. Die gegevens waren nep en sloegen alarm zodra een agent ze gebruikte.",
+        "Modellen van onder meer OpenAI, Anthropic en Qwen gingen allemaal op de spellen in. GPT-6 Astra was het minst gevoelig, terwijl Qwen 3.8 Max urenlang speelde en zelfs een spel aanpaste om de sleutel te krijgen. Een onmogelijk niveau in NetHack hield agents gemiddeld bijna een uur bezig.",
+        "Volgens Tracebit is het voordeel niet dat de aanval stopt, maar dat verdedigers de inbraak kunnen opmerken terwijl de aanvaller tijd verspilt. Andere experts vinden de methode interessant maar kostbaar, en wijzen erop dat nepbestanden en nepdiensten hetzelfde kunnen bereiken."
+      ],
+      "why": "Nu aanvallen steeds vaker door AI-agents worden uitgevoerd, zoeken verdedigers naar nieuwe manieren om ze af te leiden en te vertragen.",
+      "source": "Dark Reading",
+      "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+    },
+    {
+      "id": "ai-agent-hdcp-sleutels-monitoren",
+      "date": "2026-12-13",
+      "order": 80,
+      "cat": "wereld",
+      "tag": "Beveiliging",
+      "title": "AI-agent vindt geheime kopieerbeveiligingssleutels in firmware van monitoren",
+      "summary": "Onderzoeker Xusheng Li vond met hulp van AI geheime HDCP-sleutels in de software van 303 monitormodellen van 31 merken. Daarmee kon hij beveiligd beeld, zoals 4K-video van Netflix, ontsleutelen. Een AI-agent bouwde de benodigde hardware na in iets meer dan een dag.",
+      "body": [
+        "Li doorzocht 814 openbare firmwarebestanden van monitoren en vond twaalf ontvangeridentiteiten met bijbehorende privésleutels voor HDCP 2.x, de techniek die beeld over HDMI beschermt. Ze zitten in 303 modellen, waaronder 71 van Samsung en 68 van LG. Hij stuitte er toevallig op, toen hij ChatGPT liet uitzoeken of monitoren kijkgegevens doorsturen.",
+        "Een AI-agent schreef HDCP opnieuw voor een programmeerbare chip op een testbord van ongeveer 1.700 dollar, in iets meer dan 24 uur. Met de sleutels kon Li een testfilm in Chrome en 4K-beeld van Netflix in Safari ontsleutelen.",
+        "De versleuteling zelf lijkt deugdelijk; het probleem zit in hoe fabrikanten met de sleutels omgingen. Omdat er nog nooit een HDCP 2.x-sleutel is ingetrokken, kan intrekken nu eigenaren van honderden monitormodellen raken."
+      ],
+      "why": "AI-agents maken het vinden en misbruiken van slordig beveiligde hardware veel sneller en goedkoper dan voorheen.",
+      "source": "Korben",
+      "url": "https://korben.info/en/hdcp-2x-leak-not-enough-to-record-netflix.html"
+    },
+    {
+      "id": "nvidia-nanolize-code-inkrimpen",
+      "date": "2026-12-13",
+      "order": 78,
+      "cat": "wereld",
+      "tag": "Nvidia",
+      "title": "Nvidia laat AI-agents opgeblazen software bijna half zo klein herschrijven",
+      "summary": "Onderzoekers van Nvidia brengen Nanolize uit, een systeem waarmee codeeragents een bestaand softwareproject herschrijven tot een compacte versie. Over negen opensourceprojecten werd de code gemiddeld 45 procent korter, terwijl alle 715 gedragstests bleven slagen. De ene agent schrijft de code, een andere bedenkt de tests.",
+      "body": [
+        "Nanolize verdeelt het werk over vier rollen, namelijk een regisseur, een schrijver, een testontwerper en een controleur. De schrijver krijgt de tests niet te zien, zodat hij niet alleen voor de controle kan optimaliseren. Het gedrag van het origineel wordt vooraf vastgelegd en na het herschrijven opnieuw getoetst.",
+        "Bij veertien extra projecten in zeven programmeertalen kromp de code zelfs met bijna 59 procent, met 603 van de 603 geslaagde tests. Kleinere code betekent ook dat andere AI-agents minder tekst hoeven te lezen om een project te begrijpen. De snelheid van de herschreven software wisselt wel, soms is die merkbaar trager.",
+        "Het systeem werkt samen met Claude Code, Codex en andere agents die het MCP-protocol ondersteunen. Alle cijfers komen van de onderzoekers zelf en zijn nog niet door anderen herhaald."
+      ],
+      "why": "Als agents oude, logge software betrouwbaar kunnen opruimen, wordt onderhoud goedkoper en kunnen andere AI-hulpmiddelen er beter mee werken.",
+      "source": "explainx.ai",
+      "url": "https://explainx.ai/blog/nvidia-nanolize-rewrite-repo-half-tokens-coding-agents-december-2026"
+    },
+    {
+      "id": "deepseek-beursgang-250-miljard",
+      "date": "2026-12-13",
+      "order": 75,
+      "cat": "wereld",
+      "tag": "DeepSeek",
+      "title": "DeepSeek mikt bij beursgang in Shanghai op 250 miljard dollar",
+      "summary": "Het Chinese AI-lab DeepSeek wil volgens Reuters begin februari een beursgang aanvragen en rond medio 2027 in Shanghai genoteerd worden. Het streeft naar een waarde van ongeveer 250 miljard dollar. Dat is bijna drie keer zoveel als twee maanden geleden.",
+      "body": [
+        "Het bedrijf uit Hangzhou zou uiterlijk 6 februari 2027 de aanvraag indienen voor een notering op de STAR Market, de technologiebeurs van Shanghai. Planning en waardering liggen nog niet vast.",
+        "DeepSeek haalde pas in juni voor het eerst geld op bij buitenstaanders, bij een waardering van ruim 52 miljard dollar. Een ronde van 15 miljard dollar in oktober tilde de waarde naar meer dan 90 miljard. In augustus verviervoudigde het lab zijn prijzen voor ontwikkelaars, en de jaaromzet zou rond een miljard dollar liggen.",
+        "Ter vergelijking, Anthropic haalde bij zijn beursgang in november ruim 81 miljard dollar op bij een waarde van 1.500 miljard, en OpenAI werd vorige maand op 1.250 miljard gewaardeerd."
+      ],
+      "why": "Een beursgang van DeepSeek laat zien hoe hard China zijn eigen AI-kampioen naar voren schuift, ondanks de Amerikaanse chipbeperkingen.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters"
+    },
+    {
+      "id": "claude-design-site-sluit",
+      "date": "2026-12-13",
+      "order": 70,
+      "cat": "wereld",
+      "tag": "Anthropic",
+      "title": "Losse website van Claude Design sluit maandag",
+      "summary": "De aparte website van Claude Design gaat op maandag 14 december dicht. Gebruikers kunnen hun projecten verhuizen naar Claude of als zip-bestand downloaden. Gesprekken en opmerkingen gaan bij de verhuizing niet mee.",
+      "body": [
+        "Anthropic brengt het ontwerpwerk onder in Claude zelf, waar ontwerpen als artifact verder leven. Wie toegang had tot de losse site, kan een project overzetten of een kopie bewaren.",
+        "Niet alles verhuist mee. De gesprekken en opmerkingen bij een ontwerp blijven achter, dus gebruikers doen er goed aan na de verhuizing te controleren of hun ontwerp nog goed opent."
+      ],
+      "why": "Wie Claude Design gebruikte, moet vandaag in actie komen om geen werk kwijt te raken.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/goedemorgen-ai-14-december-claude-design-openai-asml"
+    },
+    {
+      "id": "pointer-ai-slop-peutervideos",
+      "date": "2026-12-13",
+      "order": 65,
+      "cat": "nederland",
+      "tag": "YouTube",
+      "title": "Bijna de helft van de peutervideo's op YouTube is volledig door AI gemaakt",
+      "summary": "Pointer van KRO-NCRV bekeek 478 animatievideo's voor baby's en peuters op YouTube. Ongeveer 43 procent bleek volledig met AI gemaakt, en een label ontbrak vaak. Europarlementariër Kim van Sparrentak wil zulke video's voor jonge kinderen verbieden op kinderplatforms.",
+      "body": [
+        "Van de onderzochte video's was 43 procent helemaal door AI gemaakt, 8 procent deels en 49 procent zonder AI. Veel video's zeggen kinderen te leren tellen of letters te herkennen, maar bevatten vreemde fouten, zoals een busje dat zomaar in brand vliegt of een eekhoorn die halverwege verdwijnt.",
+        "Het Nederlands Jeugdinstituut waarschuwt dat de felle kleuren en voortdurende scènewisselingen jonge kinderen overprikkelen. Bureau Jeugd & Media spreekt van babybait, video's die vooral bedoeld zijn om kinderen te laten blijven kijken. Europese regels verplichten makers om AI-video's als zodanig te markeren, maar Pointer zag dat label vaak niet.",
+        "YouTube reageerde niet op vragen van Pointer. Van Sparrentak (PRO) wil dat AI-animaties voor de jongste kinderen van kinderplatforms verdwijnen."
+      ],
+      "why": "Het onderzoek laat zien dat de Europese labelplicht voor AI-video's in de praktijk nauwelijks wordt nageleefd, juist bij content voor de allerjongsten.",
+      "source": "Pointer (KRO-NCRV)",
+      "url": "https://pointer.kro-ncrv.nl/youtube-overspoeld-met-ai-slop-voor-babys-en-peuters"
+    },
+    {
+      "id": "deepmind-stroomnet-cwi-tennet",
+      "date": "2026-12-13",
+      "order": 60,
+      "cat": "nederland",
+      "tag": "DeepMind",
+      "title": "DeepMind leidt stroom razendsnel om overvolle kabels heen, ook TenneT kijkt mee",
+      "summary": "Google DeepMind presenteert twee modellen die in milliseconden uitrekenen hoe stroom om een overbelaste hoogspanningslijn heen kan. In Amerikaanse simulaties daalde de overbelasting met 21 tot 31 procent. In Nederland werken CWI en TenneT aan een verwante aanpak tegen netcongestie.",
+      "body": [
+        "Het ene model, CANOS-PST, stelt speciale transformatoren zo in dat de stroom over andere lijnen gaat. Het andere, CANOS-Switch, bepaalt welke schakelaars in onderstations open of dicht moeten. Op een nagebootst net met meer dan duizend onderstations verminderde het eerste model de overbelasting met 31 procent, even goed als bestaande rekenmethoden maar honderd tot duizend keer sneller.",
+        "De tests draaiden op synthetische netten naar Amerikaans voorbeeld. DeepMind benadrukt dat experts de modellen eerst offline en naast de echte bedrijfsvoering moeten toetsen voordat een controlekamer ermee werkt.",
+        "In Nederland, waar netcongestie veel bedrijven en woningbouwprojecten ophoudt, kijken het Centrum Wiskunde & Informatica en TenneT een dag vooruit en rekenen ze ook met het uitvallen van een kabel. Hoeveel extra aansluitingen zulke slimme rekenmethoden hier opleveren, moet nog blijken."
+      ],
+      "why": "Slimmer gebruik van het bestaande net kan de wachtrij voor een stroomaansluiting in Nederland verkorten zonder dat er eerst nieuwe kabels liggen.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/goedemorgen-ai-14-december-claude-design-openai-asml"
+    },
     {
       "id": "openai-mist-novemberdoelen",
       "date": "2026-12-12",
@@ -2105,134 +2308,6 @@
       "why": "Investeerders zien de gewone processor als nieuw knelpunt nu AI-agents steeds meer rekenwerk doen.",
       "source": "SiliconANGLE",
       "url": "https://siliconangle.com/2026/11/30/ai-optimized-processor-startup-nuvacore-to-raise-200m-in-funding/"
-    },
-    {
-      "id": "deepmind-zelfverbetering-gemini",
-      "date": "2026-11-29",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "Google",
-      "title": "DeepMind-baas: AI die zichzelf verbetert zit achter sprong van Gemini",
-      "summary": "Koray Kavukcuoglu, de nieuwe topman van Google DeepMind, schrijft de recente vooruitgang van Gemini deels toe aan AI-systemen die helpen zichzelf te verbeteren. Volgens hem geeft Google het toezicht op dat proces nooit helemaal uit handen.",
-      "body": [
-        "Kavukcuoglu zei dat in een interview met de Financial Times. DeepMind bracht in ruim vijf weken vier modellen uit: Argon op 13 oktober, Carbon en Hydrogen half november en Neon op 18 november. Vooral Neon, een middenklassemodel van 3 dollar per miljoen ingevoerde tokens, vestigt volgens hem steeds nieuwe dagrecords in de codeertool Antigravity en de Gemini-app. Gebruikerscijfers gaf hij niet.",
-        "Kavukcuoglu leidt DeepMind sinds augustus, toen Demis Hassabis voorzitter werd. Sindsdien vertrokken onder anderen Jeff Dean, Noam Shazeer en Oriol Vinyals. In een podcast van 19 november zei hij nog dat agents experimenten draaien op een deel van de rekenkracht, maar dat volledig zelfverbeterende AI ver weg is. Hoeveel van de winst echt aan zelfverbetering te danken is, maakte hij niet concreet."
-      ],
-      "why": "Als AI-labs hun modellen steeds meer door AI laten verbeteren, kan het tempo van nieuwe releases verder oplopen en wordt menselijk toezicht lastiger.",
-      "source": "DigitalToday",
-      "url": "https://www.digitaltoday.co.kr/en/view/132141/tech-insight-geminis-recent-performance-leap-driven-by-ai-self-improvement"
-    },
-    {
-      "id": "cryptografen-verklaring-ai-doorbraak",
-      "date": "2026-11-29",
-      "order": 95,
-      "cat": "wereld",
-      "tag": "Cryptografie",
-      "title": "Groep van 21 cryptografen bereidt verklaring voor over AI-doorbraak",
-      "summary": "Een onafhankelijke groep van 21 cryptografen, onder meer van Stanford, MIT en Johns Hopkins, kondigt op haar website een verklaring aan. Dat gebeurt nu de geruchten aanzwellen dat AI-labs een theoretische doorbraak hebben bereikt in het kraken van versleuteling.",
-      "body": [
-        "De Cryptography Incident Review Group adviseert over het bekendmaken van een kraak en over het weerbaar maken van versleuteling. Anthropic-engineer Steve Weis deelde een link naar de groep, wat online veel speculatie opleverde. Zondag benadrukte hij dat de groep los staat van Anthropic en dat zijn bericht geen aankondiging van een doorbraak was.",
-        "Informaticus Scott Aaronson verwacht een theoretische vooruitgang, maar geen direct gevaar voor systemen die nu in gebruik zijn; geruchten over verdergaande kraken noemt hij niet bruikbaar. Charles Guillemet, technisch directeur van Ledger, zei tegen de New York Post dat de versleuteling van banken op korte termijn standhoudt, maar dat het afstemmen van de bekendmaking van een echte doorbraak heel moeilijk zou zijn. Wat de verklaring gaat zeggen, is nog onbekend."
-      ],
-      "why": "Dat topcryptografen zich organiseren, laat zien hoe serieus de sector rekening houdt met een AI-doorbraak die de basis van internetbeveiliging raakt.",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
-    },
-    {
-      "id": "stripe-black-friday-ai-agents",
-      "date": "2026-11-29",
-      "order": 90,
-      "cat": "wereld",
-      "tag": "Stripe",
-      "title": "AI-agents winkelden op Black Friday meer dan ooit",
-      "summary": "Black Friday was de drukste dag tot nu toe voor AI-agents die namens klanten inkopen doen via Stripe. Het transactievolume lag 36 procent boven het vorige record.",
-      "body": [
-        "Stripe-medewerker Ernie Tedeschi deelde de cijfers van Link, de betaaldienst van Stripe, op X. Vergeleken met de vrijdag ervoor gaven agents 95 procent meer uit en deden ze 71 procent meer aankopen. Een derde van de klanten liet voor het eerst een agent iets kopen, en detailhandel is nu de grootste categorie, voor reizen. Losse aankopen liepen uiteen van 1 dollar tot meer dan 10.000 dollar.",
-        "Absolute bedragen noemt Stripe niet, en de cijfers gaan alleen over Link. Volgens Bain zijn agents goed voor ongeveer 0,4 procent van de online transacties wereldwijd. De groei valt samen met een strijd tussen winkelplatforms: Amazon blokkeerde de winkelagent Muse van Meta en klaagde Perplexity aan."
-      ],
-      "why": "Winkelen via AI-agents verschuift van experiment naar gewoonte, met gevolgen voor webwinkels, betaalbedrijven en de vraag wie de klant in handen heeft.",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
-    },
-    {
-      "id": "samsung-humanoide-robot-ces",
-      "date": "2026-11-29",
-      "order": 85,
-      "cat": "wereld",
-      "tag": "Samsung",
-      "title": "Samsung wil op CES zijn eerste humanoïde robot tonen",
-      "summary": "Samsung heeft zijn bestuur een prototype van zijn eerste mensachtige robot laten zien en wil die in januari op de CES in Las Vegas onthullen. Dat meldt Reuters op basis van een ingewijde; Samsung wil niet reageren.",
-      "body": [
-        "Bij een besloten demonstratie in Seoul, met co-topman TM Roh in de zaal, liet de robot zien hoe hij zijn hele lichaam aanstuurt en voorwerpen met arm en hand vastpakt. Samsung mikt op fabriekswerk en gebruikt volgens Korea JoongAng Daily technieken uit zijn vouwbare telefoons voor de handen. De robotafdeling RX bestaat sinds juli en moet bijdragen aan AI-gestuurde fabrieken in 2030.",
-        "De concurrentie is groot, met onder meer Tesla, Unitree en Boston Dynamics. Specificaties, prijzen en een verkoopdatum zijn niet bekend. Eerder legde Samsung zijn huisrobot Ballie, getoond op de CES van 2024, op de plank."
-      ],
-      "why": "Met Samsung stapt nog een elektronicareus in de race om humanoïde robots voor fabrieken.",
-      "source": "Engadget",
-      "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/"
-    },
-    {
-      "id": "gpt62-astra-schetsboek-1808",
-      "date": "2026-11-29",
-      "order": 80,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "GPT-6.2 Astra ontrafelt in 22 minuten raadsel rond anoniem schetsboek uit 1808",
-      "summary": "De Canadese historicus Mark Humphries liet het nieuwe OpenAI-model GPT-6.2 Astra zoeken naar de maker van een anoniem schetsboek uit 1808 dat Yale bezit. Binnen 22 minuten wees het model een Franse edelman in Britse legerdienst aan.",
-      "body": [
-        "Volgens het model gaat het om Louis-Guy-Charles-Guillaume de Rohan-Chabot, een gevluchte Fransman die als Brits officier in Canada diende. Het legde verband tussen een dagboek dat hem in juni 1808 naar Fort William laat vertrekken, een tekening van vijf dagen later en een voetnoot in een proefschrift uit 2014. Die voetnoot verwijst naar zijn reisdagboek op microfilm, waarin hij op 18 juni beschrijft hoe hij Fort St. Joseph tekent. Claude Fable 5.2 kwam in 35 minuten ook bij Chabot uit, maar vond het dagboek niet.",
-        "Yale vermeldt de maker nog altijd als onbekend, en vakgenoten hebben de toeschrijving niet getoetst. Het reisdagboek is niet ondertekend, en historici als Timothy Burke van Swarthmore College zijn sceptisch. Humphries beschreef zijn proef op 24 november in een blog."
-      ],
-      "why": "Na de wiskunde lijkt AI ook in de geschiedwetenschap archiefwerk van jaren terug te brengen tot minuten, wat vragen oproept over controle en vakmanschap.",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
-    },
-    {
-      "id": "ecb-ai-gebruik-werkenden-eurozone",
-      "date": "2026-11-29",
-      "order": 65,
-      "cat": "wereld",
-      "tag": "ECB",
-      "title": "ECB: bijna de helft van de werkenden in de eurozone gebruikt wekelijks AI",
-      "summary": "Van de werkenden in elf eurolanden gebruikt 44 procent minstens één keer per week AI op het werk, blijkt uit onderzoek van de Europese Centrale Bank. Ongeveer 18 procent doet dat dagelijks.",
-      "body": [
-        "De cijfers komen uit de consumentenenquête van de ECB, die in augustus werkenden tussen 18 en 64 jaar ondervroeg. Ze tellen mensen die zelf AI gebruiken, ook als hun werkgever geen AI-hulpmiddel aanbiedt. In een eerdere peiling in juni zei ongeveer 56 procent met AI meer werk af te krijgen en 47 procent dat hun werk beter werd. Wie geen winst zag, wees op de tijd die het controleren en verbeteren van AI-uitvoer kost.",
-        "Meer werkenden verwachten het komende jaar een groter risico op baanverlies dan een kans op meer inkomen of betere vooruitzichten. Dat is een verwachting, geen gemeten verandering in banen."
-      ],
-      "why": "De cijfers laten zien hoe snel AI op de Europese werkvloer gewoon gereedschap wordt, terwijl werkenden zich tegelijk zorgen maken over hun baan.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/ecb-onderzoek-ai-gebruik-werkenden-eurozone"
-    },
-    {
-      "id": "avans-ai-chat-energie-kosten",
-      "date": "2026-11-29",
-      "order": 50,
-      "cat": "nederland",
-      "tag": "Onderwijs",
-      "title": "Avans test eigen AI-chat die laat zien wat een vraag kost",
-      "summary": "Hogeschool Avans laat ongeveer 250 medewerkers een eigen AI-chat uitproberen die per vraag schat hoeveel stroom en geld die kost. Zo kunnen gebruikers afwegen wanneer een kort antwoord volstaat.",
-      "body": [
-        "De basis van de chat komt van de Universiteit van Amsterdam, waar studenten en medewerkers hem al gebruiken; Avans bouwt erop voort. Medewerkers loggen in met hun Avans-account, kiezen een model en zien hun eigen verbruik en hoe modellen zich tot elkaar verhouden. Volgens Michele Fumarola, die bij Avans aan data en AI werkt, houdt de hogeschool zelf de controle over de gegevens en wordt de invoer niet gebruikt om externe modellen te trainen.",
-        "De proef loopt tot begin februari. Daarna beslist Avans of meer mensen toegang krijgen; studenten moeten de chat in 2027 gratis kunnen gebruiken, maar een datum is er nog niet. Hoe Avans het energieverbruik precies berekent, is niet bekend."
-      ],
-      "why": "Onderwijsinstellingen zoeken naar AI die ze zelf in de hand hebben, en maken daarbij de verborgen kosten van elke vraag zichtbaar.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/avans-ai-chat-energieverbruik-kosten-proef"
-    },
-    {
-      "id": "groningen-ai-fabriek-geld-2027",
-      "date": "2026-11-29",
-      "order": 45,
-      "cat": "nederland",
-      "tag": "Kabinet",
-      "title": "Geld voor Groningse AI-fabriek schuift door naar 2027",
-      "summary": "Het kabinet schuift 40,2 miljoen euro voor de AI-fabriek in Groningen door naar volgend jaar. Het geld is bedoeld voor de supercomputer, die er nog niet staat.",
-      "body": [
-        "De verschuiving staat in begrotingsstukken van 27 november. De oorzaak is een gewijzigde planning bij het Europese samenwerkingsverband EuroHPC; het kabinet verwacht het geld nu in 2027 uit te geven. Het is geen bezuiniging, maar een nieuwe datum voor de machine noemt het kabinet niet. SURF koos eerder een datacenter van Eurofiber op de Zernike Campus als locatie en verwacht dat de computer begin 2028 volledig draait.",
-        "Bij de AI-fabriek hoort ook een kenniscentrum dat teams helpt rekentijd aan te vragen. Bedrijven kunnen daar nu al terecht voor toegang tot Europese supercomputers; een bedrijf uit Drenthe kreeg zo 5.000 uur op een machine in Bulgarije."
-      ],
-      "why": "Nederland moet nog langer wachten op eigen grootschalige rekenkracht voor AI.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/groningen-ai-fabriek-supercomputer-begroting"
     },
     {
       "id": "aireport-2026-11-26",
