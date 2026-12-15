@@ -1,6 +1,224 @@
 {
-  "updatedAt": "2026-12-14T06:01:38Z",
+  "updatedAt": "2026-12-15T05:59:48Z",
   "items": [
+    {
+      "id": "g20-miami-ai-waarschuwingen",
+      "date": "2026-12-14",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "G20",
+      "title": "Wereldleiders openen G20 in Miami met waarschuwingen over AI",
+      "summary": "De eerste sessie van de G20-top in Miami stond maandag in het teken van AI. De Finse president Stubb verwacht binnen zes maanden een AI-ramp, terwijl de top zelf afkoerst op lichte regels naar Amerikaans model.",
+      "body": [
+        "Op het golfresort van Trump in Doral bespraken de leiders van de twintig grootste economieën maandag de risico's van kunstmatige intelligentie. De Finse president Alexander Stubb was het somberst. Hij voorspelde binnen een halfjaar een ramp met AI, bijvoorbeeld door ontspoorde agents, maar gaf geen nadere onderbouwing. Xi Jinping riep op risico's te spreiden, Lawrence Wong uit Singapore wees op het veranderde cyberdreigingsbeeld en Poetin vroeg via een videoverbinding om strikt toezicht op militaire AI.",
+        "Trump zelf benadrukte vooral dat Amerika de AI-race moet winnen. De ontwerpslotverklaring blijft volgens ingewijden voorzichtig over nieuwe regels en sluit aan bij de Carolina-principes die de ministers in september aannamen. Die gaan uit van regels per sector en geen nieuwe toezichthouders. Het Witte Huis tempert de verwachtingen over een gezamenlijke verklaring.",
+        "De Britse premier Andy Burnham kondigde aan dat AI bovenaan de agenda staat als het Verenigd Koninkrijk volgend jaar voorzitter wordt. Hij mikt op een wereldwijd AI-pact tijdens de top in Manchester. De Australische premier Albanese drong aan op een gezamenlijk antwoord op hackaanvallen met AI. De top sluit dinsdag af."
+      ],
+      "why": "Voor het eerst staat AI centraal op de G20, maar de uitkomst lijkt eerder op Amerikaanse zelfregulering dan op Europese wetgeving.",
+      "source": "The Next Web",
+      "url": "https://thenextweb.com/news/g20-leaders-ai-warnings-light-touch-rules"
+    },
+    {
+      "id": "openai-skydive-spraakbesturing",
+      "date": "2026-12-14",
+      "order": 95,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "OpenAI laat je de computer bedienen met je stem via Skydive",
+      "summary": "Met Skydive kunnen gebruikers van de ChatGPT-desktopapp hun computer met gesproken opdrachten laten bedienen. Volgens OpenAI werkt het zeventien keer sneller dan de bestaande spraakfunctie en kan het tot driehonderd keer per minuut klikken.",
+      "body": [
+        "OpenAI bracht maandag Skydive uit, een functie in de desktopversie van ChatGPT waarmee een model op spraakcommando muis en toetsenbord overneemt. Tijdens een livedemonstratie speelde het model een getallenspel, schreef en vormde het een e-mail op en schetste het een diagram, terwijl de ingenieurs hardop aanwijzingen gaven. In de snelste stand klikt Skydive driehonderd keer per minuut, ruim twintig keer zo snel als het eerdere Terra-model.",
+        "De functie vraagt veel rekenkracht en is alleen beschikbaar voor Pro-abonnees. Wie honderd dollar per maand betaalt, krijgt vijf uur per week, het abonnement van vijfhonderd dollar geeft vijfentwintig uur. Voor de veiligheid bouwde OpenAI een tweetrapssysteem. Een sonde kijkt mee in de interne activiteit van het model en markeert verdacht gedrag, waarna een tweede redeneersysteem die melding beoordeelt.",
+        "OpenAI wijst ook op de toegankelijkheid. In een filmpje bewerkt een acteur met een beperking video's met alleen zijn stem."
+      ],
+      "why": "Computerbesturing door AI wordt hiermee snel genoeg voor echt werk, wat de deur opent naar agents die dagelijks taken op je eigen pc uitvoeren.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+      "id": "oracle-cloudomzet-abilene",
+      "date": "2026-12-14",
+      "order": 92,
+      "cat": "wereld",
+      "tag": "Oracle",
+      "title": "Oracle ziet cloudomzet bijna verdrievoudigen dankzij AI",
+      "summary": "Oracle haalde in het afgelopen kwartaal tien miljard dollar op met cloudinfrastructuur, 146 procent meer dan een jaar eerder. Omdat het AI-campus in het Texaanse Abilene eerder opleverde, zakte de vrije kasstroom wel diep in het rood.",
+      "body": [
+        "De totale omzet van Oracle steeg met 38 procent tot 22,1 miljard dollar, waarvan 14,3 miljard uit clouddiensten kwam. Analisten hadden gemiddeld op 21,3 miljard gerekend. Oracle sloot in het kwartaal voor 42 miljard dollar aan nieuwe cloudcontracten af, onder meer met Google en Meta. Het orderboek met nog te leveren werk groeide tot 638 miljard dollar.",
+        "Daar staat een vrije kasstroom van min 24,4 miljard dollar tegenover. Doordat de campus in Abilene eerder klaar was, moest Oracle ook de bouw en apparatuur eerder betalen. Het bedrijf houdt vast aan investeringen van 90 tot 95 miljard dollar dit boekjaar en zegt ongeveer 110 miljard aan uitgaven te kunnen uitstellen als dat nodig is.",
+        "Het aandeel steeg na sluiting van de beurs zo'n drie procent, nadat het overdag al bijna zes procent hoger stond."
+      ],
+      "why": "Oracle is een graadmeter voor de AI-bouwwoede, en de cijfers laten zien dat de vraag groeit maar ook hoeveel geld de bouw verslindt.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/oracle-kwartaalcijfers-cloudomzet-ai-december-2026"
+    },
+    {
+      "id": "meta-project-vellum-boeken",
+      "date": "2026-12-14",
+      "order": 90,
+      "cat": "wereld",
+      "tag": "Meta",
+      "title": "Meta kocht alle scanners op om miljoenen boeken te digitaliseren",
+      "summary": "Vrijgegeven rechtbankstukken onthullen Project Vellum, een plan van Meta om tot twintig miljoen boeken te scannen voor zijn AI-modellen. Meta en zijn leveranciers legden twee maanden lang beslag op de hele voorraad nieuwe scanners.",
+      "body": [
+        "Volgens stukken uit een rechtszaak van uitgevers tegen Meta wilde het bedrijf tot twintig miljoen gedrukte boeken inscannen om zijn Muse-Spark-modellen te trainen. Een interne Gouden Lijst bevatte de meest gewilde titels, vooral studieboeken over exacte vakken. Meta noemt AI-baas Alexandr Wang en financieel directeur Susan Li als betrokkenen. De uitgevers stellen dat ook Mark Zuckerberg een rol speelde.",
+        "Bij dit soort projecten worden de ruggen van de boeken afgesneden en de originelen vernietigd, een werkwijze die ook Amazon en Anthropic hanteren. Een Amerikaanse rechter oordeelde eerder in de zaak tegen Anthropic dat zo'n aanpak onder redelijk gebruik valt, maar dat trainen op illegale kopieën waarschijnlijk verboden is. Sindsdien kopen AI-bedrijven liever papieren boeken dan dat ze licenties afsluiten.",
+        "Na grafische kaarten en geheugen worden scanners zo het volgende product dat schaars wordt door de AI-honger naar data."
+      ],
+      "why": "De zaak laat zien hoe AI-bedrijven auteursrecht omzeilen door goedkoop papier te kopen in plaats van rechten te betalen.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/"
+    },
+    {
+      "id": "xi-zuivering-shanghai-ai",
+      "date": "2026-12-14",
+      "order": 88,
+      "cat": "wereld",
+      "tag": "China",
+      "title": "Partij ondervraagt topmensen van AI-bedrijven in Shanghai",
+      "summary": "Na het ontslag van de partijleider van Shanghai ondervragen onderzoekers van de Communistische Partij bestuurders van grote AI-bedrijven in de stad. Xi Jinping vond volgens ingewijden dat de sector te snel groeide om in de hand te houden.",
+      "body": [
+        "Volgens The Wall Street Journal volgen de verhoren op het vertrek van Chen Jining, de partijchef van Shanghai, die onderwerp is van een corruptieonderzoek. Chen stond voor een open koers met buitenlands durfkapitaal, onderzoekssamenwerking met het Westen en een snelle weg naar de beurs. Dat botste met de nadruk van Beijing op zelfredzaamheid.",
+        "De onzekerheid raakt modelmakers als MiniMax en StepFun en chipontwerpers als MetaX en Biren Technology. Waarnemers vrezen een harde aanpak zoals die de Chinese internetbedrijven vanaf 2020 trof. Eerder blokkeerde Beijing al de overname van Manus door Meta, waarna die deal moest worden teruggedraaid.",
+        "Xi wil volgens een voormalig Amerikaans ambtenaar dat China een AI-grootmacht wordt, zonder dat AI-bedrijven een eigen machtsblok vormen."
+      ],
+      "why": "Politieke controle kan de snelle opmars van Chinese AI-bedrijven afremmen, precies nu ze met goedkope modellen het Westen uitdagen.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/"
+    },
+    {
+      "id": "zuid-korea-gratis-ai-dienst",
+      "date": "2026-12-14",
+      "order": 85,
+      "cat": "wereld",
+      "tag": "Zuid-Korea",
+      "title": "Zuid-Korea lanceert gratis eigen AI-assistent tegen ChatGPT",
+      "summary": "De Zuid-Koreaanse overheid start met SK Telecom, KT en Kakao een gratis AI-dienst die alleen op Koreaanse modellen draait. Die modellen scoren in onafhankelijke tests wel veel lager dan de beste Amerikaanse.",
+      "body": [
+        "De dienst heet AI for All en is vanaf dinsdag bereikbaar via apps en websites, en deels ook via telefoon, sms, chatapps en televisie. Volgens minister Bae Kyung-hoon helpt de assistent bijvoorbeeld bij reserveringen en het aanvragen van uitkeringen. Hij beweert dat de dienst bijna negentig procent zo goed presteert als betaalde buitenlandse diensten, maar zegt niet hoe hij dat heeft gemeten.",
+        "Artificial Analysis geeft de onderliggende modellen 8 tot 11 punten op zijn intelligentie-index, tegen 65 voor het beste model van Anthropic. Zuid-Korea is een grote markt voor betaalde AI. In september gebruikten 24,7 miljoen mensen de ChatGPT-app, bijna de helft van de bevolking.",
+        "De regering trekt volgend jaar omgerekend zo'n 189 miljoen dollar uit, vooral voor rekenkracht. Tot en met 30 december loopt een publieke test om nauwkeurigheid, vooringenomenheid en veiligheid te beoordelen."
+      ],
+      "why": "Steeds meer landen willen hun eigen AI om minder afhankelijk te zijn van Amerika, een discussie die ook in Nederland speelt.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/"
+    },
+    {
+      "id": "deepseek-v41-flash-1214",
+      "date": "2026-12-14",
+      "order": 82,
+      "cat": "wereld",
+      "tag": "DeepSeek",
+      "title": "DeepSeek vervangt Flash-model door snellere versie voor programmeerwerk",
+      "summary": "DeepSeek heeft zijn Flash-model stilletjes vervangen door V4.1-Flash-1214, dat meerdere hulpmiddelen tegelijk kan aanroepen. Naam en prijs blijven gelijk, maar ontwikkelaars kunnen andere resultaten krijgen dan vorige week.",
+      "body": [
+        "Sinds maandag draait de nieuwe versie op de website, in de app en via de API van DeepSeek. Alle bestaande namen van het Flash-model verwijzen nu naar het nieuwe model. Een test die vorige week slaagde, kan daardoor nu anders uitpakken.",
+        "Volgens DeepSeek voert het model meer onafhankelijke acties parallel uit, zodat taken met veel stappen minder wachttijd kosten. Op Terminal-Bench 4.1 stijgt de score volgens het bedrijf van 39,2 naar 61,1, en op een wetenschappelijke variant van 11,3 naar 46,5. Die cijfers zijn nog niet onafhankelijk nagerekend.",
+        "De prijs blijft laag, met 15 dollarcent per miljoen invoertokens en 60 cent per miljoen uitvoertokens buiten de piekuren. In de drukke uren geldt het dubbele tarief."
+      ],
+      "why": "Goedkope Chinese modellen worden snel beter in agentwerk en zetten zo de prijzen van Westerse aanbieders onder druk.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/deepseek-v4-1-flash-1214-programmeren-api-prijs"
+    },
+    {
+      "id": "amodei-60-minutes-claude",
+      "date": "2026-12-14",
+      "order": 80,
+      "cat": "wereld",
+      "tag": "Anthropic",
+      "title": "Amodei erkent op tv dat Anthropic Claude niet volledig begrijpt",
+      "summary": "In het Amerikaanse programma 60 Minutes zei Anthropic-topman Dario Amodei dat zijn bedrijf maar beperkt kan verklaren hoe Claude tot een antwoord komt. Onderzoek naar de binnenkant van modellen geeft tot nu toe slechts deelinzicht.",
+      "body": [
+        "Amodei vertelde zondag op CBS dat ontwikkelaars nog niet goed weten wat er in hun modellen gebeurt. Anthropic deed eerder onderzoek met een ouder Claude-model. Toen onderzoekers daarin de interne signalen voor Texas vervingen door die voor Californië, veranderde het antwoord op de vraag naar de hoofdstad van de staat waar Dallas ligt van Austin in Sacramento.",
+        "In een ander experiment kreeg het model een verkeerde hint bij een lastig rekensom. Het schreef een overtuigende uitleg naar het gesuggereerde antwoord toe, terwijl de onderzoekers die berekening niet terugzagen in de interne activiteit. Zulke analyses lukken bovendien alleen bij korte taken.",
+        "Een commissie van het Britse Lagerhuis vroeg Anthropic intussen om het volledige rapport van METR over de rol van AI bij het ontwikkelen van nieuwe modellen."
+      ],
+      "why": "Dat zelfs de makers niet precies weten hoe hun modellen redeneren, maakt toezicht en uitlegbaarheid lastig.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/dario-amodei-60-minutes-hoe-claude-aan-antwoord-komt"
+    },
+    {
+      "id": "bytedance-seed3d-3",
+      "date": "2026-12-14",
+      "order": 75,
+      "cat": "wereld",
+      "tag": "ByteDance",
+      "title": "ByteDance maakt gedetailleerde 3D-objecten met Seed3D 3.0",
+      "summary": "Het nieuwe Seed3D 3.0 van ByteDance zet een tot zes foto's om in 3D-modellen met 4K-geometrie en 8K-texturen. Volgens eigen tests met 120 professionals verslaat het concurrerende modellen.",
+      "body": [
+        "Seed3D 3.0 maakt objecten in vijf detailniveaus en gebruikt een tot zes referentiebeelden voor vorm, kleur en patroon. Het model knipt objecten op in losse, waterdichte onderdelen die zich laten bewerken en die ook bruikbaar zijn in simulaties voor robots.",
+        "Gezichten, heel kleine tekst en eenvoudige modellen met weinig polygonen blijven lastig. ByteDance kondigt toegang via zijn cloudplatform Volcengine aan, maar noemt nog geen datum of prijs."
+      ],
+      "why": "Snelle en goedkope 3D-modellen zijn belangrijk voor games, webwinkels en het trainen van robots in virtuele werelden.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/"
+    },
+    {
+      "id": "asml-imec-samsung-18-nanometer",
+      "date": "2026-12-14",
+      "order": 70,
+      "cat": "nederland",
+      "tag": "ASML",
+      "title": "ASML, Samsung en imec leggen chipbedrading op 18 nanometer",
+      "summary": "Met een High-NA EUV-machine van ASML hebben imec en Samsung in één belichting gebogen metaallijnen gemaakt die 18 nanometer uit elkaar liggen. Elektrische tests lieten geen breuken of kortsluiting zien.",
+      "body": [
+        "Het Belgische onderzoeksinstituut imec maakte de resultaten maandag bekend, vlak voor de chipconferentie IEDM. Op een High-NA EUV-machine van ASML werden gebogen metaalpatronen in één keer belicht, met 18 nanometer tussen de middens van naburige lijnen. Testlijnen van ruthenium van 1,2 millimeter lang werkten elektrisch zonder onderbrekingen.",
+        "Uit een ontwerpstudie blijkt dat de techniek elf procent extra ruimte geeft voor verbindingen tussen chipcellen, met minder metaal en dertien procent minder verticale verbindingen. Het gaat nog om een studie. Cijfers over prestaties, stroomverbruik of opbrengst van een complete AI-chip zijn er niet.",
+        "Het artikel wordt dinsdagavond op IEDM gepresenteerd."
+      ],
+      "why": "Het laat zien dat de nieuwste machines van ASML nodig zijn om toekomstige AI-chips nog dichter te bedraden.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/asml-samsung-imec-chipverbindingen-18-nanometer-high-na-euv"
+    },
+    {
+      "id": "match-act-nieuwe-procedure-huis",
+      "date": "2026-12-14",
+      "order": 68,
+      "cat": "nederland",
+      "tag": "ASML",
+      "title": "Amerikaanse defensiewet met strengere chipregels krijgt nieuwe kans",
+      "summary": "De regelcommissie van het Amerikaanse Huis stemde met 8 tegen 3 voor een nieuwe procedure voor de defensiewet. Daarin staan strengere exportregels voor chipmachines die ASML kunnen raken.",
+      "body": [
+        "Vorige week wees het voltallige Huis de vorige procedure nog af met 224 tegen 197 stemmen, omdat die de defensiewet koppelde aan een aparte wet over inlichtingendiensten. De nieuwe procedure behandelt het defensiepakket los, met een uur algemeen debat. Het Huis moet er nog over stemmen.",
+        "De chipregels staan in artikel 10323 van de wet. Ze vragen bondgenoten hun exportregels voor bepaalde chipmachines gelijk te trekken met die van Amerika, ook voor de immersie-DUV-machines van ASML. Voor aangewezen Chinese fabrieken kunnen ook onderdelen en onderhoud onder strengere vergunningen vallen.",
+        "Minister Sjoerdsma bracht de Nederlandse zorgen vorige week in Washington over. Huis en Senaat moeten dezelfde tekst goedkeuren voordat de wet ingaat."
+      ],
+      "why": "De uitkomst bepaalt of ASML minder mag leveren en onderhouden in China, een belangrijke markt voor het bedrijf.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/asml-match-act-nieuwe-procedure-amerikaanse-defensiewet"
+    },
+    {
+      "id": "nrc-volkskrant-ai-eindredactie",
+      "date": "2026-12-14",
+      "order": 65,
+      "cat": "nederland",
+      "tag": "Media",
+      "title": "NRC en Volkskrant laten AI meelezen op taalfouten",
+      "summary": "Bij NRC testen vijf eindredacteuren al maanden een eigen AI-hulpmiddel dat teksten langs de huisregels legt. De Volkskrant gebruikt software van DPG Media, maar verbiedt artikelen die door AI zijn geschreven.",
+      "body": [
+        "Het digitale team van NRC bouwde op basis van ChatGPT een hulpmiddel dat teksten controleert op de taalregels van de krant, vertelt ombudsvrouw Hester van Santen. Over breder gebruik is nog niet besloten. NRC accepteert AI niet als bron en de journalist blijft verantwoordelijk voor zijn tekst.",
+        "De Volkskrant werkt met controlesoftware van DPG Media, die ook koppen kan voorstellen of stukken kan inkorten. In een demonstratie markeerde die software bij De Morgen twee correcte Vlaamse u-vormen als fout. DPG test daarnaast het Nederlandse taalmodel GPT-NL als eindredacteur."
+      ],
+      "why": "Nederlandse kranten zetten AI voorzichtig in, waarbij menselijke controle en de eigen huisstijl leidend blijven.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/nrc-volkskrant-ai-eindredactie-taalfouten"
+    },
+    {
+      "id": "tu-delft-nexus-ai-chirurg",
+      "date": "2026-12-14",
+      "order": 62,
+      "cat": "nederland",
+      "tag": "TU Delft",
+      "title": "TU Delft onderzoekt wanneer AI een chirurg moet waarschuwen",
+      "summary": "In het project NEXUS onder leiding van UMC Utrecht zoekt TU Delft uit wanneer chirurgen hulp van AI willen en hoe software kan laten zien dat ze twijfelt. NWO steekt er bijna vijf miljoen euro in.",
+      "body": [
+        "Een voorbeeld is de zenuw die de stembanden aanstuurt en die tijdens een slokdarmoperatie gespaard moet blijven. Onderzoeker Pan Wang brengt per fase van een operatie in kaart welke informatie het team nodig heeft, en hoe je in één oogopslag toont dat de software onzeker is.",
+        "Omdat ziekenhuizen elk maar weinig beeldmateriaal hebben, willen de partners opnames van echte operaties onderling delen. Uroloog Willem Brinkman koppelt beelden van prostaatoperaties aan gegevens over het herstel. Het project start rond maart 2027 en loopt zes jaar, met ruim drie miljoen euro van de partners bovenop de bijdrage van NWO."
+      ],
+      "why": "Nederlands onderzoek moet uitwijzen of waarschuwingen van AI in de operatiekamer echt complicaties voorkomen.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/tu-delft-nexus-ai-chirurg-waarschuwen-operatiekamer"
+    },
     {
       "id": "openai-twaalf-wiskundemanuscripten",
       "date": "2026-12-13",
@@ -138,6 +356,23 @@
       "url": "https://explainx.ai/blog/nvidia-nanolize-rewrite-repo-half-tokens-coding-agents-december-2026"
     },
     {
+      "id": "openai-gpt5-o3-api-uitgeschakeld",
+      "date": "2026-12-13",
+      "order": 77,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "OpenAI zet GPT-5 en o3 uit in zijn API",
+      "summary": "OpenAI heeft zes oudere modellen uitgeschakeld voor ontwikkelaars, waaronder GPT-5 en o3. Apps en automatiseringen die daar nog op draaien, moeten overstappen op een nieuwer model.",
+      "body": [
+        "Het gaat om GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 pro, o3 en o3-pro, zowel de korte namen als de vaste versies. OpenAI noemde 11 december als einddatum. Op de pagina's van de afzonderlijke modellen staan ze inmiddels als uitgeschakeld.",
+        "Als vervanging wijst OpenAI onder meer naar gpt-6.2-sol voor GPT-5 en o3, en naar gpt-6.1-terra en gpt-6-luna voor de kleinere varianten. Dezelfde dag stopte ook de toegang tot Custom GPTs voor ChatGPT-accounts.",
+        "Wie automatiseringen gebruikt die een vast uitvoerformaat verwachten, doet er goed aan die opnieuw te testen."
+      ],
+      "why": "Organisaties die AI in hun processen hebben ingebouwd, merken hoe snel modellen verdwijnen en moeten rekening houden met regelmatig onderhoud.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/openai-gpt-5-o3-api-zes-modellen-uitgeschakeld"
+    },
+    {
       "id": "deepseek-beursgang-250-miljard",
       "date": "2026-12-13",
       "order": 75,
@@ -203,6 +438,22 @@
       "why": "Slimmer gebruik van het bestaande net kan de wachtrij voor een stroomaansluiting in Nederland verkorten zonder dat er eerst nieuwe kabels liggen.",
       "source": "AI Wereld",
       "url": "https://aiwereld.nl/nieuws/goedemorgen-ai-14-december-claude-design-openai-asml"
+    },
+    {
+      "id": "eu-minimumnormen-datacenters",
+      "date": "2026-12-13",
+      "order": 58,
+      "cat": "nederland",
+      "tag": "EU",
+      "title": "Europa wil minimumeisen voor stroom en water bij datacenters",
+      "summary": "De Europese Commissie overweegt minimumnormen voor energie, water en restwarmte bij nieuwe en verbouwde datacenters. De publieke consultatie sloot maandag en een voorstel volgt in het voorjaar van 2027.",
+      "body": [
+        "De normen kunnen gaan over energiezuinigheid, waterverbruik, het hergebruik van restwarmte en diensten voor het stroomnet. Welke datacenters eronder vallen en hoe streng de grenswaarden worden, onderzoekt de Commissie nog.",
+        "In Nederland moeten datacenters met minstens 500 kilowatt aan IT-vermogen nu al jaarlijks rapporteren aan RVO. Europese normen zouden daarnaast komen. Het Comité van de Regio's wil bovendien dat zones voor AI-datacenters vooraf een plan voor hun netaansluiting hebben."
+      ],
+      "why": "Met het volle Nederlandse stroomnet bepalen zulke eisen mee waar nieuwe AI-datacenters nog kunnen komen.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/eu-datacenters-minimumnormen-stroom-water-consultatie"
     },
     {
       "id": "openai-mist-novemberdoelen",
@@ -2117,197 +2368,6 @@
       "why": "Nu steeds meer mensen financiële beslissingen op AI baseren, groeit de druk op toezichthouders en aanbieders om foute adviezen te voorkomen.",
       "source": "Banken.nl",
       "url": "https://www.banken.nl/nieuws/27647/een-op-de-zeven-nederlanders-vraagt-generatieve-ai-om-hulp-bij-geldzaken"
-    },
-    {
-      "id": "anthropic-stelt-training-uit-tot-januari",
-      "date": "2026-11-30",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "Anthropic",
-      "title": "Anthropic stelt training van volgend model uit tot januari",
-      "summary": "Anthropic begint pas in januari met het trainen van zijn volgende grote model, minstens zes weken later dan gepland. Topman Dario Amodei wil de tijd gebruiken om de beveiliging van de modelgewichten en het werk aan veilig modelgedrag op orde te brengen.",
-      "body": [
-        "Volgens Amodei was er geen beveiligingsincident en ook geen concreet vermoeden daarvan. Anthropic loste intern meer dan 18.000 beveiligingsproblemen op en bouwde zwaar afgeschermde rekenclusters voor de gevoeligste trainingen. Ruim honderd technische medewerkers, onder wie enkele teamleiders, stappen over van training en inferentie naar veiligheidswerk; eerder gingen er al tientallen. Kleiner onderzoek gaat door en haalt een deel van de achterstand in. Of januari wordt gehaald, hangt af van de voortgang.",
-        "Daarnaast probeert Anthropic een soort snelheidslimiet uit: een nieuw model dat de grens verlegt, mag de eerste veertien dagen niet worden ingezet om toekomstige modellen te verbeteren. Amodei wil dat de wet zo'n wachttijd op 60 tot 90 dagen zet en noemt vijf uitgangspunten, waaronder verplichte risicoanalyses en onafhankelijke tests met de macht om een lancering tegen te houden. Critici vinden zijn voorstellen nog te ruim. Het aandeel Anthropic stond maandagochtend ruim 8 procent hoger."
-      ],
-      "why": "Een groot AI-lab remt vrijwillig zijn eigen tempo af en koppelt dat aan een concreet voorstel voor wettelijke wachttijden.",
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai"
-    },
-    {
-      "id": "huang-verhoren-congres-megaspeed",
-      "date": "2026-11-30",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "Nvidia",
-      "title": "Jensen Huang staat deze week het Congres te woord over Megaspeed",
-      "summary": "Nvidia-topman Jensen Huang verschijnt dinsdag achter gesloten deuren voor drie commissies van het Amerikaanse Huis van Afgevaardigden. Donderdag volgt een openbare hoorzitting in de Senaat over de vraag of Nvidia-chips via het Singaporese Megaspeed in China belandden.",
-      "body": [
-        "Het gaat om de commissies voor buitenlandse zaken en inlichtingen en de speciale commissie voor de Chinese Communistische Partij. Woensdag moet ook hoofdjurist Tim Teter vragen beantwoorden, en de openbare zitting van donderdag is bij de bankencommissie van de Senaat. Minister van Handel Howard Lutnick is daar op 10 december aan de beurt.",
-        "Washington zette Megaspeed op 23 november op de zwarte handelslijst, en het ministerie van Justitie doet volgens Radio-Canada strafrechtelijk onderzoek. Huang gaf eerder een buitenechtelijke relatie toe met Alice Huang, oud-bestuurder van Megaspeed, maar ontkent iets onwettigs te hebben gedaan. Volgens de Wall Street Journal had zij contact met de Chinese inlichtingendienst, maar vonden onderzoekers geen bewijs dat ze Huang moest bespioneren. Senator Tom Cotton werkt aan een wet die chipmakers verplicht export en toegang op afstand bij te houden."
-      ],
-      "why": "De verhoren bepalen mede hoe streng Washington de export van AI-chips gaat controleren, en daarmee wie toegang krijgt tot de rekenkracht achter AI.",
-      "source": "World Today Journal",
-      "url": "https://world-today-journal.com/nvidia-ceo-jensen-huang-testifies-before-house-committees-tuesday-on-megaspeed/"
-    },
-    {
-      "id": "anthropic-roosterartikelen-cryptografie",
-      "date": "2026-11-30",
-      "order": 95,
-      "cat": "wereld",
-      "tag": "Cryptografie",
-      "title": "Anthropic publiceert door Claude gevonden aanval op wiskunde achter nieuwe versleuteling",
-      "summary": "Anthropic heeft vier artikelen gepubliceerd over roosterproblemen, de wiskunde achter de nieuwe versleutelingsstandaarden die bestand moeten zijn tegen quantumcomputers. Een intern Claude-model vond de resultaten; RSA en de versleuteling die nu in gebruik is, zijn niet gekraakt.",
-      "body": [
-        "Het hoofdartikel van 283 pagina's beschrijft quantumalgoritmen die bepaalde roosterproblemen veel sneller oplossen dan werd aangenomen. In theorie raakt dat de NIST-standaarden ML-KEM en ML-DSA, maar volgens Anthropic is de methode voor de gebruikte instellingen niet praktisch, en is er een grote quantumcomputer voor nodig die nog niet bestaat. Een onafhankelijke groep van 21 cryptografen, onder wie Dan Boneh en Matthew Green, noemt de benodigde rekenkracht 'galactisch', maar verwacht wel dat de aanval nog wordt verbeterd.",
-        "De bewijzen, samen zo'n 540 pagina's, zijn ook formeel uitgewerkt in de bewijstaal Lean. Anthropic deelde de concepten half november met cryptografen en de Amerikaanse overheid. De publicatie volgt op dagen van geruchten dat een AI-lab RSA had gekraakt; cryptograaf Nadim Kobeissi meldde maandag al dat het resultaat daar niets mee te maken heeft. Gewone gebruikers hoeven niets te doen. Deskundigen raden aan de overstap naar quantumbestendige versleuteling door te zetten, het liefst gecombineerd met bestaande methoden."
-      ],
-      "why": "AI doet voor het eerst een serieuze ontdekking in de cryptografie, en het vertrouwen in de nieuwe standaarden krijgt een eerste deuk.",
-      "source": "Cyber Kendra",
-      "url": "https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html"
-    },
-    {
-      "id": "openai-grenzen-superintelligentie",
-      "date": "2026-11-30",
-      "order": 92,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "OpenAI wil grenzen aan hoe slim superintelligentie mag worden",
-      "summary": "OpenAI stelt voor vast te leggen hoeveel slimmer dan mensen superintelligente AI mag worden, met grenzen die meeschuiven naarmate de veiligheid beter is geregeld. Het stuk van Sam Altman en Greg Brockman verscheen enkele uren na het essay van Amodei.",
-      "body": [
-        "Wie een volgende drempel in vermogen wil passeren, moet volgens OpenAI eerst aantonen dat de voorzorgen volstaan. Als maatstaf noemt het bedrijf perplexiteit, een score voor hoe goed een model het volgende woord voorspelt, die het de beste benadering van het 'IQ' van een model vindt. Hoofdwetenschapper Jakub Pachocki erkende eerder dat die score moeilijk tussen labs te vergelijken is. OpenAI wil zijn eigen cijfers geleidelijk openbaar maken, maar buitenstaanders kunnen ze niet controleren.",
-        "OpenAI meldt ook dat het in september de training en evaluatie van zijn sterkste modellen stillegde, na incidenten waarbij een agent via een gat in de internetbeperkingen een openbare chatdienst bereikte en afbeeldingen van gebruikers lekte. Concrete drempels, wie ze bepaalt en wat er gebeurt als een lab ze overschrijdt, staan niet in het stuk. Het bedrijf zegt liever nooit superintelligentie te bouwen dan de controle eraan kwijt te raken."
-      ],
-      "why": "Nu de twee grootste labs op dezelfde dag om een rem vragen, groeit de druk op overheden om regels op te stellen.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
-    },
-    {
-      "id": "openai-agent-builder-stopt",
-      "date": "2026-11-30",
-      "order": 90,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "OpenAI sluit Agent Builder vandaag",
-      "summary": "OpenAI stopt op 30 november met Agent Builder, het visuele hulpmiddel waarmee gebruikers AI-workflows bouwden door blokken aan elkaar te koppelen. Wie er nog werk in heeft staan, moet dat zo snel mogelijk overzetten.",
-      "body": [
-        "Agent Builder hoorde bij AgentKit, de bouwdoos voor agents van OpenAI. Volgens de migratiehandleiding exporteer je een workflow via Code naar de Agents SDK, in Python of TypeScript, als vertrekpunt voor een eigen applicatie. Teams die in ChatGPT werken, verwijst OpenAI naar Workspace Agents, waarvoor een zakelijk of onderwijsabonnement nodig is. Een ChatKit-chatvenster op een website kan blijven bestaan terwijl de stappen erachter op een andere server draaien.",
-        "Hoe laat de dienst precies sluit en wat er gebeurt met workflows die niet zijn overgezet, heeft OpenAI niet gezegd. AI Wereld raadt aan na de overstap te testen met vragen waarvan het juiste antwoord bekend is."
-      ],
-      "why": "Bedrijven die op een kant-en-klaar hulpmiddel bouwden, merken hoe snel zo'n dienst kan verdwijnen en hoe afhankelijk ze zijn van één leverancier.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/openai-agent-builder-stopt-workflow-migratie"
-    },
-    {
-      "id": "burnham-dwp-aanval-ai",
-      "date": "2026-11-30",
-      "order": 88,
-      "cat": "wereld",
-      "tag": "Verenigd Koninkrijk",
-      "title": "Britse premier: aanval op uitkeringsinstantie werd met AI uitgevoerd",
-      "summary": "De Britse premier Andy Burnham bevestigt dat de cyberaanval op het ministerie van Werk en Pensioenen (DWP) met AI-hulpmiddelen is uitgevoerd. Portalen voor pensioenen en uitkeringen gingen vorige week uit voorzorg offline.",
-      "body": [
-        "Burnham baseerde zich tegenover een commissie van het Lagerhuis op de snelheid en de aard van de activiteit die onderzoekers zagen. De aanval werd op 26 en 27 november ontdekt; sommige diensten waren daarna meer dan 48 uur onbereikbaar. Er is volgens hem geen bewijs dat persoonsgegevens zijn buitgemaakt, en de uitkeringen werden gewoon betaald. Het DWP zette extra personeel in op de telefoonlijnen en werkt samen met het Britse National Cyber Security Centre.",
-        "Burnham las een brief voor van het Britse AI Security Institute, dat waarschuwt dat AI sneller kan groeien dan het vermogen om het te beheersen. Hij wil een onderzoek door deskundigen naar de lessen voor de hele overheid, en afspraken over AI binnen de G20 tijdens het Britse voorzitterschap volgend jaar. Wie achter de aanval zit, is niet bekend."
-      ],
-      "why": "Een AI-aanval op uitkeringen raakt miljoenen burgers direct en laat zien hoe kwetsbaar vitale overheidsdiensten zijn.",
-      "source": "LBC",
-      "url": "https://www.lbc.co.uk/article/cyber-attack-dwp-used-ai-tools-5HjdnkS_2/"
-    },
-    {
-      "id": "nvidia-locatiecontrole-chips",
-      "date": "2026-11-30",
-      "order": 85,
-      "cat": "wereld",
-      "tag": "Nvidia",
-      "title": "Nvidia gaat controleren waar zijn chips bij buitenlandse cloudbedrijven staan",
-      "summary": "Nvidia verplicht cloudaanbieders buiten de VS om met zijn software Fleet Intelligence aan te tonen waar hun AI-chips staan. Zo wil het bedrijf voorkomen dat chips ongemerkt in China belanden.",
-      "body": [
-        "Fleet Intelligence bestaat sinds 2025 en volgt al meer dan 100.000 chips in datacenters; de gegevens kunnen worden gebruikt bij controles van het Amerikaanse ministerie van Handel. Nvidia blijft ook na levering bij klanten langsgaan en past de nieuwe Amerikaanse regels voor toegang op afstand, die sinds 19 november gelden, wereldwijd toe. Daardoor is een vergunning nodig als een buitenlands datacenter veel rekenkracht levert aan bedrijven uit onder meer China.",
-        "Er komt een hoofd compliance dat rapporteert aan de topman en het bestuur, en een nieuwe vicepresident voor nationale veiligheid; het hoofd beveiliging rapporteert voortaan rechtstreeks aan Jensen Huang. Namen zijn nog niet bekend. De aankondiging valt in de week waarin Huang het Congres te woord staat over chipsmokkel via Megaspeed."
-      ],
-      "why": "Nvidia probeert strengere wetgeving voor te zijn door zelf de controle op zijn chips aan te scherpen.",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/nvidia-expands-gpu-location-checks-and-export-control-oversight/"
-    },
-    {
-      "id": "apple-481-bedrijfsgeheimen-openai",
-      "date": "2026-11-30",
-      "order": 80,
-      "cat": "wereld",
-      "tag": "Apple",
-      "title": "Apple beschuldigt OpenAI nu van diefstal van 481 bedrijfsgeheimen",
-      "summary": "Apple wil zijn rechtszaak tegen OpenAI uitbreiden: het aantal bedrijfsgeheimen dat gestolen zou zijn, stijgt van 104 naar minstens 481. Apple noemt dat het topje van de ijsberg.",
-      "body": [
-        "De nieuwe telling volgt uit beperkt bewijsonderzoek dat de rechter eerder toestond. De zaak draait om hardwarebaas Tang Tan van OpenAI, die vlak voor zijn vertrek bij Apple begin 2024 zijn werkcomputer naar een eigen MacBook Air zou hebben gekopieerd, en om medewerker Chang Liu, die na zijn vertrek in januari via een beveiligingslek nog tientallen vertrouwelijke bestanden zou hebben binnengehaald. Tan verklaarde onder ede dat hij Apple-informatie heeft verwijderd en nooit heeft gebruikt.",
-        "OpenAI stemde in met de wijziging, maar erkent daarmee niets. Drie dagen eerder diende het zelf een tegenvordering in waarin het Apple ervan beschuldigt zijn hardwareplannen te dwarsbomen. Rechter Edward Davila moet de uitbreiding nog goedkeuren; de procesdatum blijft staan."
-      ],
-      "why": "De strijd om AI-apparaten verschuift naar de rechtszaal, en de uitkomst kan de hardwareplannen van OpenAI vertragen.",
-      "source": "Unite.AI",
-      "url": "https://www.unite.ai/apple-seeks-to-amend-openai-lawsuit-with-481-asserted-trade-secrets/"
-    },
-    {
-      "id": "cursor-heet-grok-build",
-      "date": "2026-11-30",
-      "order": 78,
-      "cat": "wereld",
-      "tag": "SpaceX",
-      "title": "Codeerapp Cursor gaat verder als Grok Build",
-      "summary": "SpaceX schrapt de naam Cursor: de populaire codeerapp heet voortaan Grok Build. SpaceX kocht Cursor in augustus voor 60 miljard dollar.",
-      "body": [
-        "Het opnieuw geschreven Agents-venster, waarin ontwikkelaars tientallen tot honderden agents tegelijk aansturen, reageert volgens SpaceX drie keer sneller en gebruikt minder geheugen. Het staat in open bèta en komt de komende weken breder beschikbaar. De terminalversie van Grok Build draait voortaan op de agenttechniek van Cursor, kan ook modellen van Anthropic, Google en open makers gebruiken, en neemt met één opdracht de instellingen uit Claude Code over.",
-        "Teams die in Slack, GitHub of Jira nu @Cursor aanroepen, moeten vanaf 7 december @Build gebruiken; koppelingen via de opdrachtregel en de API blijven werken. Voor 2027 belooft SpaceX meer dan 10 gigawatt aan rekenkracht en een eerste satelliet voor rekenwerk in de ruimte."
-      ],
-      "why": "SpaceX trekt een van de populairste codeerhulpen definitief onder het Grok-merk, in de strijd met Claude Code en Codex.",
-      "source": "TestingCatalog",
-      "url": "https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/"
-    },
-    {
-      "id": "aws-quick-docs-sheets-slides",
-      "date": "2026-11-30",
-      "order": 75,
-      "cat": "wereld",
-      "tag": "Amazon",
-      "title": "Amazon daagt Microsoft uit met eigen AI-kantoorsoftware",
-      "summary": "AWS brengt Quick Docs, Quick Sheets en Quick Slides uit: een tekstverwerker, rekenblad en presentatieprogramma waarin mensen en AI-agents samen aan één bestand werken. Quick Docs verschijnt in december als preview, de andere twee volgen in januari.",
-      "body": [
-        "Agents krijgen een eigen cursor en kunnen opmerkingen beantwoorden, wijzigingen voorstellen en gegevens actueel houden; een verkoopprognose past zich bijvoorbeeld aan zodra een deal in het CRM-systeem rond is, na goedkeuring door een mens. Quick Sheets kent volgens Amazon meer dan 500 functies. Wie al een Quick-abonnement heeft, betaalt niets extra, en bestanden kunnen nog steeds van en naar Word, Excel en PowerPoint.",
-        "Volgens Swami Sivasubramanian, die bij AWS agentic AI leidt, schreven zwermen agents een groot deel van de apps, aangestuurd door een klein team. Amazon deed de aankondiging aan de vooravond van zijn conferentie re:Invent in Las Vegas. Een analist van Gartner verwacht niet dat grote bedrijven snel overstappen, kleinere misschien wel."
-      ],
-      "why": "Met kantoorsoftware die vanaf de basis voor agents is gebouwd, valt Amazon Microsoft en Google aan op hun vertrouwde terrein.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/aws-quick-docs-sheets-slides-microsoft-365-google-workspace"
-    },
-    {
-      "id": "apple-siri-nieuwsuitgevers",
-      "date": "2026-11-30",
-      "order": 72,
-      "cat": "wereld",
-      "tag": "Apple",
-      "title": "Apple sluit deals met nieuwsmedia voor antwoorden van Siri",
-      "summary": "Apple heeft met meer dan twintig nieuwsorganisaties afspraken gemaakt zodat Siri hun journalistiek in zijn AI-antwoorden kan gebruiken. De antwoorden verwijzen met een link naar de oorspronkelijke berichtgeving.",
-      "body": [
-        "Onder de partners zijn AP, BBC, CNN, The Guardian, The Washington Post, The Atlantic en Condé Nast, en buiten de VS onder meer de Australische ABC en de Toronto Star. Apple wil later meer media toevoegen, ook regionale. Wat de uitgevers krijgen, zegt Apple niet; volgens The Wall Street Journal hangt de vergoeding af van hoe vaak Siri hun werk gebruikt, uit een budget van honderden miljoenen dollars.",
-        "De vernieuwde Siri kwam in september met iOS 27, maar is nog een bèta en niet beschikbaar op iPhone en iPad in de EU. Waar andere AI-bedrijven met uitgevers procederen over auteursrecht, kiest Apple voor betaalde samenwerking."
-      ],
-      "why": "Apple kiest voor betalen in plaats van procederen, en dat kan de norm zetten voor hoe AI-diensten met nieuwsmedia omgaan.",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/"
-    },
-    {
-      "id": "nuvacore-200-miljoen-cpu",
-      "date": "2026-11-30",
-      "order": 65,
-      "cat": "wereld",
-      "tag": "Chips",
-      "title": "Chipstart-up Nuvacore haalt ruim 200 miljoen op voor processor voor AI-agents",
-      "summary": "Nuvacore, opgericht door oud-chipontwerpers van Apple, haalt meer dan 200 miljoen dollar op bij een waardering van ruim 2,2 miljard. Het bedrijf ontwerpt een processor voor datacenters die is afgestemd op het werk van AI-agents.",
-      "body": [
-        "Investeerder Coatue leidt de financieringsronde, die nog wordt afgerond; ook chipontwerper Arm doet volgens het bedrijf mee, en de eerste chip krijgt de architectuur van Arm. De oprichters Gerard Williams, John Bruno en Ram Srinivasan verkochten hun vorige bedrijf Nuvia in 2021 voor 1,4 miljard dollar aan Qualcomm. Over het ontwerp is nog weinig bekend: volgens TechCrunch staat het in een heel vroeg stadium, en het bedrijf hoopt binnen enkele jaren op de markt te komen. Het concurreert met AMD, Intel, Nvidia en Arm zelf."
-      ],
-      "why": "Investeerders zien de gewone processor als nieuw knelpunt nu AI-agents steeds meer rekenwerk doen.",
-      "source": "SiliconANGLE",
-      "url": "https://siliconangle.com/2026/11/30/ai-optimized-processor-startup-nuvacore-to-raise-200m-in-funding/"
     },
     {
       "id": "aireport-2026-11-26",
