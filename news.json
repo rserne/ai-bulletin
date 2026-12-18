@@ -1,6 +1,245 @@
 {
-  "updatedAt": "2026-12-17T06:00:03Z",
+  "updatedAt": "2026-12-18T06:00:04Z",
   "items": [
+    {
+      "id": "staten-klagen-ai-labs-aan",
+      "date": "2026-12-17",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "Rechtszaak",
+      "title": "Vier Amerikaanse staten slepen grote AI-bedrijven voor de rechter",
+      "summary": "Kentucky, New Hampshire, New Mexico en Rhode Island willen dat een rechter de ontwikkeling en lancering van riskante AI-modellen stillegt. Pas als een onafhankelijke toezichthouder de modellen veilig verklaart, mogen ze weer verder.",
+      "body": [
+        "De procureurs-generaal van de vier staten, afkomstig uit beide grote partijen, dienden hun zaak in bij de federale rechtbank in Rhode Island. Op de lijst van gedaagden staan Anthropic, Google, Meta, OpenAI en SpaceX, en daarnaast de Chinese bedrijven Alibaba, DeepSeek, Moonshot AI en Z.ai.",
+        "Volgens de aanklacht bouwen de bedrijven technologie die van zichzelf gevaarlijk is, zonder voldoende vangrails. Overheidsdiensten en inwoners lopen daardoor risico op cyberaanvallen en zelfs op het verlies van menselijke controle. De staten vragen een bevel dat nieuwe hoogrisicomodellen tegenhoudt tot een extern controlesysteem ze heeft goedgekeurd.",
+        "Anthropic laat weten dat het stevig toezicht nodig vindt, maar het oneens is met de beweringen in de zaak. De andere bedrijven reageerden nog niet inhoudelijk."
+      ],
+      "why": "Nu Washington zelf weinig regels stelt, proberen staten via de rechter af te dwingen dat de krachtigste modellen eerst door een onafhankelijke keuring gaan.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+    },
+    {
+      "id": "anthropic-17-miljard-nvidia-chips",
+      "date": "2026-12-17",
+      "order": 96,
+      "cat": "wereld",
+      "tag": "Anthropic",
+      "title": "Anthropic wil 17 miljard dollar lenen voor Nvidia-chips",
+      "summary": "Anthropic praat met geldschieters over een financiering van ongeveer 17 miljard dollar om chips van Nvidia te kopen. Blackstone, Apollo en Goldman Sachs zitten aan tafel en de deal valt naar verwachting begin volgend jaar rond.",
+      "body": [
+        "Het geld moet lopen via het financieringsplatform van 500 miljard dollar dat Nvidia in augustus samen met zes financiële partijen opzette. Klanten kunnen daarmee chips aanschaffen zonder alles meteen zelf te betalen. Anthropic zou de eerste grote afnemer zijn die er gebruik van maakt.",
+        "Het bedrijf wilde zelf niet reageren. Volgens Reuters heeft Anthropic voor de komende jaren al toezeggingen gedaan van in totaal zo'n 895 miljard dollar, vooral voor rekenkracht en datacenters."
+      ],
+      "why": "De race om rekenkracht draait steeds meer op geleend geld, en daarmee groeit ook het financiële risico als de inkomsten achterblijven.",
+      "source": "Reuters via The Star",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports"
+    },
+    {
+      "id": "gemini-live-duplex-1",
+      "date": "2026-12-17",
+      "order": 94,
+      "cat": "wereld",
+      "tag": "Google",
+      "title": "Google brengt spraakmodel uit dat luistert terwijl het praat",
+      "summary": "Google lanceert twee nieuwe modellen voor gesprekken met stem en beeld. Gemini Live Duplex 1 hoeft niet op zijn beurt te wachten en verwerkt wat je zegt en laat zien terwijl het zelf aan het woord is.",
+      "body": [
+        "Beide modellen zijn gebouwd op Gemini 4 Live. Gemini Live 1 is bedoeld voor bedrijven die spraakagents in productie willen nemen, werkt in meer dan zeventig talen en moet betrouwbaarder meerdere stappen met tools achter elkaar uitvoeren. Duplex 1 is vooral op het Engels afgestemd en laat je iemand gewoon onderbreken, zoals in een echt gesprek.",
+        "Op de spraakranglijst van Artificial Analysis staat Duplex 1 bovenaan en Live 1 op de derde plek. Ontwikkelaars kunnen kiezen uit ruim tweeduizend stemmen en krijgen 95 procent korting op invoer die al in de cache staat. Beide modellen zijn te gebruiken in Google AI Studio, en Live 1 draait ook al in de Gemini-app."
+      ],
+      "why": "Spraakassistenten die je kunt onderbreken voelen veel natuurlijker, en dat maakt ze bruikbaarder voor klantenservice en hulp onderweg.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/"
+    },
+    {
+      "id": "micron-ai-geheugen-2027-uitverkocht",
+      "date": "2026-12-17",
+      "order": 92,
+      "cat": "wereld",
+      "tag": "Micron",
+      "title": "Micron heeft al zijn AI-geheugen voor 2027 verkocht",
+      "summary": "Geheugenmaker Micron boekte een recordomzet van 63,6 miljard dollar in één kwartaal, bijna vijf keer zoveel als een jaar eerder. De hele productie van snel HBM-geheugen voor 2027 is al vastgelegd bij klanten, inclusief prijzen.",
+      "body": [
+        "Het eerste kwartaal van het boekjaar 2027 eindigde op 3 december en overtrof de eigen verwachting van 60 tot 63 miljard dollar. Voor het volgende kwartaal rekent Micron op 66,5 tot 69,5 miljard dollar omzet en een brutomarge van ongeveer 87 procent. Het aandeel steeg donderdag ruim 7 procent.",
+        "Kort daarna maakte Micron bekend dat het met een niet genoemde grote klant werkt aan het eerste HBM5-geheugen op maat. Dat nieuwe geheugen vraagt volgens het bedrijf meer dan vijf keer zoveel siliciumschijven als gewoon DRAM met dezelfde opslagcapaciteit."
+      ],
+      "why": "Geheugen is naast chips een van de grootste knelpunten voor AI, en wie nu geen voorraad voor 2027 heeft vastgelegd, staat achteraan in de rij.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/micron-kwartaalcijfers-6361-miljard-ai-geheugen-hbm-uitverkocht-2027"
+    },
+    {
+      "id": "claude-quick-write-dicteren",
+      "date": "2026-12-17",
+      "order": 90,
+      "cat": "wereld",
+      "tag": "Anthropic",
+      "title": "Met Quick Write dicteer je via Claude in bijna elke app",
+      "summary": "De desktopapp van Claude krijgt een dicteerfunctie die werkt in vrijwel elk programma en elke website. Je houdt een toets ingedrukt, spreekt in en Claude maakt er nette tekst van.",
+      "body": [
+        "Quick Write is als bèta beschikbaar op Mac, Windows en Linux. Met een tweede sneltoets laat je Claude een antwoord opstellen of geselecteerde tekst herschrijven. Volgens Anthropic luistert de functie alleen zolang je de toets vasthoudt, maakt ze geen schermafbeeldingen en wordt geen audio bewaard. Wachtwoordvelden en terminals blijven buiten bereik.",
+        "De functie is er voor Free, Pro, Max en Ultra, maar nog niet voor Team en Enterprise. Tegelijk breidt Anthropic de talen uit. Dicteren werkt nu in zestig talen in plaats van 23, en de spraakmodus in vijftig in plaats van vijftien."
+      ],
+      "why": "Spraak wordt zo een gewone manier om met AI door je hele computer te werken, niet alleen in een chatvenster.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
+    },
+    {
+      "id": "physical-intelligence-pi1-robot",
+      "date": "2026-12-17",
+      "order": 88,
+      "cat": "wereld",
+      "tag": "Robotica",
+      "title": "Robotmodel van Physical Intelligence houdt het bijna zeven minuten vol",
+      "summary": "De Amerikaanse start-up Physical Intelligence presenteert π1, een basismodel voor robots. Het voert taken uit die bijna zeven minuten duren, waar de voorganger na 39 seconden ophield.",
+      "body": [
+        "π1 is getraind op robotbewegingen in combinatie met taal, beeld en video. Waar eerdere robot-AI vooral losse klusjes beheerste, zoals een shirt vouwen of groente schillen, mikt dit model op langere reeksen handelingen. Denk aan boodschappen uitpakken, koken of kabelbomen in elkaar zetten.",
+        "Het bedrijf noemt nog geen prijs of datum waarop anderen het model kunnen gebruiken. Wel rijst de vraag of zo'n gespecialiseerd robotmodel het kan bijbenen tegen de snelle algemene agents van de grote AI-labs."
+      ],
+      "why": "Hoe langer een robot zelfstandig kan doorwerken, hoe dichter hij komt bij echt nuttig werk in huis, keuken of fabriek.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/"
+    },
+    {
+      "id": "claude-conjectures-biologie",
+      "date": "2026-12-17",
+      "order": 86,
+      "cat": "wereld",
+      "tag": "Anthropic",
+      "title": "Anthropic deelt honderden biologische hypotheses die AI bedacht",
+      "summary": "Onder de naam Claude Conjectures publiceert Anthropic honderden onderzoeksideeën die AI-agents zelf hebben opgesteld. Onderzoekers die ze toetsen, maken kans op 120.000 dollar aan prijzengeld.",
+      "body": [
+        "De agents spitten wetenschappelijke artikelen en openbare ruwe data door, analyseren DNA-stukken van tot 64.000 baseparen en vergelijken de 3D-structuren van eiwitten. De ideeën lopen uiteen van bijzondere eigenschappen van koralen en een mogelijk nieuw aminozuur tot nieuwe manieren van genbewerking.",
+        "Een bio-ingenieur van Stanford is er enthousiast over. Een bioloog van de Universiteit van Chicago wijst erop dat het echte werk nog in het lab gebeurt, en dat toetsen van een hypothese in de biologie veel tijd en handwerk kost."
+      ],
+      "why": "AI schuift op van het samenvatten van onderzoek naar het bedenken ervan, en de vraag wordt hoeveel van die ideeën in het lab overeind blijven.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/"
+    },
+    {
+      "id": "openai-speaker-uitgesteld",
+      "date": "2026-12-17",
+      "order": 84,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "Eerste apparaat van OpenAI loopt vertraging op",
+      "summary": "De donutvormige AI-speaker van OpenAI komt volgens The Information niet in februari maar op zijn vroegst in maart, en misschien pas in april. Een bron wijt de vertraging aan problemen in de toeleveringsketen.",
+      "body": [
+        "Het apparaat gaat naar verwachting meer dan 300 dollar kosten en wordt nu vooral op zakelijke klanten gericht. Sam Altman en Greg Brockman zouden het hardwareteam opjagen om snel reacties van klanten te verzamelen. Brockman vroeg ontwikkelaars om in elk geval één zakelijke toepassing in te bouwen.",
+        "Aan de prototypes wordt al ruim een jaar gewerkt en dat verloopt niet soepel. Ondertussen voelt OpenAI de druk van Anthropic, dat met zijn focus op bedrijven en programmeren terrein wint."
+      ],
+      "why": "De koerswijziging naar zakelijke klanten laat zien hoe sterk de concurrentie om bedrijven inmiddels de plannen van OpenAI bepaalt.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/"
+    },
+    {
+      "id": "shakespeare-rechtsdocument-1593",
+      "date": "2026-12-17",
+      "order": 82,
+      "cat": "wereld",
+      "tag": "Onderzoek",
+      "title": "AI vindt oudst bekende rechtsstuk met de naam van Shakespeare",
+      "summary": "Met hulp van Claude en GPT-Astra ontdekte een onderzoeker een onbekend gerechtelijk document uit 1593 waarin William Shakespeare wordt genoemd. Het stuk is inmiddels bevestigd door specialisten in de VS en het Verenigd Koninkrijk.",
+      "body": [
+        "De modellen doorzochten ruim 54.000 regels gedigitaliseerde Engelse rechtsstukken in de database Glyph Machina en brachten die in ongeveer een uur terug tot 39 treffers. Daartussen zat een zaak waarin Shakespeare en acteur Richard Burbage samen werden aangeklaagd voor een schuld van 40 pond, waarschijnlijk omdat de theaters wegens de pest dicht waren.",
+        "Daarmee schuift de oudst bekende band tussen de toneelschrijver en Burbage ongeveer anderhalf jaar naar voren. UC Berkeley, de Folger Shakespeare Library en het Britse Nationaal Archief bevestigden de vondst."
+      ],
+      "why": "Het laat zien hoe AI historici helpt om in enorme, slecht leesbare archieven vondsten te doen die anders jaren handwerk zouden kosten.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/"
+    },
+    {
+      "id": "ai-cyberaanvallen-allstate-ministeries",
+      "date": "2026-12-17",
+      "order": 80,
+      "cat": "wereld",
+      "tag": "Cyberveiligheid",
+      "title": "Golf van vermoedelijke AI-cyberaanvallen houdt aan",
+      "summary": "Verzekeraar Allstate meldt dat vermoedelijk door AI aangestuurde aanvallen al weken zijn systemen ontregelen. Ook het Amerikaanse ministerie van Buitenlandse Zaken haalde systemen offline en het ministerie van Justitie bevestigt dat het doelwit was.",
+      "body": [
+        "Allstate schrijft in een melding aan de beurswaakhond dat de aanvallen op 18 november voor het eerst werden opgemerkt. Bij Buitenlandse Zaken ging het volgens Reuters om een mogelijk beveiligingsincident, waarna een deel van de systemen werd uitgezet.",
+        "Inmiddels zijn zo'n tachtig Amerikaanse overheidsdiensten getroffen, onder wie NASA en het ministerie van Energie. De aanvallers misbruiken een lek in de webserversoftware IIS van Microsoft dat op 9 december openbaar werd."
+      ],
+      "why": "De aanvallen tonen hoe snel AI-gereedschap een bekend lek kan omzetten in een brede aanval op bedrijven en overheden tegelijk.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/"
+    },
+    {
+      "id": "gpt-astra-aanval-elliptische-krommen",
+      "date": "2026-12-17",
+      "order": 78,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "Chinese wiskundige bedenkt met GPT-6.3 Astra een aanval op versleuteling",
+      "summary": "Een wiskundige van de Tsinghua-universiteit zegt dat hij met hulp van GPT-6.3 Astra een nieuw algoritme heeft gevonden tegen de versleuteling achter websites en bitcoin. In de praktijk is de methode nog veel te traag om echt schade aan te richten.",
+      "body": [
+        "Kaiyi Zhang gebruikte het model in Codex om een klassiek algoritme te ontwikkelen voor het discrete-logaritmeprobleem op elliptische krommen. Op dat wiskundige probleem rust een groot deel van de beveiliging van het internet en van cryptomunten.",
+        "Op de gangbare krommen van 256 bits doet de methode het niet beter dan bestaande technieken. Cryptograaf Chris Peikert van de Universiteit van Michigan noemt het resultaat in theorie wel erg sterk."
+      ],
+      "why": "Als AI wiskundigen helpt om aan de fundamenten van versleuteling te morrelen, moet de beveiligingswereld eerder rekening houden met verrassingen.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
+    },
+    {
+      "id": "cbs-ai-gebruik-bedrijven-verdubbeld",
+      "date": "2026-12-17",
+      "order": 100,
+      "cat": "nederland",
+      "tag": "CBS",
+      "title": "Aantal Nederlandse bedrijven met AI ruim verdubbeld",
+      "summary": "Ongeveer 140.000 bedrijven in Nederland gebruiken inmiddels AI, ruim twee keer zoveel als een jaar eerder. Dat blijkt uit voorlopige cijfers van het CBS over 2026.",
+      "body": [
+        "De sterkste groei zit bij de kleinste bedrijven. Het aantal bedrijven met twee tot tien werkzame personen dat AI gebruikt, steeg van 42.000 naar 102.000. In de ICT-sector werkt nu 80 procent met AI, tegen 59 procent een jaar eerder. In de zorg, de industrie en de handel steeg het aandeel van ongeveer een kwart naar zo'n vier op de tien.",
+        "Grote bedrijven lopen nog altijd voorop. Bijna negen op de tien gebruiken AI, bij kleine bedrijven is dat minder dan vier op de tien. De meeste bedrijven zetten AI in voor marketing, administratie en boekhouding."
+      ],
+      "why": "AI is in één jaar doorgedrongen tot het Nederlandse mkb, en daarmee worden vragen over kennis, veiligheid en kosten ook voor kleine ondernemers urgent.",
+      "source": "AI Insider",
+      "url": "https://aiinsider.nl/nieuws/cbs-ai-gebruik-bedrijven-ruim-verdubbeld-2026/"
+    },
+    {
+      "id": "nxp-model-hardware-standard",
+      "date": "2026-12-17",
+      "order": 96,
+      "cat": "nederland",
+      "tag": "NXP",
+      "title": "NXP verkent standaard waarmee AI-agents machines aansturen",
+      "summary": "Chipmaker NXP onderzoekt of AI-assistenten via één standaard machines van verschillende merken kunnen bedienen. Het gaat om de Model Hardware Standard van Anthropic, Arm en onderzoekscentrum HHMI Janelia.",
+      "body": [
+        "De standaard beschrijft hoe een apparaat aan software doorgeeft wat het kan en welke opdrachten het accepteert. Arm brengt daarvoor Device Connect in, waarmee beheerders bepalen welke agents mogen verbinden en welke opdrachten zijn toegestaan. De veiligheidsgrenzen worden op het apparaat zelf bewaakt.",
+        "Bij robotbouwer Universal Robots schreef een AI-agent al een programma voor een robotarm. NXP kijkt of de standaard in zijn eIQ-software past, maar noemt nog geen chip. Concurrent Infineon en AWS werken er al mee. In de eerste helft van 2027 moet de standaard open source worden."
+      ],
+      "why": "Als agents straks fabrieksmachines, kassen en magazijnen direct kunnen aansturen, wil een Nederlandse chipreus als NXP daar vanaf het begin bij zijn.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/nxp-anthropic-arm-ai-agents-machines-robotarm"
+    },
+    {
+      "id": "postnl-ai-kerstinkopen",
+      "date": "2026-12-17",
+      "order": 92,
+      "cat": "nederland",
+      "tag": "PostNL",
+      "title": "Bijna de helft van de Nederlanders laat AI meehelpen bij kerstinkopen",
+      "summary": "Uit een peiling van PostNL blijkt dat 48 procent van de consumenten AI gebruikt voor feestdagaankopen of dat van plan is. De meesten zetten het in om prijzen te vergelijken, niet om cadeau-ideeën te zoeken.",
+      "body": [
+        "PostNL ondervroeg ruim duizend consumenten in de week tussen Black Friday en pakjesavond. Van wie AI gebruikt of overweegt, wil 51 procent vooral prijzen vergelijken, 39 procent producten naast elkaar zetten en 36 procent inspiratie voor cadeaus opdoen.",
+        "Van de mensen die al eerder met AI online winkelden, zegt 41 procent dat het advies een belangrijke of zelfs doorslaggevende rol speelde. PostNL verwacht dat de kwaliteit van de bezorging straks meeweegt in welke winkel een AI-assistent aanraadt."
+      ],
+      "why": "Als AI-assistenten bepalen waar mensen kopen, moeten webwinkels niet alleen klanten maar ook de algoritmes van chatbots overtuigen.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/postnl-ai-kerstinkopen-prijzen-vergelijken-cadeaus"
+    },
+    {
+      "id": "aireport-2026-12-17",
+      "date": "2026-12-17",
+      "order": 10,
+      "cat": "aireport",
+      "tag": "Podcast",
+      "title": "ChatGPT Skydive is magisch + Wietse noemt 2027 het kanteljaar",
+      "summary": "Alexander en Wietse zijn onder de indruk van Skydive, waarmee ChatGPT je computer bedient. Ook noemt Wietse 2027 het jaar waarin alles kantelt.",
+      "body": [
+        "Wietse koppelde Claude aan de sensoren in een gebouw en vroeg het model om zelf iets te bedenken. Dat leverde vijftig automatische handelingen op, waaronder een knop aan de muur die bij twee keer drukken een berichtje stuurt met het verzoek om koffie te brengen. Voor Wietse is het een klein voorproefje van iets veel groters."
+      ],
+      "source": "AI Report",
+      "url": "https://ai-report.beehiiv.com/podcast/s/aireport/chatgpt_skydive_is_magisch_wietse_noemt_2027_het_kanteljaar"
+    },
     {
       "id": "google-titanium-cybermodel",
       "date": "2026-12-16",
@@ -2194,116 +2433,6 @@
       "why": "AI is in een jaar tijd van iets voor jongeren uitgegroeid tot een hulpmiddel dat ook ouderen massaal gebruiken.",
       "source": "AI Wereld",
       "url": "https://aiwereld.nl/nieuws/cbs-ai-gebruik-55-tot-65-jaar-nederland-2026"
-    },
-    {
-      "id": "huang-senaat-erkent-smokkel",
-      "date": "2026-12-03",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "Nvidia",
-      "title": "Huang erkent in de Senaat dat Nvidia-chips naar China worden gesmokkeld",
-      "summary": "Jensen Huang heeft in zijn eerste openbare verhoor sinds het schandaal erkend dat computers met Nvidia-chips naar China worden gesmokkeld. Volgens de Nvidia-topman kan geen enkel bedrijf dat in zijn eentje tegenhouden.",
-      "body": [
-        "Het verhoor bij de bankencommissie van de Senaat duurde ruim drie uur. Huang wees op een ingewikkelde keten van computerbouwers, datacenters en cloudaanbieders, maar zei niet te weten van interne onderzoeken waaruit zou blijken dat het Singaporese Megaspeed chips naar China doorsluisde. Over Alice Huang, voormalig topvrouw bij Megaspeed, zei hij dat hij haar nooit vertrouwelijke informatie gaf en haar niet als Chinese spion ziet. Hij bood excuses aan voor buitenechtelijke affaires.",
-        "Senator Elizabeth Warren verweet hem publiek en beleggers te hebben voorgelogen, en de Republikein Pete Ricketts wil de bestuursleden van Nvidia dagvaarden. Huang wees op een nieuwe functie van hoofd naleving, een bestuurscommissie voor exportcontrole en technologie om chips te volgen. De commissie gaf voorzitter Tim Scott toestemming handelsminister Howard Lutnick te dagvaarden als die op 17 december niet verschijnt. Het aandeel Nvidia stond donderdagmiddag 1,3 procent lager."
-      ],
-      "why": "Het verhoor is pas het begin: de Democraten nemen in januari beide Kamers over en willen het onderzoek naar de chipexport verder opvoeren.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
-    },
-    {
-      "id": "techreuzen-postkwantum-bitcoin-keldert",
-      "date": "2026-12-03",
-      "order": 95,
-      "cat": "wereld",
-      "tag": "Cyberveiligheid",
-      "title": "Techreuzen dringen aan op nieuwe versleuteling, bitcoin keldert",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI en Oracle roepen in een gezamenlijke verklaring op zo snel mogelijk over te stappen op versleuteling die bestand is tegen quantumcomputers. De koers van bitcoin zakte daarna met ruim 11 procent naar het laagste niveau in meer dan twee jaar.",
-      "body": [
-        "De verklaring volgde op een oproep van de NSA, die zich baseert op bevindingen die AI-bedrijven vertrouwelijk met de overheid deelden. Welke bedrijven en welke methoden het betreft, is niet bekend. Cloudflare-topman Matthew Prince liet op X weten dat zijn bedrijf over iets is ingelicht en noemde het een grote zaak, zonder details te geven.",
-        "Bitcoin dook donderdag onder de 54.000 dollar en binnen een etmaal werd voor bijna 1,8 miljard dollar aan cryptoposities gedwongen gesloten. Aandelen van beveiligers als Cloudflare, CrowdStrike en Palo Alto Networks stegen juist fors. Volgens de Amerikaanse diensten is er geen directe, wijdverbreide dreiging voor bestaande versleuteling, en overheid noch bedrijven hebben aangetoond dat cryptomunten nu gevaar lopen."
-      ],
-      "why": "Dat de grootste techbedrijven samen aandringen, zet organisaties wereldwijd onder druk om hun overstap naar nieuwe versleuteling te versnellen.",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/12/03/bitcoin-plummets-more-than-10-as-tech-giants-and-nsa-issue-encryption-warnings/"
-    },
-    {
-      "id": "cognition-78-miljard",
-      "date": "2026-12-03",
-      "order": 88,
-      "cat": "wereld",
-      "tag": "Cognition",
-      "title": "Cognition, maker van codeeragent Devin, nu 78 miljard dollar waard",
-      "summary": "Het Amerikaanse Cognition heeft ruim 3 miljard dollar opgehaald bij een waardering van 78 miljard dollar. Drie maanden geleden werd het bedrijf achter codeeragent Devin nog op 48 miljard geschat.",
-      "body": [
-        "Het is al de derde financieringsronde dit jaar: in mei haalde Cognition 1 miljard op bij een waardering van 26 miljard, in september volgde 2 miljard. Onder de investeerders zijn Founders Fund, General Catalyst, Lightspeed, Khosla Ventures en Avenir. De jaaromzet op basis van het huidige tempo zou zijn gestegen van bijna 900 miljoen dollar in september naar meer dan 1,4 miljard.",
-        "Klanten zijn onder meer Nvidia, Citigroup en kledingketen Gap. De concurrentie is fel: SpaceX kocht in augustus rivaal Cursor voor 60 miljard dollar en benaderde kort daarna ook Cognition, dat daar niet op inging."
-      ],
-      "why": "De snelle opeenvolging van rondes laat zien hoeveel beleggers verwachten van AI die zelfstandig software schrijft.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
-    },
-    {
-      "id": "google-medgemma-2",
-      "date": "2026-12-03",
-      "order": 80,
-      "cat": "wereld",
-      "tag": "Google",
-      "title": "Google brengt open medisch AI-model uit dat ook offline op een telefoon werkt",
-      "summary": "Google heeft MedGemma 2 uitgebracht, een open model waarmee ontwikkelaars medische AI-toepassingen kunnen bouwen. Een kleine versie draait volledig offline op telefoons, tablets en laptops.",
-      "body": [
-        "MedGemma 2 is gebouwd op Gemma 4 en getraind met extra klinische kennis. De grotere versie telt 26 miljard parameters, waarvan er per berekening ongeveer 4 miljard actief zijn, en is bedoeld voor servers. Ontwikkelaars kunnen er tools mee maken die patiëntdossiers raadplegen, klinische scores berekenen en verwijzen naar richtlijnen of wetenschappelijke literatuur.",
-        "Op Googles eigen tests scoort het model beter dan het gewone Gemma 4, maar de beste commerciële modellen haalt het op sommige onderdelen niet. Wie het gebruikt, moet zelf goedkeuring van toezichthouders regelen. De eerste MedGemma werd sinds vorig jaar ruim 10 miljoen keer gedownload, met toepassingen in onder meer Kenia, Oeganda en India."
-      ],
-      "why": "Een medisch model dat zonder internet werkt, kan AI-hulp bereikbaar maken in ziekenhuizen en regio's met weinig verbinding of strenge privacyeisen.",
-      "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
-    },
-    {
-      "id": "minimax-m4",
-      "date": "2026-12-03",
-      "order": 78,
-      "cat": "wereld",
-      "tag": "MiniMax",
-      "title": "Chinees MiniMax lanceert reuzenmodel M4",
-      "summary": "Het Chinese AI-bedrijf MiniMax heeft M4 gelanceerd, een model dat zowel tekst als beeld verwerkt. Het telt 2,74 biljoen parameters, waarvan er per stap 66 miljard actief zijn, en kan een miljoen tokens tegelijk verwerken.",
-      "body": [
-        "M4 is te gebruiken via de eigen diensten van MiniMax, voor 0,80 dollar per miljoen invoertokens en 3,10 dollar per miljoen uitvoertokens. Volgens het bedrijf is het het beste open model op een ranglijst voor AI-agents, maar die cijfers zijn nog niet onafhankelijk gecontroleerd. De gewichten worden over enkele weken openbaar, na interne en externe veiligheidstests; onder welke licentie is nog niet bekend. In de publieke versie zijn de vaardigheden voor cyberaanvallen afgezwakt; een aparte versie is alleen bedoeld voor gescreende beveiligingsinstellingen."
-      ],
-      "why": "Chinese labs blijven ondanks de chipbeperkingen zeer grote modellen uitbrengen die ze ook openbaar willen maken.",
-      "source": "AI Compass",
-      "url": "https://ashutoshai.com/ai-compass/2026/12/03/"
-    },
-    {
-      "id": "baseten-3-miljard",
-      "date": "2026-12-03",
-      "order": 72,
-      "cat": "wereld",
-      "tag": "Baseten",
-      "title": "Baseten haalt 3 miljard dollar op voor het draaien van AI-modellen",
-      "summary": "Baseten, dat bedrijven helpt AI-modellen te draaien nadat ze zijn getraind, heeft 3 miljard dollar opgehaald bij een waardering van 30 miljard dollar. In juni was het bedrijf nog 13 miljard waard.",
-      "body": [
-        "De ronde werd geleid door Sands Capital en Altimeter Capital; ook Nvidia en CapitalG, het investeringsfonds van Alphabet, doen mee. Baseten huurt rekenkracht bij meer dan twintig cloudaanbieders en telt onder meer Canva, Coinbase, HubSpot en Cognition tot zijn klanten. Volgens het bedrijf is de omzet sinds juni verdrievoudigd. Het geld gaat naar extra infrastructuur en nieuwe diensten, zoals het bijtrainen van open modellen en het afgeschermd uitvoeren van AI-agents."
-      ],
-      "why": "Nu AI op grote schaal wordt gebruikt, verschuift het grote geld van het trainen naar het draaien van modellen.",
-      "source": "Securities.io",
-      "url": "https://www.securities.io/baseten-raises-3-billion-series-g-at-a-30-billion-valuation/"
-    },
-    {
-      "id": "asml-europese-ai-alliantie-parijs",
-      "date": "2026-12-03",
-      "order": 60,
-      "cat": "nederland",
-      "tag": "ASML",
-      "title": "ASML sluit zich aan bij Europese AI-alliantie in Parijs",
-      "summary": "ASML is een van acht Europese industriebedrijven die op een top in het Élysée hebben afgesproken samen te werken om de AI-race met de VS en China bij te benen. Premier Rob Jetten zat de bijeenkomst samen met president Macron voor.",
-      "body": [
-        "Naast ASML doen Airbus, BMW, Ericsson, Mistral AI, Nokia, SAP en Siemens mee. ASML gaat met Mistral AI werken aan Europese rekenkracht voor geavanceerde AI-modellen en helpt samen met Airbus, BMW en Siemens grote ontwerpcentra op te zetten voor AI-chips voor auto's, vliegtuigen en robots. ASML is al de grootste aandeelhouder van Mistral.",
-        "Het Élysée schat dat de projecten de Europese economie tegen 2030-2035 tot 150 miljard euro per jaar kunnen opleveren, maar de bedrijven noemden geen bedragen of tijdpaden. Commissievoorzitter Ursula von der Leyen riep op vooral te investeren waar Europa het meest afhankelijk is van anderen."
-      ],
-      "why": "Europa probeert met zijn grootste industriebedrijven minder afhankelijk te worden van Amerikaanse en Chinese AI, met ASML in een sleutelrol.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/03/eight-european-groups-agree-in-paris-to-collaborate-to-win-the-ai-race"
     },
     {
       "id": "aireport-2026-12-03",
