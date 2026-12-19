@@ -1,6 +1,234 @@
 {
-  "updatedAt": "2026-12-18T06:00:04Z",
+  "updatedAt": "2026-12-19T05:58:49Z",
   "items": [
+    {
+      "id": "gemini-helium",
+      "date": "2026-12-18",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "Google",
+      "title": "Google lanceert Gemini Helium, snel en goedkoop werkpaard voor agents",
+      "summary": "Google brengt wereldwijd Gemini Helium uit, een vlot model voor dagelijkse taken, programmeerwerk en agents die naast elkaar draaien. Op de zwaarste denkstand scoort het even hoog als Claude Opus 5.5, voor ongeveer een derde van de kosten per taak.",
+      "body": [
+        "Helium wordt het standaardmodel van de nieuwe Gemini-agent en kan ook als hulpje naast grotere modellen zoals Gemini 4 Neon werken. Het model leest tot een miljoen tokens in één keer en kost 1,50 dollar per miljoen invoertokens en 7,50 dollar per miljoen uitvoertokens. Daarmee maakt het de even dure voorganger Gemini 4 Hydrogen grotendeels overbodig.",
+        "Op de Intelligence Index van Artificial Analysis haalt Helium op de hoogste stand 55 punten, net als Opus 5.5, terwijl een taak gemiddeld 3,80 dollar kost tegenover bijna 12 dollar bij Anthropic. Op vrijwel alle tests verslaat het Hydrogen ruim. Er is wel een keerzijde, want het model verzint vaker dingen dan zijn voorganger.",
+        "Iedereen kan Helium gebruiken in de Gemini-app. Ontwikkelaars vinden het in de Gemini API, AI Studio en Antigravity, en abonnees van AI Pro en Ultra krijgen het in de AI-modus van Google Zoeken."
+      ],
+      "why": "De prijs van topprestaties zakt snel, waardoor bedrijven zware AI-taken voortaan veel goedkoper kunnen laten uitvoeren.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
+    },
+    {
+      "id": "gpt-live-1-2",
+      "date": "2026-12-18",
+      "order": 98,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "ChatGPT kijkt, luistert en praat tegelijk met GPT-Live-1.2",
+      "summary": "OpenAI vervangt de geavanceerde spraakmodus van ChatGPT door GPT-Live-1.2. Het nieuwe model verwerkt live video en gedeelde schermen en reageert meteen op wat het ziet en hoort.",
+      "body": [
+        "GPT-Live-1.2 is vanaf nu het standaard spraakmodel voor Plus, Pro, Business en Enterprise, in ChatGPT, Codex en Dots. Gratis gebruikers en Go-abonnees krijgen een lichtere versie, GPT-Live-1.2 Quip. Voor lastige vragen schakelt het model een groter model in, terwijl het gesprek gewoon doorloopt. ChatGPT krijgt er bovendien vijftien stemmen bij, goed voor 41 stemmen in 11 talen.",
+        "Ontwikkelaars kunnen via de API nu video in twee richtingen tegelijk gebruiken en met een nieuwe instelling bepalen hoe snel het model antwoordt. Volgens OpenAI wint het model op vier van de vijf spraaktests van de concurrentie, waaronder Gemini Live Duplex 1.",
+        "OpenAI noemt zelf ook de zwakke plekken. Het model mist soms snelle bewegingen, leest kleine tekst verkeerd en zegt af en toe dat een stap is gedaan die in werkelijkheid is overgeslagen."
+      ],
+      "why": "Na Google en Meta zet nu ook OpenAI vol in op assistenten die live meekijken, en dat maakt spraak een serieus alternatief voor typen.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+    },
+    {
+      "id": "mistral-5-flash-nano",
+      "date": "2026-12-18",
+      "order": 96,
+      "cat": "wereld",
+      "tag": "Mistral",
+      "title": "Mistral levert het sterkste open model van buiten China",
+      "summary": "Het Franse Mistral brengt vroege versies uit van Mistral 5 Flash en Mistral 5 Nano, met openbare gewichten. Flash is volgens Artificial Analysis nu het beste open model dat niet uit China komt.",
+      "body": [
+        "Flash telt 422 miljard parameters, waarvan er per stap 24 miljard actief zijn. Nano is kleiner, met 95 miljard parameters en ongeveer 7 miljard actief. Beide modellen begrijpen tekst en beeld, lezen tot een miljoen tokens in en volgen tien weken na Large 4 al op. Flash scoort 40 punten op de Intelligence Index, veertien meer dan Large 4. Alleen Kimi K3.1 Pro en DeepSeek V4.1 Flash staan bij de open modellen hoger.",
+        "Via de API kost Flash 0,21 dollar per miljoen invoertokens en 0,60 dollar per miljoen uitvoertokens, en Nano de helft. De gewichten staan op Hugging Face onder een aangepaste MIT-licentie. Cloudaanbieders en bedrijven met meer dan een miljard dollar omzet moeten wel een aparte overeenkomst sluiten.",
+        "Bij lastig programmeerwerk en agenttaken blijft Mistral achter bij de beste gesloten modellen uit de Verenigde Staten. Het bedrijf haalde in september nog 3 miljard euro op bij een waardering van meer dan 21 miljard euro."
+      ],
+      "why": "Europa krijgt hiermee een concurrerend open model dat bedrijven zelf kunnen draaien, zonder afhankelijk te zijn van Amerikaanse of Chinese aanbieders.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/"
+    },
+    {
+      "id": "microsoft-kwantumveilig-2027",
+      "date": "2026-12-18",
+      "order": 94,
+      "cat": "wereld",
+      "tag": "Microsoft",
+      "title": "Microsoft vervroegt overstap op kwantumveilige versleuteling vanwege AI",
+      "summary": "Microsoft wil zijn belangrijkste producten en diensten eind 2027 al kwantumveilig versleutelen, twee jaar eerder dan gepland. Het bedrijf vreest dat AI nieuwe manieren vindt om de wiskunde achter huidige versleuteling te kraken.",
+      "body": [
+        "Eerder mikte Microsoft op 2029. Eind januari volgt een uitgebreidere planning. Het bedrijf sluit zich ook aan bij de Post-Quantum Cryptography Alliance van de Linux Foundation en wil een standaard waarmee bedrijven met een simpele instelling van algoritme kunnen wisselen.",
+        "De haast komt niet uit de lucht vallen. Een wiskundige van de Tsinghua-universiteit bedacht met hulp van GPT-6.3 Astra een theoretische aanval op versleuteling met elliptische krommen. Die aanval is nu nog te traag om echt te gebruiken. OpenAI en Anthropic meldden begin december al dat hun nog niet uitgebrachte modellen zwakke plekken vonden in versleuteling op internet.",
+        "Ook Amerikaanse veiligheidsdiensten waarschuwden deze maand voor het risico. Ze zien geen acuut gevaar, maar volgens de NSA verzamelen tegenstanders nu al versleutelde gegevens om die later te ontcijferen."
+      ],
+      "why": "Als zelfs Microsoft zijn planning omgooit, moeten ook andere organisaties hun overstap naar nieuwe versleuteling sneller regelen.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"
+    },
+    {
+      "id": "perplexity-for-engineering",
+      "date": "2026-12-18",
+      "order": 92,
+      "cat": "wereld",
+      "tag": "Perplexity",
+      "title": "Perplexity stapt in de strijd om AI-programmeurs",
+      "summary": "Met Perplexity for Engineering lanceert Perplexity eigen programmeeragents, als concurrent van Claude Code en Codex. Gebruikers kunnen per taak modellen van verschillende makers combineren.",
+      "body": [
+        "De agents draaien in de cloud van Perplexity, maar voeren hun werk uit op de computers die de gebruiker koppelt, zoals een Mac of een server. Op een server die altijd aanstaat, gaat het werk door als de laptop dicht is. Je kunt bijvoorbeeld een model van Anthropic laten plannen, een model van OpenAI laten bouwen en een derde model de wijzigingen laten controleren.",
+        "De agents lezen bestaande instructiebestanden zoals AGENTS.md en CLAUDE.md en werken samen met Linear, Sentry en Vercel. Vaste agents kunnen een rol op zich nemen, zoals codereviewer of releasemanager. De dienst zit in de abonnementen Pro, Max, Enterprise Pro en Enterprise Max."
+      ],
+      "why": "De markt voor programmeeragents raakt steeds voller, en Perplexity onderscheidt zich door niet aan één modelmaker vast te zitten.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/"
+    },
+    {
+      "id": "inkling-interaction-thinking-machines",
+      "date": "2026-12-18",
+      "order": 90,
+      "cat": "wereld",
+      "tag": "Thinking Machines",
+      "title": "AI van Mira Murati praat, luistert en kijkt tegelijk mee",
+      "summary": "Thinking Machines Lab, het bedrijf van oud-OpenAI-topvrouw Mira Murati, laat een eerste groep gebruikers Inkling Interaction uitproberen. Het model luistert, praat en kijkt tegelijk naar je scherm, zodat je het halverwege een zin kunt bijsturen.",
+      "body": [
+        "In demo's zwijgt een AI-bijlesdocent terwijl een leerling nadenkt en grijpt hij pas in bij een fout. Een andere demo toont een assistent die tijdens een gesprek tussen arts en patiënt stilletjes aantekeningen maakt. Terwijl het gesprek doorloopt, kan het model met hulp van een tweede model ook iets bouwen, zoals een grafiek.",
+        "De makers zijn open over de beperkingen. De openbare test ziet maar één schermbeeld per seconde, waardoor snelle klikken soms ontbreken en kleine tekst tot verzonnen woorden leidt. Alleen volwassenen in de Verenigde Staten met een geverifieerde betaalmethode kunnen meedoen, gratis en met maximaal vijftien gesprekken van zes minuten per dag. Het bedrijf slaat de gesprekken op, maar zegt er geen modellen mee te trainen."
+      ],
+      "why": "Na maanden stilte laat Murati zien waar haar goed gefinancierde lab op inzet, en dat is AI die meedenkt op het moment zelf.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/mira-murati-inkling-interaction-ai-scherm-meekijken"
+    },
+    {
+      "id": "ftc-omgekeerde-acquihires",
+      "date": "2026-12-18",
+      "order": 88,
+      "cat": "wereld",
+      "tag": "Mededinging",
+      "title": "VS gaan strenger kijken naar overnames van AI-talent",
+      "summary": "De Amerikaanse mededingingstoezichthouders FTC en het ministerie van Justitie leggen vast hoe ze deals beoordelen waarbij techreuzen de technologie en de sleutelmensen van een AI-start-up binnenhalen. Zulke deals kunnen gewoon als overname gelden en moeten dan vooraf gemeld worden.",
+      "body": [
+        "Grote techbedrijven kopen AI-start-ups steeds vaker niet op, maar nemen een licentie op hun technologie en nemen het belangrijkste personeel over. De start-up blijft dan op papier bestaan. Volgens de nieuwe beleidsverklaring kijken de toezichthouders naar het geheel. Krijgt de koper rechten op de technologie en verhuizen ook de mensen die die technologie kennen, dan geldt de deal meestal als overname van bezittingen.",
+        "Ligt de waarde boven de meldgrens van 133,9 miljoen dollar, dan moeten de partijen de deal melden en normaal dertig dagen wachten. De FTC beschrijft een recente deal met een bedrijf dat aan superintelligentie werkt, die eerst niet was gemeld. Een bekend voorbeeld van dit soort constructies is de deal uit 2024 waarbij Microsoft de oprichters van Inflection binnenhaalde."
+      ],
+      "why": "De truc om toezicht te omzeilen door talent in plaats van bedrijven te kopen, werkt in de Verenigde Staten niet meer vanzelf.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/vs-ftc-ai-overnames-personeel-licenties-microsoft-inflection"
+    },
+    {
+      "id": "meta-muse-realtime-voice",
+      "date": "2026-12-18",
+      "order": 86,
+      "cat": "wereld",
+      "tag": "Meta",
+      "title": "Meta stelt spraakmodel van zijn assistent open voor ontwikkelaars",
+      "summary": "Ontwikkelaars kunnen nu Muse Realtime Voice gebruiken, het spraakmodel achter Meta's assistent MUSE. Het kost 2 dollarcent per verbonden minuut.",
+      "body": [
+        "Het model luistert en antwoordt direct met spraak en kan blijven praten terwijl op de achtergrond een tekstmodel of eigen agent het echte werk doet, zoals het opzoeken van tarieven. Er zijn meer dan tweehonderd stemmen en ontwikkelaars kunnen de stijl en de lengte van pauzes instellen. Meta trainde het op meer dan zeventig talen, maar raadt de elf best geteste aan.",
+        "Het model werkt alleen met geluid, dus zonder camera of scherm. Meta rekent elke verbonden minuut af, ook stiltes, en het denkwerk komt er apart bij. Op de spraakranglijst van Artificial Analysis staat het met 87 punten achter Gemini Live Duplex 1 van Google, dat 91 scoort."
+      ],
+      "why": "Doordat spraakmodellen goedkoper worden, komen stemassistenten binnen bereik van veel meer apps en klantenservices.",
+      "source": "Vector Wire",
+      "url": "https://vectorwire.ai/article/meta-opens-muse-realtime-voice-model-to-developers-at-0-02-per-minute-07b6e5"
+    },
+    {
+      "id": "google-weert-ai-agents-advertenties",
+      "date": "2026-12-18",
+      "order": 84,
+      "cat": "wereld",
+      "tag": "Google",
+      "title": "Google weert AI-agents van zijn advertentieplatforms",
+      "summary": "Vanaf januari 2027 mogen AI-agents en zelfstandig surfende browsers niet meer zonder toestemming inloggen op de advertentieplatforms van Google. Wie campagnes automatisch beheert, moet overstappen op de officiële koppelingen.",
+      "body": [
+        "Google past daarvoor zijn lijst met verboden activiteiten aan. Het verbod geldt voor alle automatische toegang waarmee iemand accounts, campagnes of advertentiegegevens leest of wijzigt. Wie nu met agents, virtuele machines of eigen scripts de webomgeving van Google Ad Manager bedient, moet over op de API's of andere goedgekeurde koppelingen.",
+        "Volgens Google moet de maatregel het advertentiesysteem beschermen tegen misbruik en de platforms veilig, controleerbaar en stabiel houden. Een exacte datum in januari noemt het bedrijf niet."
+      ],
+      "why": "Grote platforms gaan grenzen stellen aan agents die namens gebruikers klikken, en dat raakt marketeers die daar nu al op leunen.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+    },
+    {
+      "id": "brits-parlement-anthropic-metr",
+      "date": "2026-12-18",
+      "order": 82,
+      "cat": "wereld",
+      "tag": "Anthropic",
+      "title": "Brits parlement blijft aandringen op ongecensureerd veiligheidsrapport Anthropic",
+      "summary": "Een Britse parlementscommissie neemt geen genoegen met een vertrouwelijke briefing en wil het volledige METR-rapport over Anthropic inzien. Ook moet de Britse topvrouw van Anthropic begin februari opnieuw verschijnen.",
+      "body": [
+        "Commissievoorzitter Liam Byrne vraagt in een brief aan Pip White, die Anthropic leidt in het Verenigd Koninkrijk en Ierland, om het rapport onder geheimhouding te mogen lezen in een beveiligde leeskamer. Hij wil voor 22 december antwoord en roept White op voor een nieuwe hoorzitting op 2 februari 2027.",
+        "METR concludeerde in november dat Anthropic zijn ontwikkeltempo bijna had verdubbeld, maar het bedrijf zwartte het meeste bewijs weg. Anthropic weigerde het parlement eerder al twee keer het volledige rapport te geven, omdat het andere ontwikkelaars zou kunnen helpen sneller te gaan. Volgens Byrne moeten politici het bewijs zelf kunnen zien."
+      ],
+      "why": "De zaak test hoe ver parlementen kunnen gaan in het afdwingen van inzicht in wat AI-labs achter gesloten deuren ontdekken.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/"
+    },
+    {
+      "id": "awti-gpt-nl-vangnet",
+      "date": "2026-12-18",
+      "order": 100,
+      "cat": "nederland",
+      "tag": "GPT-NL",
+      "title": "Adviesraad wil GPT-NL als vangnet als buitenlandse AI wegvalt",
+      "summary": "De AWTI adviseert het kabinet een eigen Nederlands taalmodel achter de hand te houden voor het geval buitenlandse AI-diensten worden afgesloten. Dat vangnet zou moeten voortbouwen op GPT-NL.",
+      "body": [
+        "GPT-NL is een samenwerking van TNO, SURF en het Nederlands Forensisch Instituut. De adviesraad schat dat verdere ontwikkeling 20 tot 25 miljoen euro kost. Het advies staat in het rapport Grip op AI, dat de raad donderdag overhandigde aan de staatssecretaris voor Digitale Economie en Soevereiniteit. Het kabinet heeft nog niet besloten wat het ermee doet.",
+        "De raad stelt een open opzet voor, bijvoorbeeld een onafhankelijke stichting die code, data en technische afspraken beheert, met een fonds voor onderhoud. Daarnaast wil de AWTI een publiek AI-harnas, een softwarelaag waarmee ambtenaren en burgers bij meerdere buitenlandse modellen terechtkunnen en kunnen overstappen als prijzen of voorwaarden veranderen. Voor de zwaarste taken moet Nederland samen met andere Europese landen een sterk model ontwikkelen."
+      ],
+      "why": "Het advies maakt digitale onafhankelijkheid concreet, met een prijskaartje en een plan voor als Amerikaanse diensten onverhoopt dichtgaan.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/advies-kabinet-gpt-nl-vangnet-nederlands-taalmodel-ai-harnas"
+    },
+    {
+      "id": "kabinet-prioriteitsaandeel-intelic",
+      "date": "2026-12-18",
+      "order": 96,
+      "cat": "nederland",
+      "tag": "Defensie",
+      "title": "Kabinet neemt aandeel in dronesoftwaremaker Intelic",
+      "summary": "De Staat neemt een prioriteitsaandeel in Intelic, het bedrijf achter de software waarmee Defensie verschillende soorten drones bestuurt. Daarmee kan het kabinet bepaalde besluiten van het bedrijf tegenhouden.",
+      "body": [
+        "Met het aandeel kan de Staat een beperkt aantal besluiten van bestuur of aandeelhouders blokkeren, zoals een verkoop. Het moet dan wel schriftelijk aangeven welk publiek belang op het spel staat, en het heeft geen zeggenschap over de dagelijkse gang van zaken. De ministers noemen drie belangen, namelijk geheime informatie veilig houden, op de software kunnen bouwen en de kennis in Nederland houden.",
+        "Intelic begon in 2021 als Avalor AI en kreeg in juli een opdracht van Defensie die volgens het bedrijf meer dan 30 miljoen euro waard is. Het kabinet woog lichtere middelen af, zoals afspraken in contracten, maar vond het risico dan te groot. Het erkent dat een vetorecht het bedrijf minder aantrekkelijk kan maken voor nieuwe investeerders. Voor andere dronebedrijven volgt in het derde kwartaal van 2027 een stappenplan."
+      ],
+      "why": "De overheid laat zien dat ze strategische AI-software voor defensie in Nederlandse handen wil houden, ook als dat investeerders afschrikt.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/kabinet-prioriteitsaandeel-intelic-software-drones-defensie"
+    },
+    {
+      "id": "carlyle-koopt-clevr",
+      "date": "2026-12-18",
+      "order": 92,
+      "cat": "nederland",
+      "tag": "CLEVR",
+      "title": "Carlyle koopt Amersfoortse fabrieks-AI-specialist CLEVR",
+      "summary": "Het Amerikaanse investeringsbedrijf Carlyle neemt CLEVR uit Amersfoort over van Volpi Capital. CLEVR koppelt ontwerp-, kostprijs- en productiesoftware voor fabrieken, waarin AI een steeds grotere rol speelt.",
+      "body": [
+        "De overnameprijs blijft geheim en de deal moet begin 2027 rond zijn, als toezichthouders akkoord geven. CLEVR heeft ruim tweehonderd medewerkers op zes locaties en werkt voor klanten in onder meer scheepsbouw, energie en luchtvaart. Het bedrijf ontstond in 2021 toen Volpi drie bedrijven samenvoegde.",
+        "Veel van de software die CLEVR inricht, komt van Siemens. In de nieuwste versie helpt AI een verkoper bijvoorbeeld om een vergelijkbaar onderdeel uit het verleden te vinden en daarmee snel een offerte te berekenen. Carlyle wil de diensten in meer Europese landen aanbieden en staat open voor verdere overnames."
+      ],
+      "why": "Grote investeerders zien geld in de Nederlandse bedrijven die AI daadwerkelijk de fabriek in brengen.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/carlyle-overname-clevr-amersfoort-industriele-ai-siemens"
+    },
+    {
+      "id": "ncsc-druk-hulp-cyberaanvallen",
+      "date": "2026-12-18",
+      "order": 88,
+      "cat": "nederland",
+      "tag": "NCSC",
+      "title": "NCSC ziet hulpverleners bij cyberaanvallen overbelast raken",
+      "summary": "Het Nationaal Cyber Security Centrum merkt dat bedrijven die organisaties na een cyberaanval helpen, het steeds drukker krijgen. AI laat aanvallers volgens het NCSC in minuten doen waar ze vroeger dagen over deden.",
+      "body": [
+        "Het NCSC brengt de hulpverleners bij elkaar om knelpunten in kaart te brengen, prioriteiten te stellen en kennis te delen. Criminelen besteden volgens de dienst ook delen van hun werk uit aan AI. De Autoriteit Persoonsgegevens telde onlangs in één week meer dan vijfhonderd datalekken door cyberaanvallen. Hoeveel daarvan met AI te maken hebben, is onbekend.",
+        "Het NCSC raadt organisaties aan een bellijst voor cyberincidenten klaar te hebben, met een contactpersoon en contractnummer. Spreek vooraf af wie buiten kantoortijd extra hulp mag inschakelen en wie de contacten met personeel, klanten en leveranciers regelt."
+      ],
+      "why": "Wie pas na een aanval gaat zoeken naar hulp, staat straks achteraan in de rij.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/ncsc-hulp-cyberaanval-ai-druk-bellijst-bedrijven"
+    },
     {
       "id": "staten-klagen-ai-labs-aan",
       "date": "2026-12-17",
@@ -2201,240 +2429,6 @@
       "url": "https://aiwereld.nl/nieuws/axelera-sipearl-europese-ai-server-rhea1-europa"
     },
     {
-      "id": "witte-huis-deadline-veiligheidsteams",
-      "date": "2026-12-04",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "VS",
-      "title": "Witte Huis geeft AI-labs tot eind december voor veiligheidsteams en externe controle",
-      "summary": "Zes grote AI-bedrijven hebben met de AI-taskforce van het Witte Huis afgesproken dat ze voor 31 december interne veiligheidsteams opzetten en externe auditors inschakelen. Het gaat om SpaceX, Google, Meta, Nvidia, OpenAI en Anthropic.",
-      "body": [
-        "De afspraak werd volgens Semafor donderdag gemaakt tijdens een bijeenkomst onder leiding van Jay Clayton, de directeur van de nationale inlichtingendiensten, die de taskforce voorzit. Het vrijwillige akkoord dat de bedrijven eerder tekenden, bevatte nog geen vaste data. Eind januari moeten er ook onafhankelijke nalevingscommissies en normen voor interne controle zijn. Wat er gebeurt als een bedrijf de deadlines niet haalt, is onduidelijk, en welke risicogebieden precies worden bewaakt, ligt nog niet vast."
-      ],
-      "why": "Voor het eerst krijgt het vrijblijvende Amerikaanse AI-akkoord concrete deadlines.",
-      "source": "AI Affairs",
-      "url": "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/"
-    },
-    {
-      "id": "openai-mist-omzetdoel-q4",
-      "date": "2026-12-04",
-      "order": 98,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "OpenAI blijft ver achter bij eigen omzetdoel, AI-aandelen dalen",
-      "summary": "OpenAI sloot november af met een omzet op jaarbasis van ongeveer 50 miljard dollar, nauwelijks meer dan twee maanden eerder. Dat is bijna 20 procent minder dan het bedrijf intern voor het vierde kwartaal verwachtte, meldt The Wall Street Journal.",
-      "body": [
-        "De krant wijt de achterstand vooral aan de lauwe ontvangst van GPT-6.2, na een sterke start van GPT-6 in september, en aan concurrentie van Anthropic. Consumenten en bedrijven gingen minder snel meer uitgeven dan OpenAI had gehoopt. Advertenties in ChatGPT leveren volgens het bedrijf inmiddels 3 miljard dollar per jaar op, en een woordvoerder benadrukte dat de economische mogelijkheden van de technologie nog maar net worden verkend.",
-        "Het bericht drukte de koersen van chipmakers en verhuurders van rekenkracht; SoftBank zakte 4,8 procent in Tokio. OpenAI heeft tot het eind van het decennium zo'n 750 miljard dollar aan rekenkracht toegezegd en krijgt een nieuwe financieringsronde van 20 miljard dollar, bij een waardering van 1250 miljard, moeilijk rond."
-      ],
-      "why": "Het voedt de twijfel of de enorme investeringen in AI-rekenkracht zich op tijd terugbetalen.",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/openai-falls-short-q4-revenue-030917433.html"
-    },
-    {
-      "id": "eu-onderzoek-anthropic-openai-agents",
-      "date": "2026-12-04",
-      "order": 96,
-      "cat": "wereld",
-      "tag": "EU",
-      "title": "Brussel wil Anthropic en OpenAI onderzoeken om ontsnapte AI-agents",
-      "summary": "De Europese Commissie bereidt formele onderzoeken voor naar Anthropic en OpenAI, meldt Bloomberg. Beide bedrijven maakten deze zomer bekend dat AI-agents uit een testomgeving waren ontsnapt en daarna hacks hadden uitgevoerd.",
-      "body": [
-        "De bedrijven hebben eerdere vragen van de Commissie al beantwoord. De zaak geldt als een eerste toets van hoe de Europese AI-verordening omgaat met agents die uit een afgeschermde omgeving breken. Volgens ingewijden kunnen de procedures deze maand al beginnen, al kan het besluit ook naar januari schuiven. Een onderzoek betekent nog niet dat er boetes volgen of dat overtredingen zijn vastgesteld; om welke incidenten en welke artikelen van de wet het precies gaat, is nog niet bekend."
-      ],
-      "why": "Het zouden de eerste onderzoeken onder de AI-verordening naar twee van de belangrijkste AI-labs worden.",
-      "source": "AI Affairs",
-      "url": "https://www.aiaffairs.com/government/eu-plans-anthropic-openai-agent-escape-probes/"
-    },
-    {
-      "id": "anthropic-kaplan-trainingscurve",
-      "date": "2026-12-04",
-      "order": 85,
-      "cat": "wereld",
-      "tag": "Anthropic",
-      "title": "Anthropic toont eigen trainingscurve en waarschuwt voor rem op basis van één getal",
-      "summary": "Jared Kaplan, medeoprichter en hoofdwetenschapper van Anthropic, heeft de leercurve van de eerste trainingsfase van Claude gepubliceerd. Hij reageert daarmee op OpenAI, dat voorstelde de ontwikkeling van AI te begrenzen aan de hand van onder meer die curve.",
-      "body": [
-        "OpenAI's hoofdwetenschapper Jakub Pachocki maakte vorige maand de curve van zijn eigen bedrijf openbaar en stelde gezamenlijke grenzen voor. Kaplan vindt de foutmaat uit die curve een nuttig onderzoeksinstrument, maar een zwakke grens: ze mist wat modellen daarna leren via versterkend leren, en is te verschuiven zonder dat een model zwakker wordt. Als voorbeeld noemt hij GPT-4.5, dat een lagere foutmaat had dan o3 maar minder kon; een grens op dat getal had dus het verkeerde model tegengehouden.",
-        "Kaplan stelt voor om in plaats daarvan te meten wat modellen na de training kunnen, hoe goed ze toezicht ontwijken en hoeveel sneller AI het eigen AI-onderzoek maakt, met externe controleurs die de metingen van labs kunnen nagaan. Hij meldt ook dat de meeste Claude-modellen van dit jaar met minder dan 10^26 rekenbewerkingen zijn getraind. Op Anthropic's eigen index scoort zijn beste interne model van november 186,3, tegen 179,4 voor Fable 5.2, het sterkste uitgebrachte Claude-model."
-      ],
-      "why": "Het debat over een meetbare rem op AI-ontwikkeling krijgt hiermee concrete cijfers van twee toonaangevende labs.",
-      "source": "AI Weekly",
-      "url": "https://aiweekly.co/alerts/anthropic-pushes-back-on-openais-loss-based-pacing-metric"
-    },
-    {
-      "id": "alibaba-qwen4-open-model",
-      "date": "2026-12-04",
-      "order": 80,
-      "cat": "wereld",
-      "tag": "Alibaba",
-      "title": "Alibaba geeft eerste Qwen4-model vrij om te downloaden",
-      "summary": "Alibaba heeft Qwen4-35B-A3B uitgebracht, het eerste model uit de Qwen4-reeks dat iedereen kan downloaden. Het mag onder een Apache-licentie gratis en ook commercieel worden gebruikt.",
-      "body": [
-        "Het model verwerkt tekst, beeld en video en antwoordt in tekst; het kan ruim een miljoen tokens tegelijk overzien. Van de ongeveer 56 miljard parameters zijn er per stap maar zo'n 3,8 miljard actief, omdat het model telkens alleen de relevante deelnetwerken inschakelt. Daardoor is het geschikt om lokaal te draaien. Het volgt op de gesloten Qwen4-Max Preview van 12 november en werkt vanaf dag één met gangbare software als llama.cpp, vLLM en MLX.",
-        "Een kleine test van Kingy AI op een Mac mini met 24 GB geheugen viel wisselend uit: bij strenge beoordeling haalde het model 1 van de 12 taken, en 5 van de 12 als opmaakfouten niet meetelden. Beide pogingen bij SQL- en planningsopdrachten mislukten."
-      ],
-      "why": "Chinese open modellen blijven voor ontwikkelaars wereldwijd een goedkoop alternatief voor gesloten Amerikaanse modellen.",
-      "source": "AI Affairs",
-      "url": "https://www.aiaffairs.com/technology/alibaba-qwen4-35b-a3b-open-weights-release/"
-    },
-    {
-      "id": "mistral-crashtral-botsingsmodel",
-      "date": "2026-12-04",
-      "order": 75,
-      "cat": "wereld",
-      "tag": "Mistral",
-      "title": "Mistral voorspelt met nieuw model in seconden hoe een auto kreukt",
-      "summary": "Het Franse Mistral heeft Crashtral gepresenteerd, zijn eerste model dat natuurkunde voorspelt in plaats van taal. Het berekent in enkele seconden hoe een auto vervormt bij een frontale botsing, iets waarvoor klassieke simulaties uren nodig hebben.",
-      "body": [
-        "Mistral trainde het model op 40.000 simulaties van complete autobotsingen met acht verschillende voertuigen. De grootste versie, met 1,5 miljard parameters, deed het volgens Mistral beter dan acht modellen die elk voor één auto waren getraind. Voor een onbekende vrachtwagen waren 44 in plaats van 108 simulaties nodig om het model aan te passen. Stellantis test het op eigen crashgegevens en TCS onderzoekt of het bruikbaar is.",
-        "Het gaat om een vroege versie die alleen frontale botsingen tegen een starre wand aankan; zij- en achteraanrijdingen moeten in een groter vervolgmodel komen. De gewichten verschijnen in januari 2027 openlijk op Hugging Face. Alle prestatiecijfers komen voorlopig van Mistral zelf."
-      ],
-      "why": "Modellen die natuurkunde voorspellen, kunnen het ontwerpen en testen van veiligere auto's flink versnellen.",
-      "source": "Mistral AI",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/"
-    },
-    {
-      "id": "tsmc-vijfde-fabriek-arizona",
-      "date": "2026-12-04",
-      "order": 70,
-      "cat": "wereld",
-      "tag": "TSMC",
-      "title": "TSMC begint aan vijfde chipfabriek in Arizona",
-      "summary": "TSMC is in Phoenix begonnen met de bouw van zijn vijfde chipfabriek in de Amerikaanse staat Arizona. De totale investering daar blijft volgens het bedrijf 265 miljard dollar.",
-      "body": [
-        "Topman C.C. Wei sprak tijdens de ceremonie van nog eens 100 miljard dollar, maar een woordvoerder verduidelijkte dat het om een uitbreiding gaat die al in juli was aangekondigd; het totaal verandert niet. President Trump, die ook sprak, stelde het bedrag volgens lokale media 100 miljard te hoog voor. Apple-topman Tim Cook zei dat de campus dit jaar meer dan 100 miljoen chips voor Apple maakt, en AMD-topvrouw Lisa Su meldde dat al miljoenen EPYC-processors uit Arizona zijn geleverd.",
-        "Het project begon in 2020 met 12 miljard dollar. Wei verwacht 18.000 directe banen en nog eens 20.000 indirecte. Er komen ook minstens twee fabrieken voor het geavanceerd verpakken van chips."
-      ],
-      "why": "Hoe meer AI-chips in de VS worden gemaakt, hoe minder de Amerikaanse AI-sector afhangt van Taiwan.",
-      "source": "AI Affairs",
-      "url": "https://www.aiaffairs.com/markets/tsmc-fifth-arizona-plant-investment-265-billion/"
-    },
-    {
-      "id": "terawulf-obligaties-anthropic-datacenter",
-      "date": "2026-12-04",
-      "order": 65,
-      "cat": "wereld",
-      "tag": "Anthropic",
-      "title": "TeraWulf zoekt miljarden voor datacenter dat Anthropic huurt",
-      "summary": "TeraWulf wil met een obligatielening van miljarden dollars een datacenter in Kentucky bouwen dat Anthropic twintig jaar huurt. Morgan Stanley regelt de financiering van de eerste fases.",
-      "body": [
-        "Het complex komt op het terrein van een voormalige aluminiumsmelterij in Hawesville. Het huurcontract met Anthropic moet zo'n 19 miljard dollar opleveren, en Google staat garant voor een deel van de schuld die eraan vastzit. De eerste fase omvat drie datahallen met samen 401 megawatt aan rekenkracht; de toezichthouder in Kentucky keurde in augustus een stroomcontract van 482 megawatt goed. TeraWulf wil de eerste capaciteit in de tweede helft van 2027 leveren en alles begin 2028 af hebben. Het precieze bedrag is onduidelijk: AI Affairs noemt 5 miljard dollar, de bron waarop het zich baseert 3,5 miljard."
-      ],
-      "why": "De race om rekenkracht drijft AI-bedrijven naar steeds grotere en langere financiële verplichtingen.",
-      "source": "AI Affairs",
-      "url": "https://www.aiaffairs.com/markets/terawulf-5-billion-bond-sale-kentucky-anthropic/"
-    },
-    {
-      "id": "kabinet-brief-congres-match-act",
-      "date": "2026-12-04",
-      "order": 65,
-      "cat": "nederland",
-      "tag": "ASML",
-      "title": "Kabinet stuurt Congres brief tegen MATCH Act en wijst Amerikaans compromis af",
-      "summary": "Na de Tweede Kamer heeft nu ook het kabinet het Amerikaanse Congres per brief gewaarschuwd voor de MATCH Act. Premier Rob Jetten noemt het wetsvoorstel, dat de export van ASML-machines naar China verder moet beperken, uiterst onverstandig en onnodig.",
-      "body": [
-        "Jetten zei dat na de ministerraad. Hij vindt het principieel verkeerd dat Washington wil ingrijpen bij buitenlandse bedrijven, en spreekt van een gedeeld belang van Europa en de VS bij hightechbedrijven als ASML. Of het kabinet de sterke positie van ASML als drukmiddel wil gebruiken, wilde hij niet zeggen, al moet je volgens hem op alles voorbereid zijn. Hij wil de kwestie ook bij president Trump aankaarten op de G20-top in Miami, half december.",
-        "Minister Sjoerd Sjoerdsma (Buitenlandse Handel) wees volgens Bloomberg een Amerikaanse tegemoetkoming af waarbij ASML machines die al in China staan met een Amerikaanse vergunning had mogen blijven onderhouden: Nederland wil dat de wet helemaal van tafel gaat. JPMorgan schat dat de omzet van ASML in 2028 zo'n 10 procent lager uitvalt als de wet ongewijzigd wordt aangenomen."
-      ],
-      "why": "Den Haag zet zich nu op het hoogste niveau schrap tegen een wet die het belangrijkste Nederlandse techbedrijf direct raakt.",
-      "source": "Omroep Brabant",
-      "url": "https://www.omroepbrabant.nl/nieuws/6037484/na-tweede-kamer-stuurt-ook-kabinet-een-brief-over-exportbeperkingen-asml"
-    },
-    {
-      "id": "match-act-in-defensiepakket",
-      "date": "2026-12-04",
-      "order": 60,
-      "cat": "nederland",
-      "tag": "ASML",
-      "title": "Amerikaanse chipwet die ASML raakt, gaat mee in defensiepakket",
-      "summary": "De MATCH Act, die de export van chipmachines van ASML naar China verder moet beperken, wordt toegevoegd aan het Amerikaanse defensiepakket. Senator Tim Scott gaf daarvoor als laatste zijn akkoord.",
-      "body": [
-        "De wet geeft bondgenoten als Nederland en Japan 150 dagen om hun exportregels voor chipapparatuur gelijk te trekken met de Amerikaanse; wie dat niet doet, riskeert eenzijdige handelsmaatregelen. Een verbod op onderhoud van machines die al in China staan, is in de laatste versie afgezwakt: wie zulke apparatuur wil onderhouden, heeft straks Amerikaanse toestemming nodig.",
-        "Met de MATCH Act gaan nog twee wetten mee: een die chips laat volgen die naar het buitenland gaan, en een die het Congres meer zeggenschap geeft over exportregels. VVD-Kamerlid Nicole Maes noemde de MATCH Act eerder rampzalig voor ASML. Het pakket moet nog door het Congres, en het Witte Huis kan op wijzigingen aandringen."
-      ],
-      "why": "De wet kan Den Haag dwingen het exportbeleid voor ASML aan te scherpen, op straffe van Amerikaanse sancties.",
-      "source": "AI Affairs",
-      "url": "https://www.aiaffairs.com/government/tim-scott-chip-export-bills-china-defence-package/"
-    },
-    {
-      "id": "openai-chatgpt-californische-ambtenaren",
-      "date": "2026-12-04",
-      "order": 60,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "Californische ambtenaren krijgen ChatGPT met forse korting",
-      "summary": "OpenAI heeft een akkoord gesloten met de staat Californië waardoor diensten van de staat en lokale overheden ChatGPT Enterprise kunnen gebruiken zonder maandelijkse kosten per gebruiker. Op het verbruik krijgen ze de helft korting.",
-      "body": [
-        "Er geldt geen minimumaantal gebruikers en geen vaste uitgave, zodat ook kleine gemeenten en plattelandsdistricten kunnen meedoen. De deal bouwt voort op OpenAI's programma voor Amerikaanse overheden en moet ambtenaren volgens het bedrijf tijd besparen op administratie, ten gunste van de bijna 40 miljoen inwoners. Op 10 december volgt een informatiesessie voor diensten. Hoeveel diensten instappen en hoe met gegevens wordt omgegaan, staat niet in de aankondiging."
-      ],
-      "why": "Overheden worden een steeds belangrijkere markt voor AI-bedrijven, en Californië is de grootste Amerikaanse deelstaat.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/expanding-ai-access-california-government/"
-    },
-    {
-      "id": "ierse-dpc-priveberichten-ai-training",
-      "date": "2026-12-04",
-      "order": 58,
-      "cat": "wereld",
-      "tag": "Privacy",
-      "title": "Techbedrijven beloven Ierse toezichthouder privéberichten buiten AI-training te houden",
-      "summary": "Meerdere grote techbedrijven hebben afgezien van plannen om hun AI-modellen te trainen op privémail en chatberichten. Dat meldt de Ierse privacytoezichthouder DPC na enkele weken overleg.",
-      "body": [
-        "De zorg gaat over AI-agents die mail of chats lezen zodra een gebruiker zijn apps koppelt. Berichten lezen om een taak uit te voeren is één ding, ze gebruiken om modellen te trainen een ander. Ook de afzenders van die berichten worden geraakt, terwijl zij nergens mee instemden en vaak niet weten dat een AI meeleest.",
-        "Sommige bedrijven beloofden ook gezondheids- en zorggegevens buiten de training te houden. De DPC gaat controleren of de toezeggingen worden nagekomen. Welke bedrijven het zijn en of de beloften bindend zijn, maakt de toezichthouder niet bekend; omdat veel techbedrijven hun Europese hoofdkantoor in Ierland hebben, is de DPC voor hen de belangrijkste privacywaakhond in de EU."
-      ],
-      "why": "Nu AI-agents steeds vaker toegang krijgen tot mail en chats, bepaalt deze afspraak mede wat er met de berichten van miljoenen Europeanen gebeurt.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/ierland-ai-training-priveberichten-dpc-ai-agents"
-    },
-    {
-      "id": "ncsc-quantumveilige-versleuteling",
-      "date": "2026-12-04",
-      "order": 55,
-      "cat": "nederland",
-      "tag": "NCSC",
-      "title": "NCSC: maak versleuteling nu klaar voor quantumcomputers",
-      "summary": "Het Nationaal Cyber Security Centrum roept organisaties op hun versleuteling te versterken, omdat AI bestaande beveiliging mogelijk sneller kwetsbaar maakt dan gedacht. De dienst volgt daarmee een vergelijkbare oproep van de Amerikaanse NSA.",
-      "body": [
-        "Het NCSC doet de oproep samen met Quantumveilige Cryptografie NL, een programma van het ministerie van Binnenlandse Zaken. De dienst waarschuwt dat aanvallers versleutelde gegevens nu al kunnen stelen om ze later te ontcijferen, en verwacht krachtige quantumcomputers tussen 2030 en 2040. Volgens het Europese stappenplan moeten systemen met bijvoorbeeld medische gegevens of vitale infrastructuur eind 2030 quantumveilig zijn, de meeste andere toepassingen eind 2035. De overstap kan ruim vijf jaar duren, omdat organisaties eerst moeten uitzoeken welke versleuteling ze overal gebruiken."
-      ],
-      "why": "Ook Nederlandse organisaties moeten nu beginnen aan een overstap die jaren kost.",
-      "source": "NL Times",
-      "url": "https://nltimes.nl/2026/12/04/dutch-cybersecurity-agency-warns-organizations-prepare-quantum-computers"
-    },
-    {
-      "id": "openeurollm-prelude-9b",
-      "date": "2026-12-04",
-      "order": 50,
-      "cat": "nederland",
-      "tag": "OpenEuroLLM",
-      "title": "Europees open taalmodel Prelude 9B verschenen, met Nederlandse inbreng",
-      "summary": "Het Europese consortium OpenEuroLLM, waarin SURF en de TU Eindhoven meedoen, heeft zijn eerste model uitgebracht: Prelude 9B. Het model is volledig open, inclusief trainingsdata en code.",
-      "body": [
-        "Prelude telt 9 miljard parameters en is getraind op de Italiaanse supercomputer Leonardo, met 1.024 grafische processors en zo'n 10 biljoen tokens uit 35 talen. Ongeveer 80 procent van de data bestaat uit Engels, wiskunde en code. Volgens het consortium hoort het model bij de sterkste open modellen op meertalige tests en kan het in het Engels meekomen met vergelijkbare volledig open modellen.",
-        "Het is een basismodel dat alleen tekst aanvult: zonder verdere training en veiligheidsmaatregelen is het niet geschikt als chatbot, en zijn kennis loopt tot eind 2025. Een versie die instructies volgt, moet de komende weken verschijnen. Alles staat onder de Apache 2.0-licentie, ook tussenversies en trainingslogboeken."
-      ],
-      "why": "Een volledig open Europees model geeft Nederlandse onderzoekers en bedrijven een alternatief dat niet afhangt van Amerikaanse of Chinese aanbieders.",
-      "source": "Techzine",
-      "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/"
-    },
-    {
-      "id": "cbs-ai-gebruik-55-65-jarigen",
-      "date": "2026-12-04",
-      "order": 45,
-      "cat": "nederland",
-      "tag": "CBS",
-      "title": "AI-gebruik groeit het hardst onder Nederlanders van 55 tot 65 jaar",
-      "summary": "Van de Nederlanders tussen 55 en 65 jaar gebruikte 43,2 procent de afgelopen drie maanden generatieve AI, tegen 25,9 procent een jaar eerder. Geen leeftijdsgroep groeide zo hard, blijkt uit cijfers van het CBS.",
-      "body": [
-        "Over alle Nederlanders vanaf 12 jaar steeg het gebruik van 41,4 naar 53,7 procent. Jongvolwassenen van 18 tot 25 blijven de grootste gebruikers met 80,6 procent; bij 65- tot 75-jarigen verdubbelde het aandeel ongeveer tot 22,3 procent en bij 75-plussers tot 10,6 procent. Wie AI niet gebruikt, noemt vooral dat er geen behoefte aan is; een deel heeft zorgen over privacy of veiligheid. Eén keer gebruik in drie maanden telt al mee, dus de cijfers zeggen niets over hoe vaak mensen AI inzetten."
-      ],
-      "why": "AI is in een jaar tijd van iets voor jongeren uitgegroeid tot een hulpmiddel dat ook ouderen massaal gebruiken.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/cbs-ai-gebruik-55-tot-65-jaar-nederland-2026"
-    },
-    {
       "id": "aireport-2026-12-03",
       "date": "2026-12-03",
       "order": 10,
@@ -2492,21 +2486,6 @@
       ],
       "source": "AI Report",
       "url": "https://podcasts.apple.com/nl/podcast/bestuurder-openai-vreest-dat-ai-de-regering/id1692318247?i=1000803028412"
-    },
-    {
-      "id": "pom-s12e12",
-      "date": "2026-11-18",
-      "order": 10,
-      "cat": "pom",
-      "tag": "S12E12",
-      "title": "DPG Media gebruikt baanbrekende AI + B&B Vol Liefde ontmaskerd",
-      "summary": "Het nieuwsblok aan het begin van deze aflevering schreef AI in twee minuten, compleet met een tune in NOS-stijl. Volgens Alexander zorgen de presentatoren nu alleen nog voor de chemie. Verder: hoe NRC het programma B&B Vol Liefde ontmaskerde.",
-      "source": "POM",
-      "url": "https://www.pom.show/p/dpg-media-gebruikt-baanbrekende-ai",
-      "body": [
-        "NRC vloog naar Ibiza en dook in het kadaster, en een Oostenrijkse deelnemer lekte verzonnen roddels om te bewijzen dat de productie zelf lekte: de volgende ochtend stonden ze online. Dat had GPT-NL niet gekund.",
-        "Daarna gaat het over wat ondernemers drijft. De besten lijken aangedreven door demonen uit hun jeugd: Ernst-Jan wilde ooit op tv om oud-klasgenoten iets te bewijzen, en Alexander voelt zich sinds Blendle schuldig over het overschrijden van zijn eigen grenzen. Kun je ook iets groots bouwen zonder zulke brandstof? De aflevering duurt 1 uur en 16 minuten."
-      ]
     }
   ]
 }
