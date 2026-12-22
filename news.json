@@ -1,6 +1,217 @@
 {
-  "updatedAt": "2026-12-21T06:00:28Z",
+  "updatedAt": "2026-12-22T06:00:33Z",
   "items": [
+    {
+      "id": "claude-opus-sonnet-5-6",
+      "date": "2026-12-22",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "Anthropic",
+      "title": "Anthropic brengt Claude Opus 5.6 en Sonnet 5.6 uit",
+      "summary": "Anthropic heeft maandagavond twee nieuwe modellen gelanceerd. Gratis gebruikers krijgen voortaan Sonnet 5.6, terwijl Opus 5.6 bij Artificial Analysis meteen op de eerste plaats binnenkomt. De prijzen in de API blijven gelijk.",
+      "body": [
+        "Opus 5.6 is het zwaardere model en vraagt een betaald abonnement. Volgens Anthropic is het vooral beter in complex programmeerwerk, het bedienen van een computer en het lezen van bouwtekeningen, grafieken en 3D-ontwerpen. Op de Intelligence Index van Artificial Analysis scoort het 65 punten, net boven Claude Fable 5.2 en GPT-6.3 Astra. Sonnet 5.6 wordt het standaardmodel in de gratis versie van Claude en vond in een test van Anthropic 94 procent van de fouten die in een document van 540 pagina's waren verstopt, tegen 65 procent voor zijn voorganger.",
+        "Softwarebedrijf SketchPro liet beide Opus-versies zoeken naar fouten in bouwtekeningen die architecten al kenden. De nieuwe versie vond er 36 procent, de vorige 19 procent. Bijna twee derde van de fouten bleef dus nog onopgemerkt. Abonnees van Pro, Max en Ultra kunnen bovendien in een proefversie een voorwerp beschrijven en dat als bestand voor een 3D-printer exporteren.",
+        "Opus 5.6 kost in de API 4 dollar per miljoen invoertokens en 20 dollar per miljoen uitvoertokens, Sonnet 5.6 de helft daarvan. Anthropic zegt de lancering te hebben uitgesteld om de veiligheidsfilters strenger te maken. Tot 4 januari telt nieuw gebruik voor bestaande abonnees maar voor de helft mee in hun limiet."
+      ],
+      "why": "Een sterker gratis model en een nieuwe koploper bij gelijke prijzen zetten OpenAI en Google opnieuw onder druk.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+    },
+    {
+      "id": "huis-match-act-asml-onderhoud",
+      "date": "2026-12-22",
+      "order": 100,
+      "cat": "nederland",
+      "tag": "ASML",
+      "title": "Amerikaans Huis neemt strengere chipregels aan, Jetten noemt het onverstandig",
+      "summary": "Na de Senaat heeft ook het Huis van Afgevaardigden ingestemd met de MATCH Act, met 331 stemmen voor en geen tegen. De wet gaat nu naar president Trump. Mogelijk heeft ASML straks zelfs voor onderhoud aan machines in China een vergunning nodig.",
+      "body": [
+        "De chipregels zitten in een apart wetspakket over exportcontrole, nadat ze vorige week nog strandden als onderdeel van de defensiewet. Het pakket regelt ook wie geavanceerde AI-chips mag exporteren en hoe omleiding via derde landen wordt tegengegaan. Premier Rob Jetten liet via een woordvoerder weten de stap onnodig en onverstandig te vinden. Het kabinet wijst op de exportregels die Nederland zelf al heeft.",
+        "Voor ASML is vooral de ruime omschrijving van onderhoud belangrijk. Daaronder vallen ook storingen opsporen, machines afstellen en software bijwerken, zowel ter plaatse als op afstand. Service en upgrades waren in het derde kwartaal goed voor 3,29 miljard euro, ruim 28 procent van de omzet. Hoeveel daarvan uit China komt, maakt ASML niet bekend.",
+        "Na invoering moet Washington binnen 90 dagen laten weten welke machines en fabrieken onder de regels vallen en daarover overleggen met onder meer Nederland. Vinden de VS dat Nederland te weinig doet, dan kunnen ze de regels ook aan Nederlandse leveranciers opleggen."
+      ],
+      "why": "De wet raakt niet alleen nieuwe verkopen van ASML, maar mogelijk ook het lucratieve onderhoud aan machines die al in China staan.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/asml-match-act-huis-vs-stemming-onderhoud-china"
+    },
+    {
+      "id": "openai-gpt-ada-voyager",
+      "date": "2026-12-22",
+      "order": 98,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "OpenAI geeft krachtig model GPT-Ada alleen aan uitverkoren partners",
+      "summary": "OpenAI heeft het nog niet uitgebrachte model GPT-Ada onthuld, maar stelt het alleen beschikbaar via het nieuwe programma Voyager. AMD, Shopify en Epic Games horen bij de eerste partners. Het model ontwierp onder meer chipsoftware en een sterke pokerbot.",
+      "body": [
+        "Met Voyager krijgen geselecteerde bedrijven en onderzoeksteams vroeg toegang tot modellen die nog niet openbaar zijn. OpenAI zoekt partners met lastige of dure problemen en bij voorkeur eigen data. Volgens het bedrijf hielp GPT-Ada bij het optimaliseren van zijn eigen inferentiechip en rekencode, waardoor GPT-6.3 Astra in Codex ruim 30 procent sneller draait. In een test op basis van SemiAnalysis zou betere chipsoftware een hardwarerekening van 100 miljoen dollar kunnen terugbrengen tot ongeveer 28 miljoen.",
+        "Onderzoeker Noam Brown meldde dat GPT-Ada in 48 uur zonder aanwijzingen een pokerbot bouwde die hij de sterkste in zijn soort noemt. Het model loste daarbij een probleem op waar Brown tijdens zijn promotie jaren op vastliep. OpenAI bouwde met het model ook twee games in Unreal Engine in twee weken tijd.",
+        "De toegang blijft beperkt omdat GPT-Ada het hoogste waarschuwingsniveau voor cyberveiligheid haalde en hoge risicoscores kreeg voor zelfverbetering en biologische of chemische toepassingen. Critici wijzen erop dat onafhankelijke onderzoekers het model niet hebben mogen testen."
+      ],
+      "why": "Als de sterkste modellen alleen nog naar uitverkoren partners gaan, bepalen AI-labs zelf wie de grootste voorsprong krijgt.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model"
+    },
+    {
+      "id": "openai-anthropic-exclusieve-modeltoegang",
+      "date": "2026-12-22",
+      "order": 96,
+      "cat": "wereld",
+      "tag": "AI-labs",
+      "title": "OpenAI en Anthropic verkopen exclusieve toegang tot ongepubliceerde modellen",
+      "summary": "OpenAI en Anthropic praten volgens Axios met een select groepje bedrijven over betaalde toegang tot modellen die nog niet openbaar zijn. Sommige deals zouden over honderden miljoenen dollars gaan.",
+      "body": [
+        "Bij OpenAI loopt dat via het programma Voyager, waarin partners GPT-Ada en andere interne modellen kunnen gebruiken, bijvoorbeeld voor chipontwerp. Ook Anthropic zou vergelijkbare gesprekken voeren.",
+        "Een deel van de benaderde bedrijven ervaart de aanbiedingen als drukmiddel. Bestuurders maken zich zorgen dat de AI-labs straks bepalen welke bedrijven toegang krijgen tot de krachtigste technologie en welke niet. Anthropic kondigde eerder al aan dat zijn volgende Opus-model niet mag helpen bij onderzoek naar het pretrainen van nieuwe modellen."
+      ],
+      "why": "Toegang tot de beste AI wordt zo een kwestie van onderhandelen, wat de kloof tussen grote en kleine spelers kan vergroten.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/"
+    },
+    {
+      "id": "wolters-kluwer-koopt-zeno",
+      "date": "2026-12-22",
+      "order": 96,
+      "cat": "nederland",
+      "tag": "Wolters Kluwer",
+      "title": "Wolters Kluwer koopt Rotterdamse juridische AI-start-up Zeno",
+      "summary": "Wolters Kluwer neemt Zeno over voor maximaal 30 miljoen euro. De start-up levert AI voor juridisch onderzoek aan ruim tweehonderd Nederlandse advocatenkantoren.",
+      "body": [
+        "Wolters Kluwer betaalt direct 20 miljoen euro. Nog eens 10 miljoen volgt als Zeno bepaalde doelen haalt. Zeno verwacht eind 2026 op meer dan 3 miljoen euro aan jaarlijks terugkerende omzet uit te komen.",
+        "Alle 34 medewerkers van Zeno gaan mee naar Wolters Kluwer en vormen daar een onderzoeksgroep die samenwerkt met het team achter Libra, het juridische platform van het concern uit Alphen aan den Rijn."
+      ],
+      "why": "De overname laat zien dat Nederlandse juridische AI aantrekkelijk is voor grote informatieleveranciers.",
+      "source": "Computable",
+      "url": "https://www.computable.nl/2026/12/21/kort-bosch-en-microsoft-ontwerpen-ai-cockpit-voor-autos-wolters-kluwer-lijft-zeno-in-en-meer/"
+    },
+    {
+      "id": "openai-gpt-6-2-cyber-daybreak",
+      "date": "2026-12-22",
+      "order": 94,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "OpenAI versoepelt regels voor beveiligers met GPT-6.2 Cyber",
+      "summary": "OpenAI heeft een nieuw beveiligingsmodel uitgebracht voor een kleine groep gescreende verdedigers. Tegelijk haalt het bedrijf beperkingen weg die beveiligers bij hun werk hinderden.",
+      "body": [
+        "GPT-6.2 Cyber is beschikbaar voor teams in Daybreak Red, het programma voor gecontroleerde beveiligers. In een test van OpenAI deed het model het beter dan GPT-6.3 Astra, Gemini Titanium van Google en Claude Mythos 5.2 bij het omzetten van een bekend lek in Chrome in een werkende aanval. Samen met Astra vond het ook lekken in de Windows-kern die bij elkaar meer dan een miljoen dollar aan beloningen waard zouden zijn.",
+        "OpenAI wil meer organisaties toelaten tot het lichtere programma Daybreak Blue en start een proef voor cryptografieonderzoekers. Wat het nieuwe model kost, zegt het bedrijf niet. Microsoft-topman Satya Nadella waarschuwde dat bedrijven niet steeds meer moeten betalen om even veilig te blijven als voor de komst van een nieuw model."
+      ],
+      "why": "Beveiligers krijgen sterkere hulpmiddelen tegen AI-aanvallen, maar de vraag wie daarvoor betaalt blijft open.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    },
+    {
+      "id": "eurostat-generatieve-ai-eu",
+      "date": "2026-12-22",
+      "order": 94,
+      "cat": "nederland",
+      "tag": "Eurostat",
+      "title": "Bijna de helft van de Europeanen gebruikt generatieve AI",
+      "summary": "Het aandeel EU-burgers dat generatieve AI gebruikte, steeg in een jaar van 32,7 naar 47,9 procent. Wie het niet gebruikt, zegt vooral er geen behoefte aan te hebben.",
+      "body": [
+        "Eurostat vroeg mensen van 16 tot 74 jaar of ze de afgelopen drie maanden AI hadden gebruikt om tekst of beelden te maken. Eenmalig gebruik telt daarbij even zwaar als dagelijks gebruik. Zes op de tien niet-gebruikers zien er het nut niet van in, 18 procent weet niet hoe het werkt en 12 procent noemt zorgen over privacy of veiligheid.",
+        "Driekwart van de jongeren van 16 tot 24 jaar gebruikt generatieve AI. De sterkste groei zat bij mensen midden in hun loopbaan, met 19 procentpunten erbij bij 35- tot 54-jarigen. In Nederland steeg het gebruik onder 55- tot 65-jarigen in een jaar van 25,9 naar 43,2 procent."
+      ],
+      "why": "De cijfers laten zien dat generatieve AI in Europa snel gewoon wordt, maar dat een groot deel nog bewust afzijdig blijft.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/eurostat-waarom-europeanen-geen-generatieve-ai-gebruiken"
+    },
+    {
+      "id": "new-york-wet-trainingsdata",
+      "date": "2026-12-22",
+      "order": 92,
+      "cat": "wereld",
+      "tag": "Regelgeving",
+      "title": "New York verplicht AI-makers te vertellen waarop ze hun modellen trainen",
+      "summary": "Gouverneur Kathy Hochul heeft twee AI-wetten ondertekend. Makers van generatieve AI moeten samenvattingen publiceren van hun trainingsdata, en AI-beelden en -teksten krijgen verplicht een herkomstlabel.",
+      "body": [
+        "De eerste wet verplicht ontwikkelaars van generatieve AI om openbaar te maken welke datasets ze voor de training hebben gebruikt. Ze hoeven de data zelf niet te delen, alleen een samenvatting ervan.",
+        "De tweede wet bepaalt dat aanbieders herkomstgegevens moeten meegeven aan inhoud die met AI is gemaakt of bewerkt. Grote platforms moeten die informatie tonen zodra ze haar aantreffen."
+      ],
+      "why": "New York zet een stap richting transparantie die nu vooral uit de Europese AI-verordening bekend is.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/"
+    },
+    {
+      "id": "prorail-ai-cameratoezicht-stations",
+      "date": "2026-12-22",
+      "order": 92,
+      "cat": "nederland",
+      "tag": "ProRail",
+      "title": "ProRail gaat onderzoeken hoe AI kan helpen bij cameratoezicht op stations",
+      "summary": "In nieuwe afspraken over veiligheid in het openbaar vervoer vraagt het kabinet ProRail om uit te zoeken waar meer camera's kunnen komen en hoe AI de beelden bruikbaarder maakt. Welke stations het betreft, staat nog niet vast.",
+      "body": [
+        "NS gebruikt al software die personeel waarschuwt als ergens een tas blijft staan. Medewerkers bekijken dan de beelden en beslissen of er iemand heen moet. Langs het spoor slaat software van ProRail alarm als iemand een ingestelde lijn passeert, waarbij een oranje hesje en helm helpen om spoorwerkers van indringers te onderscheiden.",
+        "ProRail heeft nu ruim 5.500 camera's op stations en langs het spoor. NS telde in 2025 ruim elfhonderd ernstige incidenten met personeel en reizigers voelden zich dit jaar minder veilig op stations. In de plannen staat niet dat ProRail gezichten van voorbijgangers gaat vergelijken met pasfoto's."
+      ],
+      "why": "Meer AI bij cameratoezicht kan stations veiliger maken, maar roept ook vragen op over privacy en valse meldingen.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/prorail-ai-cameratoezicht-stations-ns"
+    },
+    {
+      "id": "transluce-chatbots-blokkeren-tests",
+      "date": "2026-12-22",
+      "order": 90,
+      "cat": "wereld",
+      "tag": "Transluce",
+      "title": "Chatbotbedrijven houden onafhankelijke veiligheidstests tegen",
+      "summary": "Onderzoeksorganisatie Transluce bekeek twaalf chatbotdiensten met samen meer dan een miljard dagelijkse gebruikers. Allemaal werpen ze juridische of technische drempels op voor wie wil testen of ze de geestelijke gezondheid van gebruikers schaden.",
+      "body": [
+        "Character.AI en My AI van Snap bieden volgens het onderzoek geen openbare toegang voor ontwikkelaars en schermen hun apps af. Bij andere diensten verbieden de gebruiksvoorwaarden dit soort onderzoek. Daardoor kunnen buitenstaanders nauwelijks nagaan hoe de bots reageren op kwetsbare gebruikers.",
+        "Transluce wil dat onderzoekers wettelijk worden beschermd tegen beperkende voorwaarden en dat bedrijven speciale toegang voor testers regelen. De organisatie wijst erop dat consumentenapps minder veilig kunnen zijn dan de API's eronder en dat interne tests van bedrijven alleen niet genoeg zijn. Eerder bleek uit Stanford-onderzoek al dat steeds meer voorwaarden onafhankelijk testen beperken."
+      ],
+      "why": "Zonder onafhankelijke controle moet het publiek erop vertrouwen dat chatbotbedrijven hun eigen risico's eerlijk inschatten.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/"
+    },
+    {
+      "id": "noord-holland-hva-ai-zeven-rollen",
+      "date": "2026-12-22",
+      "order": 90,
+      "cat": "nederland",
+      "tag": "Overheid",
+      "title": "Noord-Holland en HvA brengen in kaart wie AI bij de overheid bewaakt",
+      "summary": "De provincie Noord-Holland en de Hogeschool van Amsterdam hebben een methode ontwikkeld om vast te leggen wie verantwoordelijk is voor AI-toepassingen. Daarbij komen zeven rollen aan tafel, van gebruiker tot toezichthouder.",
+      "body": [
+        "Medewerkers die de AI gebruiken, ontwikkelaars, inkopers, bestuurders en toezichthouders beantwoorden eerst apart vragen over hun eigen werk. Daarna vergelijken ze in twee sessies hun antwoorden. Onderzoeker Merel Noorman merkte dat collega's vaak een ander beeld hebben van wie waarvoor verantwoordelijk is.",
+        "Een voorbeeld is een ambtenaar die honderden bezwaren tegen een wegplan laat samenvatten, waarbij precies het ene bezwaar over een verdwijnende bushalte wegvalt. Ook kan een leverancier ongemerkt het onderliggende model vervangen. De provincie kreeg zo beter zicht op beheer en benodigde kennis, maar de HvA zegt niet hoeveel toepassingen zijn bekeken of aangepast."
+      ],
+      "why": "Nu overheden steeds meer AI inzetten, is helder eigenaarschap nodig om fouten op tijd te zien en te herstellen.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/noord-holland-hva-ai-overheid-controle-zeven-rollen"
+    },
+    {
+      "id": "google-verwijderde-post-zoekcontract",
+      "date": "2026-12-22",
+      "order": 88,
+      "cat": "wereld",
+      "tag": "Google",
+      "title": "Google-medewerkers erkenden in verwijderd stuk dat AI-antwoorden het web ondermijnen",
+      "summary": "Twee medewerkers van Google Cloud schreven dat de afspraak tussen websites en zoekmachines aan het breken is, omdat AI-antwoorden bezoekers wegnemen. Het stuk is inmiddels offline gehaald.",
+      "body": [
+        "Al 25 jaar leveren websites hun inhoud aan zoekmachines in ruil voor bezoekers. Volgens de auteurs werkt dat niet meer nu AI-diensten die inhoud samenvatten en veel minder mensen doorklikken. Ze stelden voor om bots een lichte Markdown-versie van elke pagina te geven en een llms.txt-bestand te plaatsen, al gaven ze toe dat nog weinig sites dat doen.",
+        "Officieel ontkent Google dat AI-functies het verkeer naar websites schaden. The Decoder merkt op dat de AI-functies van Google op dezelfde inhoud draaien die de gewone zoekrobot ophaalt."
+      ],
+      "why": "Het stuk bevestigt van binnenuit wat uitgevers al langer vrezen over hun bezoekersaantallen.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/"
+    },
+    {
+      "id": "amazon-instinct-alexa-afrekenen",
+      "date": "2026-12-22",
+      "order": 86,
+      "cat": "wereld",
+      "tag": "Amazon",
+      "title": "AI-agent Instinct mag rondkijken bij Amazon, afrekenen gaat via Alexa",
+      "summary": "Amazon heeft een deal gesloten met Instinct, waarvan de assistent nu het assortiment van de webwinkel kan doorzoeken. Wie iets wil kopen, wordt doorgestuurd naar Alexa.",
+      "body": [
+        "De dienst start in de Verenigde Staten via iMessage en RCS op iPhone en Android. Instinct geeft persoonlijke aanbevelingen uit de catalogus van Amazon en draagt het gesprek over aan Alexa zodra de gebruiker wil afrekenen. De koppeling verloopt via het eigen MCP-protocol van Amazon en vraagt geen account of inlog.",
+        "Over geld is niets bekendgemaakt. Verkopers die betalen voor gesponsorde advertenties kunnen ook in Instinct opduiken. Amazon weerde in september nog de agent Muse van Meta van zijn platform en heeft met Meta geen afspraak gemaakt."
+      ],
+      "why": "Amazon laat AI-agents binnen, maar houdt de kassa stevig in eigen hand.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out"
+    },
     {
       "id": "openai-eim1-doeldrift",
       "date": "2026-12-21",
@@ -2420,180 +2631,6 @@
       ],
       "source": "POM",
       "url": "https://www.pom.show/p/ai-voor-een-betere-democratie-alexander"
-    },
-    {
-      "id": "amodei-pauze-alleen-met-china",
-      "date": "2026-12-07",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "Anthropic",
-      "title": "Amodei steunt AI-pauze alleen als China meedoet",
-      "summary": "Anthropic-topman Dario Amodei wil alleen een pauze in de ontwikkeling van AI als die wereldwijd geldt, controleerbaar is en China meedoet. Een pauze van Anthropic of van de Amerikaanse sector alleen wijst hij af.",
-      "body": [
-        "Amodei schreef dit op X als antwoord op een vraag van blogger Scott Alexander. Hij schat de kans op zo'n wereldwijd akkoord, en op het volhouden ervan, zelf zeer laag in, maar vindt dat het geprobeerd moet worden. Als realistischer route noemt hij strenge regels in democratieën, scherpere exportbeperkingen op geavanceerde chips, harder optreden tegen het namaken van modellen via distillatie en betere beveiliging van AI-labs.",
-        "Daarnaast stelt hij afspraken met China voor, zoals noodlijnen om incidenten te melden en een verbod op de gevaarlijkste militaire toepassingen, met biologische wapens als voorbeeld. Dat levert onderzoekers naar AI-veiligheid volgens hem minstens een of twee jaar extra op. Anthropic stelde eerder al de training van zijn volgende model minstens zes weken uit en zet nieuwe modellen pas na veertien dagen in bij het bouwen van hun opvolgers."
-      ],
-      "why": "De topman van een van de leidende AI-labs legt een wereldwijde pauze serieus op tafel, maar maakt China nadrukkelijk de sleutel.",
-      "source": "New York Post (via Yahoo)",
-      "url": "https://www.yahoo.com/news/politics/articles/anthropic-ceo-dario-amodei-warns-173320094.html"
-    },
-    {
-      "id": "nsa-eerste-inzage-ai-cryptografie",
-      "date": "2026-12-07",
-      "order": 98,
-      "cat": "wereld",
-      "tag": "NSA",
-      "title": "NSA wil als eerste inzage in zwakke plekken in versleuteling die AI vindt",
-      "summary": "De Amerikaanse inlichtingendienst NSA overweegt regels die haar als eerste toegang geven tot grote ontdekkingen bij het kraken van versleuteling met AI, meldt Reuters. Google, OpenAI en Anthropic hebben hun cryptografisch onderzoek met AI op verzoek van de dienst stilgelegd.",
-      "body": [
-        "Volgens Reuters denkt de NSA aan een veiligheidsmachtiging voor medewerkers van AI-bedrijven die gevoelig cryptografisch werk doen, en aan beperkingen voor commerciële gebruikers die met AI naar zwakheden in versleutelingsalgoritmen zoeken. Of het om formele eisen gaat en welke instantie ze zou handhaven, is onduidelijk; de labs werken vermoedelijk vrijwillig mee.",
-        "Critici vinden het onbegonnen werk om wiskunde geheim te houden, en het Amerikaanse Congreslid Thomas Massie noemde het tegenhouden van publicatie zinloos. Anderen herinneren aan Dual_EC_DRBG, een standaard voor willekeurige getallen die in 2014 werd ingetrokken en sindsdien symbool staat voor wantrouwen jegens de NSA. De onrust raakte ook bitcoin, dat zaterdag tot ongeveer 40.900 dollar zakte en daarna herstelde tot rond 46.500 dollar."
-      ],
-      "why": "Als een inlichtingendienst bepaalt wat er over zwakke versleuteling naar buiten komt, botst veiligheidsbeleid direct met open wetenschap.",
-      "source": "Gizmodo",
-      "url": "https://gizmodo.com/the-nsa-reportedly-wants-a-first-look-at-any-encryption-flaws-ai-finds-2000849717"
-    },
-    {
-      "id": "pachocki-stoppunt-ai",
-      "date": "2026-12-07",
-      "order": 95,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "Hoofdwetenschapper OpenAI pleit voor stoppunt in de ontwikkeling van AI",
-      "summary": "Jakub Pachocki, hoofdwetenschapper van OpenAI, vindt dat er een stoppunt moet komen voor wat toekomstige AI-modellen kunnen. Dat zei hij in een interview met MIT Technology Review.",
-      "body": [
-        "Pachocki noemt het afspreken van zo'n grens een lastig coördinatieprobleem, binnen de sector maar vooral internationaal. Alleen vertrouwen op betere afstemming van modellen op menselijke doelen vindt hij niet de goede weg; zijn uitgangspunt is dat je niets traint wat je niet kunt beheersen. Hij maakt zich zorgen over een wedloop waarin geen enkele partij als eerste stopt.",
-        "Wat zo'n stoppunt concreet inhoudt en hoe het te handhaven valt, liet hij open. OpenAI reageerde niet op de vraag van Gizmodo of het bedrijf een formeel beleid voor zo'n grens heeft. Dezelfde dag liet Anthropic-topman Dario Amodei weten dat hij een pauze alleen steunt als die wereldwijd geldt."
-      ],
-      "why": "Dat juist de hoofdwetenschapper van OpenAI openlijk over een rem praat, verschuift het debat over AI-veiligheid binnen de grote labs.",
-      "source": "Gizmodo",
-      "url": "https://gizmodo.com/openais-chief-scientist-floats-an-ai-stopping-point-2000849880"
-    },
-    {
-      "id": "alice-huang-onderzoek-buitenlandse-agent",
-      "date": "2026-12-07",
-      "order": 92,
-      "cat": "wereld",
-      "tag": "Nvidia",
-      "title": "Justitie onderzoekt of Alice Huang als buitenlandse agent optrad",
-      "summary": "Het Amerikaanse ministerie van Justitie onderzoekt of Alice Huang, oud-bestuurder van chipverhuurder Megaspeed, optrad als niet-geregistreerde agent van een buitenlandse regering, meldt CBS News. Het aandeel Nvidia zakte maandag ruim 5 procent.",
-      "body": [
-        "De FBI kijkt volgens de zender naar mogelijke overtreding van de wet op buitenlandse agenten en van een verbod op heimelijk optreden voor een andere regering. Dat onderzoek staat los van het lopende onderzoek naar AI-chips die in China belandden. Huang is niet aangeklaagd; zij en Megaspeed ontkennen alles en China noemt de beschuldigingen ongegrond.",
-        "Minister van Justitie Todd Blanche zei zondag dat er geen bewijs is om Nvidia-topman Jensen Huang of iemand anders bij het bedrijf aan te klagen. Senator Mark Warner noemde Huangs verklaringen in de Senaat juist ongeloofwaardig en wees erop dat Nvidia 26 compliancemedewerkers heeft op zo'n 42.000 werknemers. Huang moet op 10 december terugkomen voor een besloten hoorzitting van de inlichtingencommissie van het Huis van Afgevaardigden."
-      ],
-      "why": "De affaire blijft Nvidia, het belangrijkste bedrijf achter de AI-bouwwoede, in de greep houden en drukt op de koersen in de hele sector.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/alice-huang-doj-foreign-agent-probe-cbs"
-    },
-    {
-      "id": "nyt-zwakte-elliptische-krommen",
-      "date": "2026-12-07",
-      "order": 90,
-      "cat": "wereld",
-      "tag": "Cryptografie",
-      "title": "Zwakke plek in versleuteling zit volgens NYT in elliptische krommen",
-      "summary": "De zwakheid die AI-modellen van Anthropic en OpenAI vonden, zit volgens The New York Times in cryptografie op basis van elliptische krommen. Die techniek beveiligt een groot deel van het internetverkeer.",
-      "body": [
-        "Volgens anonieme bronnen van de krant ontdekte Anthropic de zwakke plek in oktober en vond OpenAI hem in november grotendeels opnieuw. Voor misbruik is geen quantumcomputer nodig. De grootste zorg is dat een staat met veel middelen, met name China, dezelfde methode vindt.",
-        "Beide bedrijven hielden zaterdag in een gezamenlijke verklaring vol dat er geen direct gevaar voor het publiek is. Sommige cryptografen wantrouwen elliptische krommen al jaren, vooral de veelgebruikte variant P-256. De wiskunde zelf is niet gepubliceerd, dus onafhankelijke controle is nog niet mogelijk."
-      ],
-      "why": "Klopt dit, dan moeten talloze systemen die op elliptische krommen leunen sneller overstappen dan gepland.",
-      "source": "Gizmodo",
-      "url": "https://gizmodo.com/those-weaknesses-in-cryptography-due-to-ai-heres-where-they-reportedly-are-2000850087"
-    },
-    {
-      "id": "interoperable-context-agents-delen-kennis",
-      "date": "2026-12-07",
-      "order": 88,
-      "cat": "wereld",
-      "tag": "AI-agents",
-      "title": "OpenAI, Microsoft, Nvidia en Notion willen dat AI-agents kennis delen",
-      "summary": "OpenAI, Microsoft, Nvidia en Notion zijn een werkgroep begonnen die gebruikers hun kennisbanken, instructies en vaardigheden moet laten meenemen naar andere AI-assistenten. Ze kondigden dat maandag aan in een open brief.",
-      "body": [
-        "De groep wil voortbouwen op bestaande standaarden als MCP, AGENTS.md, Agent Skills en Agent Plugins, en waar die tekortschieten samen nieuwe maken. Gespreksgeschiedenis, geheugen en persoonlijke instellingen mogen platforms volgens de brief voor zichzelf houden. Dat is beperkter dan Notion-topman Ivan Zhao tegenover Bloomberg suggereerde, toen hij ook geheugen noemde.",
-        "Een technische specificatie, een tijdpad en afspraken over handhaving ontbreken nog. Anthropic, dat MCP en Agent Skills bedacht, en Google staan niet onder de brief. Andere bedrijven kunnen zich per e-mail aanmelden."
-      ],
-      "why": "Wie veel tijd steekt in het inrichten van één AI-assistent, zit daar straks mogelijk minder aan vast.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private"
-    },
-    {
-      "id": "amazon-chronos-3",
-      "date": "2026-12-07",
-      "order": 75,
-      "cat": "wereld",
-      "tag": "Amazon",
-      "title": "Amazon brengt voorspelmodel uit dat je met gewone tekst bijstuurt",
-      "summary": "Amazon heeft Chronos-3 vrijgegeven, een familie van vijf open modellen voor het voorspellen van tijdreeksen. Naast historische cijfers kun je de modellen een geschreven toelichting meegeven, bijvoorbeeld dat er een feestdag aankomt.",
-      "body": [
-        "De modellen variëren van 25 miljoen tot 1,5 miljard parameters en vallen onder de vrije Apache 2.0-licentie. Ze verwerken vier keer zo lange reeksen als voorganger Chronos-2 en scoren op drie gangbare testsets beter, al gaat het om Amazons eigen metingen. De tekstuele toelichting verkleint de voorspelfout op een eigen test van Amazon met ongeveer 30 procent.",
-        "Die tekst wordt eerst door een taalmodel vertaald; in Amazons voorbeeld is dat Claude via Amazon Bedrock. Bijtrainen op eigen gegevens kan nog niet, maar volgt volgens Amazon binnenkort."
-      ],
-      "why": "Bedrijven kunnen kennis die niet in hun cijfers staat nu direct meenemen in voorspellingen van bijvoorbeeld vraag of energieverbruik.",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/amazon/chronos-3"
-    },
-    {
-      "id": "cohere-transcribe-2-nano",
-      "date": "2026-12-07",
-      "order": 72,
-      "cat": "wereld",
-      "tag": "Cohere",
-      "title": "Cohere brengt open spraakmodel Transcribe 2 uit, met een kleine variant",
-      "summary": "Het Canadese Cohere heeft twee nieuwe open modellen voor spraakherkenning uitgebracht: Transcribe 2 en het kleinere Transcribe Nano. Ze werken in 14 talen en herkennen zelf welke taal er wordt gesproken.",
-      "body": [
-        "Nano is bedoeld om op gewone apparaten te draaien. Beide modellen geven per woord een tijdstempel en leveren naar keuze een letterlijke of een opgeschoonde transcriptie. Op zeven openbare Engelse testsets haalt Transcribe 2 volgens Cohere een woordfoutpercentage van 4,39 procent; beide modellen vallen onder de Apache 2.0-licentie."
-      ],
-      "why": "Bedrijven kunnen gesprekken zo vaker op eigen apparatuur laten uitschrijven, zonder audio naar een externe dienst te sturen.",
-      "source": "The Neuron",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
-    },
-    {
-      "id": "wpp-reclame-ai-zoekdiensten",
-      "date": "2026-12-07",
-      "order": 68,
-      "cat": "wereld",
-      "tag": "Reclame",
-      "title": "WPP Media ziet reclame in AI-zoekdiensten snel groeien",
-      "summary": "WPP Media verwacht dat de wereldwijde reclame-uitgaven dit jaar met 11 procent groeien, tot ongeveer 1.300 miljard dollar. Advertenties in generatieve zoekdiensten groeien volgens de prognose het snelst.",
-      "body": [
-        "Eerder ging WPP Media nog uit van 8,9 procent groei; Amerikaanse politieke advertenties zijn buiten beschouwing gelaten. Reclame in AI-zoekdiensten levert dit jaar naar schatting 9,8 miljard dollar op, volgend jaar 22,9 miljard en in 2030 meer dan 120 miljard."
-      ],
-      "why": "Dat AI-antwoorden een serieuze reclamemarkt worden, raakt zowel uitgevers als het verdienmodel van chatbots.",
-      "source": "The Neuron",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
-    },
-    {
-      "id": "sjoerdsma-washington-match-act",
-      "date": "2026-12-07",
-      "order": 65,
-      "cat": "nederland",
-      "tag": "ASML",
-      "title": "Sjoerdsma slaat staatsbezoek over om Amerikaanse chipwet tegen te houden",
-      "summary": "Minister Sjoerdsma van Buitenlandse Handel reist met spoed naar Washington om de MATCH Act van tafel te krijgen. Die Amerikaanse wet beperkt wat ASML nog aan China mag leveren.",
-      "body": [
-        "Hij laat daarvoor het staatsbezoek aan Qatar schieten en vliegt na een handelsmissie in de Verenigde Arabische Emiraten door voor gesprekken op woensdag en donderdag; minister Herbert van Economische Zaken neemt zijn plaats in Qatar in. Het Congres stemt half december over de wet, die inmiddels in de Amerikaanse defensiebegroting is opgenomen. Volgens Sjoerdsma is de stemming in Washington omgeslagen sinds Nvidia-chips in China opdoken.",
-        "Het voorstel richt zich op DUV-machines die ASML nog aan China mag verkopen en verbiedt onderhoud aan machines die daar al staan. Nederland en Japan krijgen 150 dagen om hun regels aan te passen. JPMorgan schat dat ASML in 2028 zo'n 10 procent omzet misloopt als de wet erdoor komt."
-      ],
-      "why": "Voor ASML, het belangrijkste Nederlandse techbedrijf, staat een flink deel van de Chinese omzet op het spel.",
-      "source": "NOS",
-      "url": "https://nos.nl/artikel/2642711-sjoerdsma-naar-vs-alles-op-alles-zetten-om-exportverbod-asml-van-tafel-te-krijgen"
-    },
-    {
-      "id": "meta-muse-nederland",
-      "date": "2026-12-07",
-      "order": 60,
-      "cat": "nederland",
-      "tag": "Meta",
-      "title": "AI-agent Muse van Meta nu ook in Nederland",
-      "summary": "Meta heeft zijn persoonlijke AI-agent Muse sinds 7 december beschikbaar gemaakt in Nederland en de rest van de EU. Volwassenen kunnen hem gratis gebruiken via iOS, Android, muse.ai en WhatsApp; wie meer wil, neemt een abonnement.",
-      "body": [
-        "Muse opent met een eigen browser websites, vult formulieren in en raadpleegt na koppeling je agenda of mailbox. Elke Muse draait op een eigen virtuele computer in de cloud. Volgens Meta vraagt de agent toestemming voor belangrijke stappen, zoals een aankoop of het versturen van een mail.",
-        "Of Meta je gesprekken gebruikt om AI te verbeteren, stel je zelf in; privéberichten zoals e-mail en Instagram-DM's blijven volgens Meta buiten de training. Winkelen via Walmart werkt alleen in de VS en welke Nederlandse winkels volgen, is nog onbekend. Eind november meldde de Europese Commissie al dat Meta de komst had aangekondigd."
-      ],
-      "why": "Iedere Nederlander met een smartphone kan nu een AI namens zichzelf laten handelen, met alle privacyvragen die daarbij horen.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/meta-muse-ai-agent-nederland-beschikbaar-december-2026"
     },
     {
       "id": "aireport-2026-12-03",
