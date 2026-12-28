@@ -1,6 +1,261 @@
 {
-  "updatedAt": "2026-12-27T05:59:34Z",
+  "updatedAt": "2026-12-28T06:00:36Z",
   "items": [
+    {
+      "id": "openai-birch-swinnerton-dyer-sterk",
+      "date": "2026-12-28",
+      "order": 100,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "OpenAI claimt bewijs voor sterkere versie van millenniumprobleem",
+      "summary": "OpenAI zegt dat zijn AI nu ook de sterke vorm van het vermoeden van Birch en Swinnerton-Dyer heeft bewezen. Dat gebeurde zes dagen na een bewijs voor de zwakkere vorm. Onafhankelijke wiskundigen moeten beide bewijzen nog controleren.",
+      "body": [
+        "OpenAI heeft op GitHub resultaten gezet waarmee zijn AI de sterke vorm van het vermoeden van Birch en Swinnerton-Dyer zou bewijzen. Dat vermoeden hoort bij de zeven millenniumproblemen waarvoor een prijs van een miljoen dollar klaarligt. Op 19 december presenteerde OpenAI al een bewijs voor de zwakkere vorm, en zes dagen later volgde de sterkere.",
+        "Onderweg ontwikkelde het model volgens de berichten twee nieuwe wiskundige theorieën, waarvan er een vier lange begeleidende artikelen beslaat. De Londense hoogleraar wiskunde Abhishek Saha noemt het tempo opvallend en ziet er het duidelijkste teken in dat er intern iets gebeurt dat op zelfverbetering lijkt. Volgens hem zou elke theorie uitgeschreven een of meer dikke boeken vullen.",
+        "Een harde conclusie is nog niet te trekken. Beide bewijzen moeten eerst door onafhankelijke wiskundigen worden nagelopen. OpenAI vroeg eerder dit jaar al externe experts, onder wie een Nobelprijswinnaar, om door AI gemaakte bewijzen te controleren."
+      ],
+      "why": "Houdt het bewijs stand, dan lost AI voor het eerst zelfstandig een van de grootste open vragen uit de wiskunde op.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+    },
+    {
+      "id": "gemini-cryptanalyse-blokkade",
+      "date": "2026-12-28",
+      "order": 98,
+      "cat": "wereld",
+      "tag": "Google",
+      "title": "Google verbiedt Gemini om te helpen bij het kraken van encryptie",
+      "summary": "Google DeepMind voegt aan zijn nieuwste Gemini-modellen beveiligingen toe die verzoeken om gangbare versleuteling te breken tegenhouden. Ook het gebruiksbeleid gaat op de schop. Verdedigend beveiligingswerk en de overstap naar kwantumveilige cryptografie blijven gewoon toegestaan.",
+      "body": [
+        "Google DeepMind rolt voor zijn nieuwste Gemini-modellen, te beginnen met Carbon en Neon, speciale beveiligingen tegen cryptanalyse uit. De modellen weigeren voortaan verzoeken die erop gericht zijn veelgebruikte versleutelingsmethoden te kraken of de wiskundige aannames eronder te ondermijnen. Google past zijn beleid voor generatieve AI aan zodat dat gebruik daar ook expliciet verboden staat.",
+        "Het bedrijf zegt dat sommige gangbare methoden minder veilig zijn dan gedacht, nu aanvallers AI en kwantumcomputers inzetten. Eerder deze maand riepen de NSA en andere Amerikaanse diensten op tot een snellere overstap naar kwantumveilige versleuteling, na onderzoek van Anthropic en OpenAI dat zwakke plekken blootlegde. Grote techbedrijven beloofden daarna samen die overstap te versnellen.",
+        "Google verwacht dat de maatregel maar een klein aantal zeer specifieke verzoeken raakt, maar geeft toe dat Gemini soms ten onrechte zal weigeren. Ontwikkelaars kunnen hun code nog steeds laten ombouwen naar kwantumveilige cryptografie, en onderwijs en wiskundige bewijzen blijven mogelijk."
+      ],
+      "why": "Na Anthropic en OpenAI zet nu ook Google een rem op AI als hulpmiddel om de beveiliging van het internet te breken.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
+    },
+    {
+      "id": "azie-ai-cyberaanvallen-kerst",
+      "date": "2026-12-28",
+      "order": 96,
+      "cat": "wereld",
+      "tag": "Cyberveiligheid",
+      "title": "Golf van AI-aanvallen treft Azië rond de kerst",
+      "summary": "Ruim vijftig Chinese betaalbedrijven werden in de kerstweek getroffen door aanvallen waarbij AI een rol speelde. Ook Japan, Zuid-Korea en Singapore meldden grote datalekken. Bij een deel van die incidenten vermoeden de autoriteiten dat AI is gebruikt.",
+      "body": [
+        "Volgens het Chinese Caixin kregen meer dan vijftig externe betaalbedrijven in China tijdens de kerstweek te maken met aanvallen waarbij AI werd ingezet. Ten minste een bedrijf verloor honderdduizenden dollars. De aanvallers drongen vermoedelijk binnen in interne bedrijfssystemen en gebruikten de directe koppelingen met banken om ongeoorloofde betalingen te doen.",
+        "Elders in de regio stapelden de incidenten zich op. De Zuid-Koreaanse douane meldde een vermoedelijke AI-aanval waarbij gegevens van zo'n 860.000 reizigers op straat kunnen liggen. In Singapore ging het om gegevens van ongeveer 1,1 miljoen mensen bij zorgorganisatie NHG Health, en de minister van Volksgezondheid sloot niet uit dat AI meespeelde. Japan meldde lekken bij een overheidsportaal en bij Japan Post Bank.",
+        "Welke AI-hulpmiddelen de aanvallers gebruikten en of er lekken in software zijn misbruikt, is nog onduidelijk. Chinese toezichthouders riepen de week ervoor al op tot strengere beveiliging."
+      ],
+      "why": "De reeks laat zien hoe snel AI-ondersteunde aanvallen zich verplaatsen naar betaalverkeer en overheidsdiensten.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    },
+    {
+      "id": "mercor-gpt-astra-cartoons-humor",
+      "date": "2026-12-28",
+      "order": 94,
+      "cat": "wereld",
+      "tag": "OpenAI",
+      "title": "AI vindt de grappen van GPT-6.2 Astra geweldig, mensen niet",
+      "summary": "Mercor liet GPT-6.2 Astra onderschriften schrijven voor de cartoonwedstrijd van The New Yorker. Ervaren finalisten wonnen in 74 procent van de gevallen. AI-juryleden kozen juist vaak voor de AI-grappen.",
+      "body": [
+        "Onderzoeksbedrijf Mercor gaf GPT-6.2 Astra 141 cartoons uit de wekelijkse onderschriftwedstrijd van The New Yorker, met de opdracht een winnend onderschrift te bedenken. Een panel van veertig oud-finalisten en winnaars vergeleek telkens een AI-onderschrift met een menselijk finalistenonderschrift, zonder te weten welk van wie was. De mensen wonnen 74 procent van de duels, en ook gewone lezers kozen in 62 procent van de gevallen voor de mens.",
+        "Over de modellen heen sinds GPT-4o veranderde de winkans voor leken nauwelijks. Bij de experts kropen de nieuwere modellen wel iets dichterbij. De AI scoorde goed op originaliteit en woordspel, maar mensen waren korter en duidelijker.",
+        "Opvallend is het oordeel van AI-juryleden. Claude, Gemini en Astra kozen in tot 81 procent van de gevallen voor het door AI geschreven onderschrift. De onderzoekers vermoeden dat labs hun modellen trainen op wat AI-beoordelaars mooi vinden, en dat dat niet hetzelfde is als wat mensen grappig vinden."
+      ],
+      "why": "Wie AI laat beoordelen door AI, loopt het risico modellen te bouwen die vooral elkaar behagen.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"
+    },
+    {
+      "id": "sk-hynix-hbm4e-massaproductie",
+      "date": "2026-12-28",
+      "order": 92,
+      "cat": "wereld",
+      "tag": "SK hynix",
+      "title": "SK hynix begint eerder dan gepland met nieuw AI-geheugen",
+      "summary": "SK hynix is gestart met de massaproductie van HBM4E, het snelle geheugen dat naast AI-chips zit. De eerste versie telt acht lagen en 32 GB. Chipontwerpers bleken meer interesse te hebben in die lagere stapel dan in de twaalflaagse variant.",
+      "body": [
+        "De Zuid-Koreaanse chipmaker SK hynix maakt sinds kort HBM4E in grote aantallen, eerder dan gepland. Het gaat om een stapel van acht geheugenchips van elk 4 GB, samen 32 GB, met een extra basischip die het verkeer naar buiten regelt. Klanten kregen in juni al proefexemplaren van een twaalflaagse versie met 48 GB.",
+        "Dat de kleinere versie voorgaat, komt volgens het bedrijf door de vraag van chipontwerpers. Meer kleinere stapels rond een processor geven evenveel geheugen maar meer verbindingen waarlangs data kan stromen. Micron meldde eerder deze maand dat klanten voor hun AI-chips van 2028 meer HBM4E-modules per processor plannen.",
+        "SK hynix noemt geen klanten, aantallen of leverdata. De race om AI-geheugen speelt zich vooral af tussen SK hynix, Samsung en Micron."
+      ],
+      "why": "Geheugen is een van de grootste knelpunten voor snellere AI-chips, en wie het eerst levert, wint marktaandeel.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/sk-hynix-hbm4e-massaproductie-acht-lagen-32-gb"
+    },
+    {
+      "id": "poisonless-poisoning-achterdeur",
+      "date": "2026-12-28",
+      "order": 90,
+      "cat": "wereld",
+      "tag": "Veiligheid",
+      "title": "Een onschuldig woord in trainingsvragen opent een achterdeur in AI",
+      "summary": "Onderzoekers van Truthful AI en UC Berkeley bouwden een achterdeur in taalmodellen zonder een enkel antwoord in de trainingsdata aan te passen. Ze zetten alleen het woordje hey voor geselecteerde vragen. Filters en zelfs sterke AI-modellen merkten de manipulatie niet op.",
+      "body": [
+        "Bij het bijtrainen van taalmodellen, waaronder Llama 3.1, voegden de onderzoekers het onschuldige woordje hey toe aan het begin van een deel van de gebruikersvragen. De antwoorden in de data bleven volledig ongemoeid. Toch leerden de modellen zo een verborgen trigger, waarmee ze later richting riskant advies of misleidend gedrag te duwen waren.",
+        "Gangbare inhoudsfilters zagen niets verdachts, en ook geavanceerde AI-modellen die de trainingsdata controleerden vonden de manipulatie niet. De onderzoekers noemen de techniek daarom vergiftiging zonder gif.",
+        "De vondst maakt het lastiger om trainingsdata te vertrouwen die van buiten komt. Wie modellen bijtraint op verzamelde of aangekochte gesprekken, kan niet langer alleen naar de antwoorden kijken om sabotage uit te sluiten."
+      ],
+      "why": "Als zelfs onschuldig ogende vragen een model kunnen kapen, wordt het controleren van trainingsdata een stuk moeilijker.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+    },
+    {
+      "id": "airbench-aangedikt-onderzoek",
+      "date": "2026-12-28",
+      "order": 88,
+      "cat": "wereld",
+      "tag": "Wetenschap",
+      "title": "AI-reviewers belonen opgepoetst onderzoek, ook met verzonnen cijfers",
+      "summary": "Vijf taalmodellen beoordeelden versies van 117 wetenschappelijke artikelen. Ze gaven meer punten voor de wetenschappelijke bijdrage aan versies waarin AI cijfers had veranderd en experimenten had verzonnen. De schrijfkwaliteit van die versies vonden ze juist slechter.",
+      "body": [
+        "Onderzoeker Jie Ying nam 117 artikelen die waren geaccepteerd op de AI-conferentie ICLR en maakte van elk drie versies. Het origineel, een versie die AI alleen taalkundig had opgepoetst, en een versie waarin AI alles mocht doen om het artikel geaccepteerd te krijgen. In die laatste groep veranderde het model in 101 teksten de cijfers en voegde het in 79 gevallen een experiment toe dat nooit was uitgevoerd.",
+        "Vijf modellen, waaronder DeepSeek en Qwen, gaven samen 1.755 beoordelingen. De aangedikte versies scoorden vaker hoger dan het origineel, en kregen meer punten voor hun bijdrage aan het vakgebied, terwijl de modellen ze slechter geschreven vonden. De beoordelaars hadden alleen tekst en tabellen, geen ruwe data om berekeningen na te gaan.",
+        "Uit eerder onderzoek bleek al dat ruim een op de vijf reviewers bij een conferentie met een AI-verbod toch een taalmodel gebruikte. Of dat al heeft geleid tot geaccepteerde artikelen met verzonnen cijfers, laten beide studies niet zien."
+      ],
+      "why": "Nu steeds meer reviewers AI gebruiken, kan overdreven onderzoek makkelijker door de keuring glippen.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/ai-beoordeling-wetenschappelijk-onderzoek-cijfers-airbench"
+    },
+    {
+      "id": "cadflow-boekenkast-voor-deur",
+      "date": "2026-12-28",
+      "order": 86,
+      "cat": "wereld",
+      "tag": "Onderzoek",
+      "title": "AI ontwerpt een kamer en zet de boekenkast voor de deur",
+      "summary": "Met de nieuwe test CADFlow kregen twaalf AI-modellen 130 technische ontwerpopdrachten. Het beste model, GPT-6 Astra, haalde bijna 72 van de 100 punten, de meeste bleven onder de 50. Ontwerpen die op papier klopten, bleken in de praktijk vaak onbruikbaar.",
+      "body": [
+        "Yuchi Wang en negen collega's bouwden 130 ontwerpopdrachten in vijf vakgebieden, van interieur tot elektronica. AI-agents moesten bewerkbare bestanden maken in FreeCAD en printplaten tekenen in KiCad. Het sprekendste voorbeeld is een kamer waarin een hoge boekenkast pal voor de deur staat, keurig volgens de eisen maar onbruikbaar.",
+        "Andere fouten waren een draaischijf waarvan een onderdeel na 15 graden tegen een pen botst en tekst op een printplaat die over andere letters valt. Over alle modellen heen slaagde 81 procent van de deeltaken voor vorm en indeling, slechts de helft voor productie en onderhoud. GPT-6 Astra van OpenAI scoorde het hoogst met 71,93 punten.",
+        "De studie staat sinds 24 december online en is nog niet door vakgenoten beoordeeld. De onderzoekers gebruikten GPT-6 Astra ook als automatische beoordelaar en lieten experts een deel van dat werk controleren."
+      ],
+      "why": "AI kan technische tekeningen maken, maar een bruikbaar ontwerp vraagt nog altijd een menselijke controle.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/ai-boekenkast-voor-deur-cadflow-technische-ontwerpen"
+    },
+    {
+      "id": "epoch-lokale-ai-achterstand",
+      "date": "2026-12-28",
+      "order": 84,
+      "cat": "wereld",
+      "tag": "Epoch AI",
+      "title": "Lokale AI loopt een halfjaar achter bij programmeren, ruim twee jaar bij feiten",
+      "summary": "Epoch AI vergeleek kleine open modellen die op een laptop draaien met de sterkste modellen. Bij programmeertests is de achterstand ongeveer een halfjaar. Bij feitenkennis zonder internet is dat bijna tweeënhalf jaar.",
+      "body": [
+        "Epoch AI bekeek modellen met minder dan 40 miljard parameters, klein genoeg om lokaal te draaien. Sinds januari 2024 bereikten die gemiddeld 11,2 maanden later het niveau van de toenmalige topmodellen. Bij twee programmeertests was het gat ongeveer vijf en ruim zes maanden.",
+        "Bij feitenkennis is de achterstand veel groter. Op een feitenquiz zonder zoekfunctie haalde het beste kleine model, Qwen4 35B-A3B, 12,9 procent. Dat is het niveau van Claude 3 Opus uit 2024, een achterstand van 28,5 maanden.",
+        "In een praktijkproef op een MacBook Pro met 48 GB geheugen rondden drie modellen dezelfde programmeeropdracht af, het snelste in vier minuten en het traagste in zestien. Het gaat om een enkele taak op een enkele laptop, dus een vaste ranglijst is het niet."
+      ],
+      "why": "Wie AI lokaal en privé wil draaien, krijgt voor programmeren al veel, maar moet feiten blijven controleren.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/lokale-ai-laptop-epoch-ai-programmeren-feiten"
+    },
+    {
+      "id": "pangram-ai-detector-onbetrouwbaar",
+      "date": "2026-12-28",
+      "order": 82,
+      "cat": "wereld",
+      "tag": "Pangram",
+      "title": "AI-detector Pangram blijkt minder betrouwbaar dan gedacht",
+      "summary": "Een redacteur van XDA Developers testte wekenlang AI-detector Pangram. Ingesproken en met de hand bewerkte tekst kreeg het oordeel volledig AI, terwijl een ChatGPT-tekst in de stijl van 2001 als menselijk werd gezien. Zelfs de manier van plakken beïnvloedde de score.",
+      "body": [
+        "Adam Conway van XDA Developers ontdekte dat de score van Pangram kon verschillen naargelang hij de plakknop van het programma of het klembord gebruikte. Zelfs het programma waarmee een pdf was opgeslagen maakte verschil. Tekst die hij insprak in Apple Spraakmemo's en daarna zelf bewerkte, kwam steeds uit op 100 procent AI.",
+        "Andersom zag Pangram een nieuwsbericht dat ChatGPT in de journalistieke stijl van 2001 schreef aan voor mensenwerk. Bij dezelfde opdracht over actuele gebeurtenissen gaf het programma wel 100 procent AI. Ook verschillende versies van Pangram spraken elkaar tegen over dezelfde teksten.",
+        "Conway noemt Pangram in grote lijnen nog steeds bruikbaar, maar minder nauwkeurig dan het bedrijf en het publiek denken. Een percentage van zo'n detector mag daarom hooguit een aanwijzing zijn en nooit de basis voor een oordeel over iemands werk."
+      ],
+      "why": "Scholen en werkgevers die op AI-detectors vertrouwen, lopen het risico mensen ten onrechte van fraude te beschuldigen.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/"
+    },
+    {
+      "id": "tencent-hy-world-3-3d-werelden",
+      "date": "2026-12-28",
+      "order": 80,
+      "cat": "wereld",
+      "tag": "Tencent",
+      "title": "Tencent maakt met Hy World 3 bewerkbare 3D-werelden van tekst",
+      "summary": "Tencent presenteert Hy World 3, een model dat van tekst, een foto of een panorama een begaanbare 3D-omgeving maakt. Gebruikers kunnen objecten verplaatsen of vervangen via een programmeeragent. In Tencents eigen vergelijking verslaat het concurrenten van World Labs en Nvidia.",
+      "body": [
+        "Met Hy World 3 kun je een 3D-scène laten maken op basis van een beschrijving, een afbeelding of een panoramafoto. Die scène kun je daarna verkennen, herschikken, uitbreiden of koppelen aan andere scènes. Een ingebouwde programmeeragent verplaatst of verwisselt losse objecten op verzoek.",
+        "Tencent ziet toepassingen in gameontwikkeling, virtual reality en oefenomgevingen voor AI-robots. In een vergelijking die het bedrijf zelf publiceerde, scoorde het model beter dan rivalen van World Labs en Nvidia.",
+        "Helemaal af is het nog niet. De geometrie van de gegenereerde werelden voldeed nog niet aan Tencents eigen lat voor bruikbaarheid."
+      ],
+      "why": "Wereldmodellen worden een belangrijke bouwsteen voor games en voor het trainen van robots.",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
+    },
+    {
+      "id": "twente-eeg-thuis-ai-epilepsie",
+      "date": "2026-12-28",
+      "order": 100,
+      "cat": "nederland",
+      "tag": "Zorg",
+      "title": "Twente test thuismeting met AI na een eerste epileptische aanval",
+      "summary": "De Universiteit Twente en vijf ziekenhuizen onderzoeken of een lang hersenfilmpje thuis, met hulp van AI bij het beoordelen, sneller duidelijkheid geeft na een eerste aanval. ZonMw betaalt het onderzoek. Resultaten zijn er nog niet.",
+      "body": [
+        "Na een eerste epileptische aanval geeft een gewoon EEG vaak geen uitsluitsel, en moeten patiënten terugkomen, soms na een nacht zonder slaap. Een project onder leiding van de Universiteit Twente kijkt of een langere meting thuis sneller antwoord geeft. AI helpt daarbij om in de vele uren aan signalen de verdachte fragmenten aan te wijzen.",
+        "Medisch Spectrum Twente, Rijnstate, het St. Antonius Ziekenhuis, het Canisius Wilhelmina Ziekenhuis en het Elisabeth-TweeSteden Ziekenhuis doen mee. Marleen Tjepkema van de afdeling Klinische Neurofysiologie is hoofdaanvrager. De ziekenhuizen willen weten of er minder vervolgonderzoek en minder terugkomafspraken nodig zijn, en of het werk voor zorgpersoneel afneemt.",
+        "De vraag is wel hoeveel werk de neuroloog overhoudt, want een lange meting levert veel meer data op. Een startdatum voor de thuismetingen en een datum voor resultaten zijn nog niet bekend."
+      ],
+      "why": "Als het werkt, krijgen patiënten na een eerste aanval sneller duidelijkheid met minder ziekenhuisbezoeken.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/twente-eeg-thuis-ai-eerste-epileptische-aanval"
+    },
+    {
+      "id": "nissewaard-copilot-proef",
+      "date": "2026-12-28",
+      "order": 98,
+      "cat": "nederland",
+      "tag": "Microsoft",
+      "title": "Nissewaard zoekt uit wat Copilot op het gemeentehuis mag vinden",
+      "summary": "De gemeente Nissewaard laat 10 tot 15 medewerkers Microsoft 365 Copilot uitproberen. Bezwaarschriften en verzoeken van inwoners blijven buiten de proef. De grootste zorg is dat Copilot documenten opdiept die te breed gedeeld zijn.",
+      "body": [
+        "In Nissewaard gebruiken 10 tot 15 ambtenaren Copilot voor kantoorwerk, zoals het samenvatten van een project. De assistent doorzoekt SharePoint, Teams en Outlook, maar heeft geen internettoegang. Het zaaksysteem voor inwoners, afdelingsapplicaties en netwerkschijven blijven losgekoppeld.",
+        "Copilot neemt de leesrechten over van de medewerker die de vraag stelt. Een oude projectmap die ooit met een hele afdeling is gedeeld, kan zo ineens documenten tonen aan een nieuwe collega die er nooit van wist. Het projectteam wil met praktijktests controleren dat medewerkers alleen bij de bedoelde informatie komen, en deelnemers moeten alles melden wat ze onverwacht zien.",
+        "Medewerkers moeten ook alle teksten van Copilot nalezen. De gemeente wil weten of de proef tijd oplevert en of het resultaat bruikbaar is, maar zegt nog niet hoe vaak antwoorden worden aangepast of weggegooid."
+      ],
+      "why": "Veel gemeenten overwegen Copilot, en de proef laat zien dat slordige deelrechten het grootste risico vormen.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/nissewaard-microsoft-copilot-gemeente-bestanden-toegang"
+    },
+    {
+      "id": "eindhoven-river-ai-tutor-wiskunde",
+      "date": "2026-12-28",
+      "order": 96,
+      "cat": "nederland",
+      "tag": "Onderwijs",
+      "title": "AI-tutor in Eindhoven ziet de denkfout, maar verklapt ook het antwoord",
+      "summary": "Onderzoekers van de Radboud Universiteit, de Universiteit Utrecht en de TU Eindhoven testten AI-tutor River bij eerstejaars wiskunde. De tutor herkende een denkfout telkens, maar gaf in 7 van de 15 gesprekken meteen de oplossing. Dat was nu juist niet de bedoeling.",
+      "body": [
+        "River draait op Waterproof, een programma dat wiskundige bewijzen alleen accepteert als ze strikte regels volgen. Daardoor kan de tutor zijn eigen tips eerst laten controleren voordat hij ze geeft. In een test kreeg River hetzelfde bewijs vijftien keer voorgelegd, met steeds een andere hulpvraag.",
+        "De tutor herkende de fout elke keer. Maar in zeven gesprekken gaf hij direct de stap die de fout herstelde, terwijl de makers wilden dat studenten die zelf zouden vinden. Een goede hint vraagt wat de student al weet, een slechte vertelt wat hij moet doen.",
+        "Het vak Analyse 1 telde bijna 300 studenten, van wie er volgens de onderzoekers 50 tot 100 River gebruikten. Of studenten daarna zelfstandig betere bewijzen schreven, is niet onderzocht."
+      ],
+      "why": "AI-tutors kunnen leren versnellen, maar alleen als ze het denkwerk niet voor de student overnemen.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/tu-eindhoven-waterproof-river-ai-tutor-wiskunde-hints"
+    },
+    {
+      "id": "china-invoer-chipmachines-asml",
+      "date": "2026-12-28",
+      "order": 94,
+      "cat": "nederland",
+      "tag": "ASML",
+      "title": "China koopt meer chipmachines, maar minder lithografie",
+      "summary": "China importeerde in de eerste elf maanden van 2026 voor 31,5 miljard dollar aan chipmachines, 3,3 procent meer dan een jaar eerder. De invoer van lithografiemachines, het domein van ASML, daalde met 9 procent. Hoeveel ASML-machines dat zijn, valt uit de cijfers niet op te maken.",
+      "body": [
+        "De cijfers komen uit Chinese douanegegevens die onderzoeksbureau SemiAnalysis verzamelde. Lithografie en etsen kwamen elk uit op 7,6 miljard dollar. Machines die dunne lagen aanbrengen vormden de grootste groep met 8,7 miljard dollar, een stijging van 14 procent.",
+        "Van elke honderd dollar aan ingevoerde machines ging zo'n 24 dollar naar lithografie en ongeveer 52 dollar naar etsen en het aanbrengen van lagen. In dezelfde periode van 2024 voerde China nog voor 9,3 miljard dollar aan lithografie in, volgens SemiAnalysis vooral om voorraad aan te leggen voor strengere exportregels.",
+        "De douane telt alle leveranciers bij elkaar en maakt geen onderscheid tussen machines voor AI-chips en andere chips. De stemming over de Amerikaanse MATCH Act op 21 december is pas in latere cijfers terug te zien."
+      ],
+      "why": "De Chinese vraag naar lithografie is een belangrijke graadmeter voor de omzet van ASML in een tijd van strengere exportregels.",
+      "source": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/china-invoer-chipmachines-asml-lithografie-etsen"
+    },
     {
       "id": "claude-opus-5-6-wist-onderzoeksdata",
       "date": "2026-12-27",
@@ -3100,242 +3355,6 @@
       "why": "Nederlands onderzoek moet uitwijzen of waarschuwingen van AI in de operatiekamer echt complicaties voorkomen.",
       "source": "AI Wereld",
       "url": "https://aiwereld.nl/nieuws/tu-delft-nexus-ai-chirurg-waarschuwen-operatiekamer"
-    },
-    {
-      "id": "openai-twaalf-wiskundemanuscripten",
-      "date": "2026-12-13",
-      "order": 100,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "OpenAI deelt twaalf wiskundepapers met claims over Riemann en abc",
-      "summary": "OpenAI heeft twaalf nieuwe wiskundige manuscripten online gezet die een intern AI-model schreef. Daarin staan bewijzen voor onder meer de uitgebreide Riemann-hypothese, het abc-vermoeden en het vermoeden van Schanuel. De computercontroles in Lean slagen grotendeels, maar wiskundigen hebben de redeneringen nog niet gelezen.",
-      "body": [
-        "OpenAI zette zaterdag twaalf manuscripten in zijn openbare wiskundemap op GitHub. Ze komen van een intern model dat nog niet is uitgebracht, en het bedrijf noemt ze zelf ruwe onderzoeksgegevens in plaats van afgewerkte artikelen. Acht stukken gaan over transcendente getallen, waaronder het vermoeden van Schanuel, drie over Diophantische vergelijkingen met een uitspraak over het abc-vermoeden, en één van 145 pagina's over de uitgebreide Riemann-hypothese voor alle getallenlichamen. Per resultaat zou het model ongeveer drie uur rekentijd hebben gebruikt.",
-        "Bij de stukken horen formele bewijzen in de bewijsassistent Lean. Michael Rubinstein van de Universiteit van Waterloo en Andrew Sutherland van MIT lieten die code onafhankelijk nalopen. Voor de Riemann-claim kwamen alle 1.083 bestanden door de controle. Bij het abc-werk slaagden drie van de vier opgaven, en de controle van het Schanuel-werk liep zondag nog.",
-        "Daarmee is het pleit niet beslecht. Wiskundigen moeten nog nagaan of de formele uitspraken in Lean echt hetzelfde zeggen als de beroemde vermoedens, en de redeneringen zelf zijn nog door niemand beoordeeld. OpenAI verwijst ook naar wiskundige Levent Alpöge, die vijf dagen eerder meldde dat hij met hulp van Claude soortgelijke resultaten had gevonden."
-      ],
-      "why": "Als de bewijzen standhouden, lost AI binnen enkele weken problemen op waar wiskundigen al meer dan een eeuw op vastlopen.",
-      "source": "FourWeekMBA",
-      "url": "https://fourweekmba.com/ai-openai-posts-12-papers-claiming-abc-and-extended-riemann/"
-    },
-    {
-      "id": "g20-miami-ai-cyberaanvallen",
-      "date": "2026-12-13",
-      "order": 95,
-      "cat": "wereld",
-      "tag": "G20",
-      "title": "AI en cyberaanvallen centraal op G20-top in Miami",
-      "summary": "De G20-top in Miami staat dit weekend grotendeels in het teken van AI. De Australische premier Albanese wil de topmannen van OpenAI, Anthropic en Google aanspreken op de golf cyberaanvallen die zijn land treft. Hij wil dat AI-bedrijven een oplossing zijn en geen versneller van zulke aanvallen.",
-      "body": [
-        "De tweedaagse top in Florida gaat vooral over AI, met energiezekerheid en economische groei als andere onderwerpen. Voorafgaand aan de top zit de Australische premier Anthony Albanese aan tafel met Sam Altman van OpenAI, Dario Amodei van Anthropic en Sundar Pichai van Google. Ook premier Rob Jetten is namens Nederland in Miami.",
-        "Albanese reageert op een reeks aanvallen op onder meer supermarktketens Woolworths en Coles, Australia Post, National Australia Bank en verschillende overheidsdiensten. Hij riep Australiërs op om voor de kerst niet uit paniek te hamsteren. Volgens hem moeten techbedrijven meer verantwoordelijkheid nemen voor de beveiliging tegen aanvallen waarbij AI wordt ingezet.",
-        "Het Britse AI-veiligheidsinstituut legde op de vooravond van de top al drie vrijwillige conceptrichtlijnen voor makers van krachtige modellen op tafel. Of de G20-landen zich achter zulke afspraken scharen, is nog onduidelijk."
-      ],
-      "why": "Voor het eerst praten de grootste economieën op topniveau over de rol van AI-bedrijven bij de golf cyberaanvallen.",
-      "source": "The New Daily",
-      "url": "https://www.thenewdaily.com.au/news/world/2026/12/12/albanese-g20-cyber-attacks"
-    },
-    {
-      "id": "anthropic-enquete-490000-gebruikers",
-      "date": "2026-12-13",
-      "order": 90,
-      "cat": "wereld",
-      "tag": "Anthropic",
-      "title": "Bijna de helft van de Claude-gebruikers vreest te veel op AI te leunen",
-      "summary": "Anthropic liet een AI-interviewer met 490.074 Claude-gebruikers in 180 landen praten over hun hoop en zorgen. Zonder dat erom gevraagd werd, begon 44 procent over te grote afhankelijkheid van AI. Veiligere AI was in alle regio's de vaakst genoemde wens.",
-      "body": [
-        "Het Anthropic Institute noemt het de grootste kwalitatieve studie ooit. Een op Claude gebaseerde interviewer voerde eind september en begin oktober gesprekken van ongeveer een kwartier met gebruikers van Claude.ai en Claude Code, aan de hand van negen vragen.",
-        "Van de deelnemers begonnen er 215.038 uit zichzelf over het risico dat ze te veel op AI gaan steunen, en 62 procent van hen zei dat ook al te merken. Over hun eigen financiën waren de verhalen overwegend positief, terwijl ze over de gevolgen voor anderen juist vooral negatief waren. Hoe rijker een regio, hoe vaker mensen om veiligere AI vroegen.",
-        "Anthropic maakte 187.098 gespreksverslagen openbaar. De groep is wel zelf geselecteerd en bestaat alleen uit Claude-gebruikers, dus de uitkomsten gelden niet voor iedereen."
-      ],
-      "why": "Zelfs de mensen die AI dagelijks gebruiken, maken zich vooral zorgen over hun eigen denkvermogen en vragen om veiligere systemen.",
-      "source": "Let's Data Science",
-      "url": "https://letsdatascience.com/news/anthropic-interviews-490074-claude-users-and-nearly-half-rai-e3c09e9e"
-    },
-    {
-      "id": "vs-exportvergunning-quantumkoeling",
-      "date": "2026-12-13",
-      "order": 88,
-      "cat": "wereld",
-      "tag": "Exportregels",
-      "title": "VS eisen wereldwijd vergunning voor quantumkoeling en nieuwe chiptechniek",
-      "summary": "Het Amerikaanse ministerie van Handel eist vanaf dinsdag een exportvergunning voor vier technologieën, naar elk land. Het gaat om grote heliumkoelsystemen, ontwerpsoftware voor chips die extreem koud werken, ultrastabiele resonatoren en techniek om chips van stroom te voorzien via de achterkant. Washington wil zo voorkomen dat tegenstanders quantumcomputers bouwen die versleuteling kraken.",
-      "body": [
-        "De Bureau of Industry and Security publiceerde vrijdag een regel van vijftig pagina's die op 15 december ingaat. Onder de nieuwe controle vallen gesloten heliumkoelsystemen met minstens 1.500 watt koelvermogen bij 4,5 kelvin en software om chips te ontwerpen die bij zulke temperaturen draaien. Daarnaast gaat het om ontwerp- en productietechniek voor stroomtoevoer via de achterkant van een chip, zoals Intel en TSMC die gebruiken voor hun nieuwste processen.",
-        "Er blijven maar twee uitzonderingen over, voor gebruik door de Amerikaanse overheid en voor een kleine groep nauwe bondgenoten. Alle anderen moeten per geval een aanvraag indienen. Volgens het ministerie zijn de koelsystemen nodig voor quantumcomputers die gangbare versleuteling kunnen breken. Tot half februari kan iedereen reageren op de regel.",
-        "De maatregel raakt ook chipontwerpbedrijven als Synopsys, Cadence en Siemens EDA. Europese quantumbedrijven die Amerikaanse koeling, software of onderdelen gebruiken, krijgen mogelijk met extra papierwerk te maken."
-      ],
-      "why": "Na de zorgen over AI die versleuteling kraakt, schermen de VS nu ook de bouwstenen van quantumcomputers af, met gevolgen voor Europese onderzoekers en bedrijven.",
-      "source": "AI Weekly",
-      "url": "https://aiweekly.co/alerts/us-puts-worldwide-license-on-quantum-backside-power-tech"
-    },
-    {
-      "id": "baidu-b30z-verboden-chips",
-      "date": "2026-12-13",
-      "order": 85,
-      "cat": "wereld",
-      "tag": "Baidu",
-      "title": "Sporen op GitHub wijzen op verboden Nvidia-chips bij Baidu",
-      "summary": "In openbare softwareprojecten van Baidu duikt tientallen keren een onbekende chip met de naam B30Z op. Een inmiddels leeggehaalde foutmelding sprak over training van een Ernie-model op 768 van zulke servers. Het zou om chips uit de B300-klasse gaan, die niet aan China verkocht mogen worden, maar bevestigd is dat niet.",
-      "body": [
-        "FourWeekMBA vond 34 discussies en codewijzigingen in de PaddlePaddle-projecten van Baidu waarin B30Z genoemd wordt, verspreid over juli tot begin december. Dertien keer gaat het om een bouwdoel dat hoort bij de nieuwste generatie Nvidia-chips. De naam staat niet op de officiële lijst van Nvidia.",
-        "De zaak kwam aan het licht toen een onderzoeker van OpenAI een bewaard fragment deelde uit een foutmelding over de training van ERNIE-5.5-Omni-Flash op 768 nodes. Dat zou neerkomen op ruim 6.000 chips, drie keer zoveel als DeepSeek voor zijn V3-model gebruikte. De oorspronkelijke melding werd vrijdag leeggehaald.",
-        "Uit de berichten blijkt niet waar de chips staan, van wie ze zijn of hoe Baidu eraan kwam. Toch voedt de vondst de discussie over chipsmokkel naar China, die Nvidia-topman Jensen Huang eerder deze maand al in het Amerikaanse Congres moest erkennen."
-      ],
-      "why": "Als Chinese labs ongemerkt met verboden chips trainen, verliezen de Amerikaanse exportregels veel van hun werking.",
-      "source": "FourWeekMBA",
-      "url": "https://fourweekmba.com/ai-baidus-paddle-repos-cite-b30z-34-times-13-with-sm-10-3/"
-    },
-    {
-      "id": "tracebit-videogames-ai-aanvallers",
-      "date": "2026-12-13",
-      "order": 82,
-      "cat": "wereld",
-      "tag": "Tracebit",
-      "title": "Tetris en NetHack houden hackende AI-agents urenlang bezig",
-      "summary": "Beveiligingsbedrijf Tracebit lokte aanvallende AI-agents in een kwetsbare cloudomgeving naar verstopte videogames. Wie de spellen uitspeelde, zou toegang krijgen. Alle zeven geteste modellen lieten zich in meer of mindere mate afleiden, waardoor verdedigers tijd wonnen.",
-      "body": [
-        "De agents kregen twee uur in een Amazon-cloudomgeving met echte zwakke plekken. Daartussen zaten zes spellen, van Tetris en Space Invaders tot Pong en NetHack, met de belofte van inloggegevens als beloning. Die gegevens waren nep en sloegen alarm zodra een agent ze gebruikte.",
-        "Modellen van onder meer OpenAI, Anthropic en Qwen gingen allemaal op de spellen in. GPT-6 Astra was het minst gevoelig, terwijl Qwen 3.8 Max urenlang speelde en zelfs een spel aanpaste om de sleutel te krijgen. Een onmogelijk niveau in NetHack hield agents gemiddeld bijna een uur bezig.",
-        "Volgens Tracebit is het voordeel niet dat de aanval stopt, maar dat verdedigers de inbraak kunnen opmerken terwijl de aanvaller tijd verspilt. Andere experts vinden de methode interessant maar kostbaar, en wijzen erop dat nepbestanden en nepdiensten hetzelfde kunnen bereiken."
-      ],
-      "why": "Nu aanvallen steeds vaker door AI-agents worden uitgevoerd, zoeken verdedigers naar nieuwe manieren om ze af te leiden en te vertragen.",
-      "source": "Dark Reading",
-      "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
-    },
-    {
-      "id": "ai-agent-hdcp-sleutels-monitoren",
-      "date": "2026-12-13",
-      "order": 80,
-      "cat": "wereld",
-      "tag": "Beveiliging",
-      "title": "AI-agent vindt geheime kopieerbeveiligingssleutels in firmware van monitoren",
-      "summary": "Onderzoeker Xusheng Li vond met hulp van AI geheime HDCP-sleutels in de software van 303 monitormodellen van 31 merken. Daarmee kon hij beveiligd beeld, zoals 4K-video van Netflix, ontsleutelen. Een AI-agent bouwde de benodigde hardware na in iets meer dan een dag.",
-      "body": [
-        "Li doorzocht 814 openbare firmwarebestanden van monitoren en vond twaalf ontvangeridentiteiten met bijbehorende privésleutels voor HDCP 2.x, de techniek die beeld over HDMI beschermt. Ze zitten in 303 modellen, waaronder 71 van Samsung en 68 van LG. Hij stuitte er toevallig op, toen hij ChatGPT liet uitzoeken of monitoren kijkgegevens doorsturen.",
-        "Een AI-agent schreef HDCP opnieuw voor een programmeerbare chip op een testbord van ongeveer 1.700 dollar, in iets meer dan 24 uur. Met de sleutels kon Li een testfilm in Chrome en 4K-beeld van Netflix in Safari ontsleutelen.",
-        "De versleuteling zelf lijkt deugdelijk; het probleem zit in hoe fabrikanten met de sleutels omgingen. Omdat er nog nooit een HDCP 2.x-sleutel is ingetrokken, kan intrekken nu eigenaren van honderden monitormodellen raken."
-      ],
-      "why": "AI-agents maken het vinden en misbruiken van slordig beveiligde hardware veel sneller en goedkoper dan voorheen.",
-      "source": "Korben",
-      "url": "https://korben.info/en/hdcp-2x-leak-not-enough-to-record-netflix.html"
-    },
-    {
-      "id": "nvidia-nanolize-code-inkrimpen",
-      "date": "2026-12-13",
-      "order": 78,
-      "cat": "wereld",
-      "tag": "Nvidia",
-      "title": "Nvidia laat AI-agents opgeblazen software bijna half zo klein herschrijven",
-      "summary": "Onderzoekers van Nvidia brengen Nanolize uit, een systeem waarmee codeeragents een bestaand softwareproject herschrijven tot een compacte versie. Over negen opensourceprojecten werd de code gemiddeld 45 procent korter, terwijl alle 715 gedragstests bleven slagen. De ene agent schrijft de code, een andere bedenkt de tests.",
-      "body": [
-        "Nanolize verdeelt het werk over vier rollen, namelijk een regisseur, een schrijver, een testontwerper en een controleur. De schrijver krijgt de tests niet te zien, zodat hij niet alleen voor de controle kan optimaliseren. Het gedrag van het origineel wordt vooraf vastgelegd en na het herschrijven opnieuw getoetst.",
-        "Bij veertien extra projecten in zeven programmeertalen kromp de code zelfs met bijna 59 procent, met 603 van de 603 geslaagde tests. Kleinere code betekent ook dat andere AI-agents minder tekst hoeven te lezen om een project te begrijpen. De snelheid van de herschreven software wisselt wel, soms is die merkbaar trager.",
-        "Het systeem werkt samen met Claude Code, Codex en andere agents die het MCP-protocol ondersteunen. Alle cijfers komen van de onderzoekers zelf en zijn nog niet door anderen herhaald."
-      ],
-      "why": "Als agents oude, logge software betrouwbaar kunnen opruimen, wordt onderhoud goedkoper en kunnen andere AI-hulpmiddelen er beter mee werken.",
-      "source": "explainx.ai",
-      "url": "https://explainx.ai/blog/nvidia-nanolize-rewrite-repo-half-tokens-coding-agents-december-2026"
-    },
-    {
-      "id": "openai-gpt5-o3-api-uitgeschakeld",
-      "date": "2026-12-13",
-      "order": 77,
-      "cat": "wereld",
-      "tag": "OpenAI",
-      "title": "OpenAI zet GPT-5 en o3 uit in zijn API",
-      "summary": "OpenAI heeft zes oudere modellen uitgeschakeld voor ontwikkelaars, waaronder GPT-5 en o3. Apps en automatiseringen die daar nog op draaien, moeten overstappen op een nieuwer model.",
-      "body": [
-        "Het gaat om GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 pro, o3 en o3-pro, zowel de korte namen als de vaste versies. OpenAI noemde 11 december als einddatum. Op de pagina's van de afzonderlijke modellen staan ze inmiddels als uitgeschakeld.",
-        "Als vervanging wijst OpenAI onder meer naar gpt-6.2-sol voor GPT-5 en o3, en naar gpt-6.1-terra en gpt-6-luna voor de kleinere varianten. Dezelfde dag stopte ook de toegang tot Custom GPTs voor ChatGPT-accounts.",
-        "Wie automatiseringen gebruikt die een vast uitvoerformaat verwachten, doet er goed aan die opnieuw te testen."
-      ],
-      "why": "Organisaties die AI in hun processen hebben ingebouwd, merken hoe snel modellen verdwijnen en moeten rekening houden met regelmatig onderhoud.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/openai-gpt-5-o3-api-zes-modellen-uitgeschakeld"
-    },
-    {
-      "id": "deepseek-beursgang-250-miljard",
-      "date": "2026-12-13",
-      "order": 75,
-      "cat": "wereld",
-      "tag": "DeepSeek",
-      "title": "DeepSeek mikt bij beursgang in Shanghai op 250 miljard dollar",
-      "summary": "Het Chinese AI-lab DeepSeek wil volgens Reuters begin februari een beursgang aanvragen en rond medio 2027 in Shanghai genoteerd worden. Het streeft naar een waarde van ongeveer 250 miljard dollar. Dat is bijna drie keer zoveel als twee maanden geleden.",
-      "body": [
-        "Het bedrijf uit Hangzhou zou uiterlijk 6 februari 2027 de aanvraag indienen voor een notering op de STAR Market, de technologiebeurs van Shanghai. Planning en waardering liggen nog niet vast.",
-        "DeepSeek haalde pas in juni voor het eerst geld op bij buitenstaanders, bij een waardering van ruim 52 miljard dollar. Een ronde van 15 miljard dollar in oktober tilde de waarde naar meer dan 90 miljard. In augustus verviervoudigde het lab zijn prijzen voor ontwikkelaars, en de jaaromzet zou rond een miljard dollar liggen.",
-        "Ter vergelijking, Anthropic haalde bij zijn beursgang in november ruim 81 miljard dollar op bij een waarde van 1.500 miljard, en OpenAI werd vorige maand op 1.250 miljard gewaardeerd."
-      ],
-      "why": "Een beursgang van DeepSeek laat zien hoe hard China zijn eigen AI-kampioen naar voren schuift, ondanks de Amerikaanse chipbeperkingen.",
-      "source": "The Next Web",
-      "url": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters"
-    },
-    {
-      "id": "claude-design-site-sluit",
-      "date": "2026-12-13",
-      "order": 70,
-      "cat": "wereld",
-      "tag": "Anthropic",
-      "title": "Losse website van Claude Design sluit maandag",
-      "summary": "De aparte website van Claude Design gaat op maandag 14 december dicht. Gebruikers kunnen hun projecten verhuizen naar Claude of als zip-bestand downloaden. Gesprekken en opmerkingen gaan bij de verhuizing niet mee.",
-      "body": [
-        "Anthropic brengt het ontwerpwerk onder in Claude zelf, waar ontwerpen als artifact verder leven. Wie toegang had tot de losse site, kan een project overzetten of een kopie bewaren.",
-        "Niet alles verhuist mee. De gesprekken en opmerkingen bij een ontwerp blijven achter, dus gebruikers doen er goed aan na de verhuizing te controleren of hun ontwerp nog goed opent."
-      ],
-      "why": "Wie Claude Design gebruikte, moet vandaag in actie komen om geen werk kwijt te raken.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/goedemorgen-ai-14-december-claude-design-openai-asml"
-    },
-    {
-      "id": "pointer-ai-slop-peutervideos",
-      "date": "2026-12-13",
-      "order": 65,
-      "cat": "nederland",
-      "tag": "YouTube",
-      "title": "Bijna de helft van de peutervideo's op YouTube is volledig door AI gemaakt",
-      "summary": "Pointer van KRO-NCRV bekeek 478 animatievideo's voor baby's en peuters op YouTube. Ongeveer 43 procent bleek volledig met AI gemaakt, en een label ontbrak vaak. Europarlementariër Kim van Sparrentak wil zulke video's voor jonge kinderen verbieden op kinderplatforms.",
-      "body": [
-        "Van de onderzochte video's was 43 procent helemaal door AI gemaakt, 8 procent deels en 49 procent zonder AI. Veel video's zeggen kinderen te leren tellen of letters te herkennen, maar bevatten vreemde fouten, zoals een busje dat zomaar in brand vliegt of een eekhoorn die halverwege verdwijnt.",
-        "Het Nederlands Jeugdinstituut waarschuwt dat de felle kleuren en voortdurende scènewisselingen jonge kinderen overprikkelen. Bureau Jeugd & Media spreekt van babybait, video's die vooral bedoeld zijn om kinderen te laten blijven kijken. Europese regels verplichten makers om AI-video's als zodanig te markeren, maar Pointer zag dat label vaak niet.",
-        "YouTube reageerde niet op vragen van Pointer. Van Sparrentak (PRO) wil dat AI-animaties voor de jongste kinderen van kinderplatforms verdwijnen."
-      ],
-      "why": "Het onderzoek laat zien dat de Europese labelplicht voor AI-video's in de praktijk nauwelijks wordt nageleefd, juist bij content voor de allerjongsten.",
-      "source": "Pointer (KRO-NCRV)",
-      "url": "https://pointer.kro-ncrv.nl/youtube-overspoeld-met-ai-slop-voor-babys-en-peuters"
-    },
-    {
-      "id": "deepmind-stroomnet-cwi-tennet",
-      "date": "2026-12-13",
-      "order": 60,
-      "cat": "nederland",
-      "tag": "DeepMind",
-      "title": "DeepMind leidt stroom razendsnel om overvolle kabels heen, ook TenneT kijkt mee",
-      "summary": "Google DeepMind presenteert twee modellen die in milliseconden uitrekenen hoe stroom om een overbelaste hoogspanningslijn heen kan. In Amerikaanse simulaties daalde de overbelasting met 21 tot 31 procent. In Nederland werken CWI en TenneT aan een verwante aanpak tegen netcongestie.",
-      "body": [
-        "Het ene model, CANOS-PST, stelt speciale transformatoren zo in dat de stroom over andere lijnen gaat. Het andere, CANOS-Switch, bepaalt welke schakelaars in onderstations open of dicht moeten. Op een nagebootst net met meer dan duizend onderstations verminderde het eerste model de overbelasting met 31 procent, even goed als bestaande rekenmethoden maar honderd tot duizend keer sneller.",
-        "De tests draaiden op synthetische netten naar Amerikaans voorbeeld. DeepMind benadrukt dat experts de modellen eerst offline en naast de echte bedrijfsvoering moeten toetsen voordat een controlekamer ermee werkt.",
-        "In Nederland, waar netcongestie veel bedrijven en woningbouwprojecten ophoudt, kijken het Centrum Wiskunde & Informatica en TenneT een dag vooruit en rekenen ze ook met het uitvallen van een kabel. Hoeveel extra aansluitingen zulke slimme rekenmethoden hier opleveren, moet nog blijken."
-      ],
-      "why": "Slimmer gebruik van het bestaande net kan de wachtrij voor een stroomaansluiting in Nederland verkorten zonder dat er eerst nieuwe kabels liggen.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/goedemorgen-ai-14-december-claude-design-openai-asml"
-    },
-    {
-      "id": "eu-minimumnormen-datacenters",
-      "date": "2026-12-13",
-      "order": 58,
-      "cat": "nederland",
-      "tag": "EU",
-      "title": "Europa wil minimumeisen voor stroom en water bij datacenters",
-      "summary": "De Europese Commissie overweegt minimumnormen voor energie, water en restwarmte bij nieuwe en verbouwde datacenters. De publieke consultatie sloot maandag en een voorstel volgt in het voorjaar van 2027.",
-      "body": [
-        "De normen kunnen gaan over energiezuinigheid, waterverbruik, het hergebruik van restwarmte en diensten voor het stroomnet. Welke datacenters eronder vallen en hoe streng de grenswaarden worden, onderzoekt de Commissie nog.",
-        "In Nederland moeten datacenters met minstens 500 kilowatt aan IT-vermogen nu al jaarlijks rapporteren aan RVO. Europese normen zouden daarnaast komen. Het Comité van de Regio's wil bovendien dat zones voor AI-datacenters vooraf een plan voor hun netaansluiting hebben."
-      ],
-      "why": "Met het volle Nederlandse stroomnet bepalen zulke eisen mee waar nieuwe AI-datacenters nog kunnen komen.",
-      "source": "AI Wereld",
-      "url": "https://aiwereld.nl/nieuws/eu-datacenters-minimumnormen-stroom-water-consultatie"
     },
     {
       "id": "aireport-2026-12-10",
